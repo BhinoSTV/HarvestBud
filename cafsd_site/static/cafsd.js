@@ -58,6 +58,7 @@
     host.innerHTML = "";
     if (!rows.length) return;
     const W = host.clientWidth, H = host.clientHeight;
+    if (W < 80 || H < 80) return; // not laid out yet
     const m = { t: 8, r: 4, b: 24, l: 34 };
     const iw = W - m.l - m.r, ih = H - m.t - m.b;
     const totals = rows.map((r) => series.reduce((a, s) => a + (r[s.key] || 0), 0));
@@ -102,11 +103,13 @@
     el("line", { class: "baseline", x1: 0, x2: iw, y1: ih, y2: ih }, g);
   }
 
-  const charts = $$(".chart[data-chart]");
-  charts.forEach(drawChart);
   let rt;
-  window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => charts.forEach(drawChart), 120); });
+  window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => $$(".chart[data-chart]").forEach(drawChart), 120); });
   window.addEventListener("scroll", hideTip, { passive: true });
+
+  // Per-page setup; the static snapshot calls it again after each page change.
+  function initPage() {
+  $$(".chart[data-chart]").forEach(drawChart);
 
   // ---- Heat table shading -------------------------------------------------
   $$("table.heat").forEach((t) => {
@@ -179,7 +182,7 @@
     $("#pub-empty").hidden = n > 0;
     const params = new URLSearchParams();
     for (const k in f) if (f[k]) params.set(k, f[k]);
-    history.replaceState(null, "", params.toString() ? "?" + params : location.pathname);
+    if (!window.CAFSD_STATIC) history.replaceState(null, "", params.toString() ? "?" + params : location.pathname);
   });
 
   const csvLink = $("#pub-csv");
@@ -211,4 +214,7 @@
     if (f.scopus && tr.dataset.scopus !== "1") return false;
     return textOk(tr, f.q);
   });
+  }
+  window.cafsdInit = initPage;
+  initPage();
 })();
