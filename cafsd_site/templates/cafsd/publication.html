@@ -1,0 +1,71 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import badges, chart %}
+{% block title %}{{ pub.title|truncate(60) }}{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ url_for('cafsd.publications') }}">Publications</a> / #{{ pub.id }}</nav>
+<article class="pub-detail">
+  <header class="page-head">
+    <p class="eyebrow">{{ pub.article_type or 'Publication' }} · {{ pub.date or pub.year or 'Undated' }}</p>
+    <h1>{{ pub.title }}</h1>
+    <p class="lede">
+      {% for f in faculty %}<a href="{{ url_for('cafsd.faculty', slug=f.slug) }}">{{ f.name }}</a>{{ "; " if not loop.last }}{% endfor %}
+      {% if dept %}<span class="muted"> · <a href="{{ url_for('cafsd.department', slug=dept.slug) }}">{{ dept.name }}</a></span>{% endif %}
+    </p>
+    <p>{{ badges(pub) }}</p>
+    <p class="muted small">CAFSD faculty only; co-authors outside the college are not listed.</p>
+  </header>
+
+  <div class="grid-2">
+    <section class="panel">
+      <h2>Bibliographic record</h2>
+      <dl class="kv">
+        {% for label, v in [
+          ('Journal / venue', pub.venue), ('Publisher', pub.publisher),
+          ('Volume', pub.volume), ('Issue', pub.issue), ('Pages', pub.pages),
+          ('ISSN (print)', pub.issn_p), ('ISSN (online)', pub.issn_e), ('ISBN', pub.isbn),
+          ('Crossref item type', pub.item_type), ('Other IDs', pub.other_ids)] if v %}
+          <dt>{{ label }}</dt><dd>{{ v }}</dd>
+        {% endfor %}
+        {% if pub.doi %}<dt>DOI</dt><dd><a href="https://doi.org/{{ pub.doi }}" rel="noopener">{{ pub.doi }}</a></dd>
+        {% elif pub.url %}<dt>Link</dt><dd><a href="{{ pub.url }}" rel="noopener">{{ pub.url|truncate(60) }}</a></dd>{% endif %}
+      </dl>
+    </section>
+    <section class="panel">
+      <h2>Indexing and citations</h2>
+      <dl class="kv">
+        <dt>Scopus</dt><dd>{{ {'Y':'Yes','N':'No'}.get(pub.scopus, pub.scopus) }}<span class="muted"> — {{ pub.scopus_status }}</span></dd>
+        <dt>SJR quartile</dt><dd>{{ pub.quartile_label or '—' }}</dd>
+        <dt>Web of Science</dt><dd>{{ pub.wos }}{% if pub.wos_evidence %}<span class="muted"> — {{ pub.wos_evidence }}</span>{% endif %}</dd>
+        <dt>ASEAN Citation Index</dt><dd>{{ {'Y':'Yes','N':'No'}.get(pub.aci, pub.aci) }}{% if pub.aci_journal %}<span class="muted"> — {{ pub.aci_journal }}</span>{% endif %}</dd>
+        <dt>Google Scholar citations</dt><dd>{{ pub.gs_cites }}</dd>
+        {% if pub.crossref_cites is not none %}<dt>Crossref citations</dt><dd>{{ pub.crossref_cites }}</dd>{% endif %}
+        <dt>Traced citing papers</dt><dd>{{ pub.traced_cites }}</dd>
+        <dt>Inventory status</dt><dd>{{ pub.status_v6 }}</dd>
+      </dl>
+      {% if pub.notes %}<p class="note"><strong>Data notes:</strong> {{ pub.notes }}</p>{% endif %}
+    </section>
+  </div>
+
+  {% if cite_years|length > 1 %}
+    {{ chart("pub-cites", "Traced citations per year", cite_years, [{"key": "n", "label": "Citing papers"}]) }}
+  {% endif %}
+
+  {% if citing %}
+  <section class="panel">
+    <h2>Papers citing this work <span class="muted">({{ citing|length }} traced)</span></h2>
+    <div class="table-scroll">
+    <table class="data">
+      <thead><tr><th scope="col" class="num">Year</th><th scope="col">Citing paper</th><th scope="col">Venue</th><th scope="col">Venue in Scopus?</th></tr></thead>
+      <tbody>{% for c in citing %}
+        <tr><td class="num">{{ c.year or '—' }}</td>
+          <td>{% if c.doi %}<a href="https://doi.org/{{ c.doi }}" rel="noopener">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</td>
+          <td>{{ c.venue or '—' }}</td><td>{{ c.scopus }}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+    </div>
+  </section>
+  {% elif pub.gs_cites %}
+  <p class="note">Google Scholar counts {{ pub.gs_cites }} citation{{ 's' if pub.gs_cites != 1 }}, but no citing paper could be traced in an open index (typically theses or local journals).</p>
+  {% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import chart, stat, pub_item %}
+{% block title %}{{ dept.name }}{% endblock %}
+{% block content %}
+<header class="page-head">
+  <p class="eyebrow">Department</p>
+  <h1>{{ dept.name }}</h1>
+  <p class="lede">{{ dept.publishing }} of {{ dept.faculty }} faculty have at least one publication in the inventory.</p>
+</header>
+<div class="stats">
+  {{ stat(dept.works, "Publications") }}
+  {{ stat(dept.scopus, "Scopus-indexed") }}
+  {{ stat(dept.q1q2, "Q1–Q2 journals") }}
+  {{ stat(dept.wos, "Web of Science Core") }}
+  {{ stat(dept.aci, "ACI") }}
+  {{ stat(dept.gs_cites, "Citations (GS)") }}
+</div>
+{% for n in dept_note %}<p class="note">{{ n }}</p>{% endfor %}
+{% if pubs %}
+<div class="grid-2">
+  {{ chart("dept-year", "Publications per year", per_year,
+      [{"key": "scopus", "label": "Scopus-indexed"}, {"key": "other", "label": "Not Scopus-indexed"}]) }}
+  {{ chart("dept-cites", "Traced citations per year", cite_years|selectattr('year', 'ge', 2012)|list,
+      [{"key": "n", "label": "Citing papers"}], caption="Works counted under their primary department.") }}
+</div>
+{% endif %}
+<div class="grid-side">
+  <section class="panel">
+    <h2>Faculty</h2>
+    <ul class="people">
+      {% for f in members %}<li><a href="{{ url_for('cafsd.faculty', slug=f.slug) }}">{{ f.name }}</a><span class="muted">{{ f.works }} work{{ 's' if f.works != 1 }}</span></li>{% endfor %}
+    </ul>
+  </section>
+  <section class="panel">
+    <div class="panel-head"><h2>Publications</h2><a href="{{ url_for('cafsd.publications', dept=dept.name) }}">Filter in the publication list →</a></div>
+    {% if pubs %}<ol class="pubs">{% for p in pubs %}{{ pub_item(p) }}{% endfor %}</ol>{% else %}<p class="muted">None found in public indexes.</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

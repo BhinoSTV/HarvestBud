@@ -1,0 +1,51 @@
+{# Chart: rendered client-side to SVG by cafsd.js; the table below is the accessible fallback. #}
+{% macro chart(id, title, rows, series, caption=None, xkey='year') -%}
+<figure class="chart-card" id="{{ id }}">
+  <figcaption class="chart-title">{{ title }}</figcaption>
+  {% if series|length > 1 %}
+  <ul class="legend">
+    {% for s in series %}<li><span class="swatch s{{ loop.index }}"></span>{{ s.label }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  <div class="chart" data-chart='{{ {"x": xkey, "rows": rows, "series": series}|tojson }}'></div>
+  {% if caption %}<p class="chart-note">{{ caption }}</p>{% endif %}
+  <details class="chart-table">
+    <summary>Show data table</summary>
+    <div class="table-scroll">
+      <table class="data compact">
+        <thead><tr><th scope="col">{{ xkey|capitalize }}</th>{% for s in series %}<th scope="col" class="num">{{ s.label }}</th>{% endfor %}{% if series|length > 1 %}<th scope="col" class="num">Total</th>{% endif %}</tr></thead>
+        <tbody>
+          {% for r in rows %}<tr><th scope="row">{{ r[xkey] }}</th>{% set ns = namespace(t=0) %}{% for s in series %}{% set ns.t = ns.t + (r[s.key] or 0) %}<td class="num">{{ r[s.key] or 0 }}</td>{% endfor %}{% if series|length > 1 %}<td class="num">{{ ns.t }}</td>{% endif %}</tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</figure>
+{%- endmacro %}
+
+{% macro badges(p) -%}
+<span class="badges">
+  {%- if p.scopus == 'Y' %}<span class="badge scopus" title="{{ p.scopus_status }}">Scopus</span>{% elif p.scopus == 'Unverified' %}<span class="badge warn" title="{{ p.scopus_status }}">Scopus?</span>{% endif -%}
+  {%- if p.quartile %}<span class="badge q" title="SJR quartile: {{ p.quartile_label }}">{{ p.quartile }}</span>{% endif -%}
+  {%- if p.wos and p.wos.startswith('Yes') %}<span class="badge wos" title="{{ p.wos_evidence }}">WoS {{ p.wos[5:-1] }}</span>{% endif -%}
+  {%- if p.aci == 'Y' %}<span class="badge aci" title="{{ p.aci_journal }}">ACI</span>{% endif -%}
+  {%- if p.status_v6 and p.status_v6.startswith('NEW') %}<span class="badge new" title="Added since inventory v6">New</span>{% endif -%}
+</span>
+{%- endmacro %}
+
+{% macro pub_item(p, show_dept=False) -%}
+<li class="pub">
+  <a class="pub-title" href="{{ url_for('cafsd.publication', pub_id=p.id) }}">{{ p.title }}</a>
+  <div class="pub-meta">
+    <span>{{ p.faculty|map('short_name')|join(', ') }}</span>
+    · <span>{{ p.date or p.year or 'Undated' }}</span>
+    {% if p.venue %}· <em>{{ p.venue }}</em>{% endif %}
+    {% if show_dept and p.department %}· {{ p.department }}{% endif %}
+  </div>
+  <div class="pub-foot">{{ badges(p) }}{% if p.gs_cites %}<span class="cites">{{ p.gs_cites }} citation{{ 's' if p.gs_cites != 1 }} (GS)</span>{% endif %}</div>
+</li>
+{%- endmacro %}
+
+{% macro stat(value, label, note=None) -%}
+<div class="stat"><span class="stat-value">{{ value }}</span><span class="stat-label">{{ label }}</span>{% if note %}<span class="stat-note">{{ note }}</span>{% endif %}</div>
+{%- endmacro %}

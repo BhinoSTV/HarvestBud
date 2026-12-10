@@ -1,0 +1,33 @@
+{% extends "cafsd/base.html" %}
+{% block title %}Methodology{% endblock %}
+{% block content %}
+<header class="page-head">
+  <h1>Methodology, sources and limits</h1>
+  <p class="lede">{{ readme.title }}. Every figure on this site comes from that workbook; this page reproduces its README so readers can judge what the numbers can and cannot support.</p>
+</header>
+{% for s in readme.sections %}
+<section class="panel">
+  <h2>{{ s.heading }}</h2>
+  <dl class="kv wide">
+    {% for label, text in s['items'] %}<dt>{{ label }}</dt><dd>{{ text }}</dd>{% endfor %}
+  </dl>
+</section>
+{% endfor %}
+<section class="panel">
+  <h2>Definitions used on this site</h2>
+  <dl class="kv wide">
+    <dt>Publication / work</dt><dd>A distinct output (article, chapter, proceedings paper, abstract, preprint) with at least one CAFSD faculty author. Earlier and final versions of the same paper are merged.</dd>
+    <dt>College vs department counts</dt><dd>The college total counts each work once. Department pages count a work for every department with an author on it, so department figures can sum to more than the college total.</dd>
+    <dt>Scopus-indexed</dt><dd>The venue's ISSN is on the October 2026 Scopus source list and the work's year is inside the venue's coverage.</dd>
+    <dt>Google Scholar vs traced citations</dt><dd>Google Scholar totals are the broadest count but carry no dates. Traced citations are the subset matched to a citing paper in Semantic Scholar or OpenCitations; they drive every per-year figure.</dd>
+  </dl>
+</section>
+<section class="panel">
+  <h2>Updating the site</h2>
+  <ol>
+    <li>Rebuild the inventory workbook with the scripts in <code>cafsd-research-monitoring/scripts/</code> and recalculate it in LibreOffice or Excel.</li>
+    <li>Run <code>python cafsd-research-monitoring/scripts/export_site_data.py</code> to regenerate <code>cafsd_site/data/site_data.json</code>.</li>
+    <li>Restart the web app. New quarterly report workbooks named <code>CAFSD_Q&lt;n&gt;_&lt;year&gt;_Accomplishments.xlsx</code> are picked up automatically.</li>
+  </ol>
+</section>
+{% endblock %}

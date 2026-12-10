@@ -1,0 +1,63 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import chart, stat %}
+{% block title %}Citations{% endblock %}
+{% block content %}
+<header class="page-head">
+  <h1>Citations</h1>
+  <p class="lede">Google Scholar counts <strong>{{ gs_total }}</strong> citations to CAFSD works. <strong>{{ traced }}</strong> of them could be traced to a specific citing paper in Semantic Scholar or OpenCitations, which gives the year and the citing venue. The rest are citations Scholar sees but no open index lists (theses, local journals).</p>
+</header>
+<div class="grid-2">
+  {{ chart("cites-split", "Traced citations per year, by the cited work's indexing", split,
+      [{"key": "scopus", "label": "To Scopus-indexed works"}, {"key": "non_scopus", "label": "To other works"}],
+      caption="Year = year the citing paper was published.") }}
+  {{ chart("citing-split", "Citing papers per year, by the citing venue's indexing", citing_split,
+      [{"key": "scopus", "label": "Citing venue in Scopus"}, {"key": "non_scopus", "label": "Citing venue not in Scopus"}],
+      caption="Citing venue checked against the Oct 2026 Scopus source list, with coverage years. Years with no citing paper are omitted.") }}
+</div>
+
+<section class="panel">
+  <h2>Traced citations by department and year</h2>
+  <div class="table-scroll">
+  <table class="data compact heat">
+    {% set shown = year_cols|select('ge', '2013')|list %}
+    <thead><tr><th scope="col">Department</th><th scope="col" class="num">≤2012</th>{% for y in shown %}<th scope="col" class="num">{{ y }}</th>{% endfor %}<th scope="col" class="num">Total</th></tr></thead>
+    <tbody>{% for d in by_dept %}
+      {% set ns = namespace(early=0) %}{% for y in year_cols if y < '2013' %}{% set ns.early = ns.early + d.years[y] %}{% endfor %}
+      <tr><th scope="row">{{ d.name }}</th><td class="num" data-v="{{ ns.early }}">{{ ns.early or '' }}</td>
+        {% for y in shown %}<td class="num" data-v="{{ d.years[y] }}">{{ d.years[y] or '' }}</td>{% endfor %}
+        <td class="num"><strong>{{ d.total }}</strong></td></tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+  <p class="note">Each work counted once, under its primary department. Cell shading is proportional to the count.</p>
+</section>
+
+<section class="panel">
+  <h2>Most-cited works (traced citing papers)</h2>
+  <ol class="ranked">{% for p in most_cited %}
+    <li><a href="{{ url_for('cafsd.publication', pub_id=p.id) }}">{{ p.title }}</a> <span class="muted">· {{ p.year }} · {{ p.traced_cites }} traced / {{ p.gs_cites }} GS</span></li>
+  {% endfor %}</ol>
+</section>
+
+<section class="panel">
+  <h2>All {{ citing|length }} traced citing papers</h2>
+  <form class="filters" id="cite-filters" onsubmit="return false">
+    <label class="f-search"><span>Search</span><input type="search" name="q" placeholder="Title or venue"></label>
+    <label class="check"><input type="checkbox" name="scopus"> <span>Citing venue in Scopus</span></label>
+  </form>
+  <p class="result-count"><strong id="cite-count">{{ citing|length }}</strong> of {{ citing|length }}</p>
+  <div class="table-scroll">
+  <table class="data" id="cite-table">
+    <thead><tr><th scope="col" class="num">Year</th><th scope="col">Citing paper</th><th scope="col">Venue</th><th scope="col">Scopus venue</th><th scope="col">Cites CAFSD work</th></tr></thead>
+    <tbody>{% for c in citing %}
+      <tr data-scopus="{{ 1 if c.scopus == 'Yes' else 0 }}" data-text="{{ [c.title, c.venue, c.cited_title]|select|join(' ')|lower }}">
+        <td class="num">{{ c.year or '—' }}</td>
+        <td>{% if c.doi %}<a href="https://doi.org/{{ c.doi }}" rel="noopener">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</td>
+        <td>{{ c.venue or '—' }}</td><td>{{ c.scopus }}</td>
+        <td><a href="{{ url_for('cafsd.publication', pub_id=c.cited_id) }}">{{ c.cited_title|truncate(70) }}</a><div class="muted small">{{ c.cited_dept }}</div></td>
+      </tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

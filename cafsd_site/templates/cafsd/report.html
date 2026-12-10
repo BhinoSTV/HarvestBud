@@ -1,0 +1,55 @@
+{% extends "cafsd/base.html" %}
+{% block title %}{{ rep.label }} report{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ url_for('cafsd.reports') }}">Reports</a> / {{ rep.label }}</nav>
+<header class="page-head">
+  <h1>{{ rep.summary[0][0] }}</h1>
+  <p class="lede">{{ rep.summary[1][0] }}</p>
+  <p><a class="button" href="{{ url_for('cafsd.download', name=rep.file) }}">Download report (.xlsx)</a> <button class="button ghost" onclick="window.print()">Print</button></p>
+</header>
+
+<div class="report-blocks">
+{% for blk in blocks %}
+<section class="panel report-block{{ ' wide' if blk.table }}">
+  <h2>{{ blk.heading }}</h2>
+  {% if blk.kv %}<dl class="kv report-kv">
+    {% for label, value, sub in blk.kv %}<dt {% if sub %}class="sub"{% endif %}>{{ label }}</dt><dd>{{ value|pct if (value is number and 0 < value < 1) else value }}</dd>{% endfor %}
+  </dl>{% endif %}
+  {% if blk.table %}<div class="table-scroll"><table class="data compact">
+    <thead><tr>{% for c in blk.table.head %}<th scope="col" {% if loop.index > blk.table.text_cols %}class="num"{% endif %}>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in blk.table.rows %}<tr>{% for c in r %}<td {% if c is number %}class="num"{% endif %}>{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>{% endif %}
+  {% for n in blk.notes %}<p class="note">{{ n }}</p>{% endfor %}
+</section>
+{% endfor %}
+</div>
+
+<section class="panel">
+  <h2>Publications in this quarter</h2>
+  <div class="table-scroll">
+  <table class="data">
+    <thead><tr><th scope="col">Date</th><th scope="col">Title</th><th scope="col">Venue</th><th scope="col">Type</th><th scope="col">Scopus</th><th scope="col">Quartile</th><th scope="col">WoS</th><th scope="col">ACI</th><th scope="col">Faculty</th></tr></thead>
+    <tbody>{% for p in rep.publications %}
+      <tr><td>{{ p['Publication date'] }}</td>
+        <td><a href="{{ url_for('cafsd.publication', pub_id=p['v7 #']) }}">{{ p.Title }}</a>{% if p.DOI %}<div class="small"><a href="https://doi.org/{{ p.DOI }}" rel="noopener">{{ p.DOI }}</a></div>{% endif %}</td>
+        <td>{{ p['Journal / venue'] }}</td><td>{{ p['Article Type'] }}</td><td>{{ p.Scopus }}</td><td>{{ p['Quartile (SJR)'] }}</td><td>{{ p.WOS }}</td><td>{{ p.ACI }}</td><td>{{ p['CAFSD faculty'] }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Citations received in this quarter (traced)</h2>
+  <div class="table-scroll">
+  <table class="data">
+    <thead><tr><th scope="col">Date</th><th scope="col">Citing paper</th><th scope="col">Venue</th><th scope="col">Scopus venue</th><th scope="col">Cited CAFSD work</th><th scope="col">Faculty</th></tr></thead>
+    <tbody>{% for c in rep.citations %}
+      <tr><td>{{ c['Citing date'] }}</td>
+        <td>{% if c['Citing DOI'] %}<a href="https://doi.org/{{ c['Citing DOI'] }}" rel="noopener">{{ c['Citing article'] }}</a>{% else %}{{ c['Citing article'] }}{% endif %}</td>
+        <td>{{ c['Citing venue'] }}</td><td>{{ c['Citing is Scopus?'] }}</td>
+        <td><a href="{{ url_for('cafsd.publication', pub_id=c['Cited v7 #']) }}">{{ c['Cited CAFSD work']|truncate(70) }}</a></td><td>{{ c['CAFSD faculty'] }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

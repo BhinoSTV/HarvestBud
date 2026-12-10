@@ -1,0 +1,39 @@
+{% extends "cafsd/base.html" %}
+{% block title %}Faculty{% endblock %}
+{% block content %}
+<header class="page-head">
+  <h1>Faculty</h1>
+  <p class="lede">All {{ faculty|length }} CAFSD faculty (Faculty Checklist, 2nd Sem A.Y. 2025–2026). Works shared by co-authors count for each of them.</p>
+</header>
+<form class="filters" id="fac-filters" onsubmit="return false">
+  <label class="f-search"><span>Search</span><input type="search" name="q" placeholder="Name"></label>
+  <label><span>Department</span>
+    <select name="dept"><option value="">All departments</option>
+      {% for d in departments %}<option>{{ d.name }}</option>{% endfor %}</select></label>
+  <label class="check"><input type="checkbox" name="publishing"> <span>With publications only</span></label>
+</form>
+<p class="result-count" aria-live="polite"><strong id="fac-count">{{ faculty|length }}</strong> of {{ faculty|length }} faculty · click a column heading to sort</p>
+<div class="table-scroll">
+<table class="data sortable" id="fac-table">
+  <thead><tr>
+    <th scope="col">Name</th><th scope="col">Department</th>
+    <th scope="col" class="num">Works</th><th scope="col" class="num">Scopus</th><th scope="col" class="num">Q1–Q2</th>
+    <th scope="col" class="num" title="Sum of Google Scholar citations of the works in this inventory">Citations</th>
+    <th scope="col" class="num" title="Total on the Google Scholar profile, which may include works outside this inventory">Profile citations</th>
+    <th scope="col">Scholar</th>
+  </tr></thead>
+  <tbody>
+  {% for f in faculty %}
+  <tr data-dept="{{ f.department }}" data-works="{{ f.works }}" data-text="{{ f.name|lower }}">
+    <th scope="row"><a href="{{ url_for('cafsd.faculty', slug=f.slug) }}">{{ f.name }}</a></th>
+    <td>{{ f.department }}</td>
+    <td class="num">{{ f.works }}</td><td class="num">{{ f.scopus }}</td><td class="num">{{ f.q1q2 }}</td>
+    <td class="num">{{ f.gs_cites }}</td><td class="num">{{ f.profile_cites if f.profile_cites is not none else '—' }}</td>
+    <td>{% if f.scholar %}<a href="{{ f.scholar }}" rel="noopener">Profile</a>{% else %}<span class="muted">—</span>{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="note">Faculty without a public Google Scholar profile are covered only where Crossref indexes their work by name. A zero may mean "not found", not "not published". Departments are asked to send their own lists to close this gap.</p>
+{% endblock %}

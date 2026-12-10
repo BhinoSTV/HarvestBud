@@ -1,0 +1,66 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import badges %}
+{% block title %}Publications{% endblock %}
+{% block content %}
+<header class="page-head">
+  <h1>Publications</h1>
+  <p class="lede">{{ pubs|length }} works by CAFSD faculty. Filter by department, year, index or article type; search matches title, venue, author and DOI.</p>
+</header>
+
+<form class="filters" id="pub-filters" role="search" onsubmit="return false">
+  <label class="f-search"><span>Search</span><input type="search" name="q" placeholder="Title, venue, author, DOI" value="{{ initial.get('q', '') }}"></label>
+  <label><span>Department</span>
+    <select name="dept"><option value="">All departments</option>
+      {% for d in departments %}<option value="{{ d.name }}" {% if initial.get('dept') == d.name %}selected{% endif %}>{{ d.name }}</option>{% endfor %}
+    </select></label>
+  <label><span>Year</span>
+    <select name="year"><option value="">All years</option>
+      {% for y in years %}<option {% if initial.get('year') == y|string %}selected{% endif %}>{{ y }}</option>{% endfor %}
+      <option value="undated" {% if initial.get('year') == 'undated' %}selected{% endif %}>Undated</option>
+    </select></label>
+  <label><span>Index</span>
+    <select name="index"><option value="">Any</option>
+      {% for v, l in [('scopus','Scopus'),('wos','Web of Science'),('aci','ACI'),('none','Not indexed')] %}<option value="{{ v }}" {% if initial.get('index') == v %}selected{% endif %}>{{ l }}</option>{% endfor %}
+    </select></label>
+  <label><span>Quartile</span>
+    <select name="quartile"><option value="">Any</option>
+      {% for q in ['Q1','Q2','Q3','Q4'] %}<option {% if initial.get('quartile') == q %}selected{% endif %}>{{ q }}</option>{% endfor %}
+    </select></label>
+  <label><span>Type</span>
+    <select name="type"><option value="">All types</option>
+      {% for t in types %}<option {% if initial.get('type') == t %}selected{% endif %}>{{ t }}</option>{% endfor %}
+    </select></label>
+  <button type="reset" class="button ghost small">Clear</button>
+</form>
+<p class="result-count" aria-live="polite"><strong id="pub-count">{{ pubs|length }}</strong> of {{ pubs|length }} works · <a href="#" id="pub-csv">Download these as CSV</a></p>
+
+<div class="table-scroll">
+<table class="data pubs-table" id="pub-table">
+  <thead><tr>
+    <th scope="col" class="num">Year</th><th scope="col">Publication</th><th scope="col">Indexing</th><th scope="col" class="num" title="Google Scholar citations, Dec 2026">Cites</th>
+  </tr></thead>
+  <tbody>
+  {% for p in pubs %}
+    <tr data-depts="|{{ p.depts|join('|') }}|"
+        data-year="{{ p.year or 'undated' }}"
+        data-scopus="{{ 1 if p.scopus == 'Y' else 0 }}"
+        data-wos="{{ 1 if p.wos and p.wos.startswith('Yes') else 0 }}"
+        data-aci="{{ 1 if p.aci == 'Y' else 0 }}"
+        data-quartile="{{ p.quartile or '' }}"
+        data-type="{{ p.article_type or '' }}"
+        data-text="{{ [p.title, p.venue, p.faculty|join(' '), p.doi, p.publisher]|select|join(' ')|lower }}"
+        data-csv='{{ {"id": p.id, "year": p.year, "date": p.date, "title": p.title, "venue": p.venue, "authors_cafsd": p.faculty|join("; "), "department": p.department, "article_type": p.article_type, "scopus": p.scopus, "quartile": p.quartile_label, "wos": p.wos, "aci": p.aci, "doi": p.doi, "gs_citations": p.gs_cites}|tojson }}'>
+      <td class="num">{{ p.year or '—' }}</td>
+      <td>
+        <a class="pub-title" href="{{ url_for('cafsd.publication', pub_id=p.id) }}">{{ p.title }}</a>
+        <div class="pub-meta">{{ p.faculty|map('short_name')|join(', ') }}{% if p.venue %} · <em>{{ p.venue }}</em>{% endif %} · {{ p.department }}</div>
+      </td>
+      <td>{{ badges(p) }}</td>
+      <td class="num">{{ p.gs_cites }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="empty" id="pub-empty" hidden>No publications match these filters.</p>
+{% endblock %}

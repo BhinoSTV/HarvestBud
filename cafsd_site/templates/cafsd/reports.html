@@ -1,0 +1,68 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import stat %}
+{% block title %}Reports{% endblock %}
+{% block content %}
+<header class="page-head">
+  <h1>Reports</h1>
+  <p class="lede">Quarterly accomplishment reports, the 2026 publication calendar, and the audit trail of what changed in the inventory.</p>
+</header>
+
+<section class="panel">
+  <h2>Quarterly accomplishment reports</h2>
+  <ul class="report-list">
+    {% for r in reports %}
+    <li><a class="button" href="{{ url_for('cafsd.report', slug=r.slug) }}">{{ r.label }} report</a>
+      <a href="{{ url_for('cafsd.download', name=r.file) }}">Download .xlsx</a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="panel">
+  <h2>2026 publications by quarter</h2>
+  <div class="quartiles">
+    {% for q, rows in quarters %}<a class="quartile" href="#q-{{ q|lower }}"><span class="stat-value">{{ rows|length }}</span><span>{{ q }}</span></a>{% endfor %}
+  </div>
+  {% for n in note %}<p class="note">{{ n }}</p>{% endfor %}
+  {% for q, rows in quarters if rows %}
+  <h3 id="q-{{ q|lower }}">{{ q }} <span class="muted">· {{ rows|length }} works, {{ rows|selectattr('Scopus', 'eq', 'Y')|list|length }} Scopus</span></h3>
+  <div class="table-scroll">
+  <table class="data">
+    <thead><tr><th scope="col">Date</th><th scope="col">Title</th><th scope="col">Venue</th><th scope="col">Scopus</th><th scope="col">Quartile</th><th scope="col">Faculty</th><th scope="col">Date basis</th></tr></thead>
+    <tbody>{% for r in rows %}
+      <tr><td>{{ r['Publication date'] }}</td>
+        <td><a href="{{ url_for('cafsd.publication', pub_id=r['Pub #']) }}">{{ r.Title }}</a></td>
+        <td>{{ r['Journal / venue'] or '—' }}</td><td>{{ r.Scopus }}</td><td>{{ r.Quartile or '—' }}</td>
+        <td>{{ r['CAFSD faculty'] }}</td><td class="small muted">{{ r['Date basis'] }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="panel">
+  <h2>Changes since inventory v6</h2>
+  <div class="table-scroll">
+  <table class="data">
+    <thead><tr><th scope="col" class="num">#</th><th scope="col">Change</th><th scope="col">Title</th><th scope="col">Faculty</th><th scope="col">Detail</th></tr></thead>
+    <tbody>{% for c in changelog %}
+      <tr><td class="num">{% if c['Pub #'] is number %}<a href="{{ url_for('cafsd.publication', pub_id=c['Pub #']) }}">{{ c['Pub #'] }}</a>{% else %}{{ c['Pub #'] }}{% endif %}</td>
+        <td>{{ c['Change type'] }}</td><td>{{ c.Title }}</td><td>{{ c.Faculty }}</td><td class="small">{{ c.Detail }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Excluded works</h2>
+  <p>Works that a public profile credited to CAFSD faculty but that were left out, with the reason.</p>
+  <div class="table-scroll">
+  <table class="data">
+    <thead><tr><th scope="col">Year</th><th scope="col">Title</th><th scope="col">Venue</th><th scope="col">Was credited to</th><th scope="col">Reason</th></tr></thead>
+    <tbody>{% for e in excluded %}
+      <tr><td>{{ e.Year }}</td><td>{% if e.DOI %}<a href="https://doi.org/{{ e.DOI }}" rel="noopener">{{ e.Title }}</a>{% else %}{{ e.Title }}{% endif %}</td>
+        <td>{{ e['Journal / venue'] or '—' }}</td><td>{{ e['Was credited to'] }}</td><td class="small">{{ e['Reason excluded'] }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

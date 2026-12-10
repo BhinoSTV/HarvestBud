@@ -1,0 +1,31 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import chart, stat, pub_item %}
+{% block title %}{{ person.name }}{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ url_for('cafsd.faculty_list') }}">Faculty</a> / {{ person.name }}</nav>
+<header class="page-head">
+  <h1>{{ person.name }}</h1>
+  <p class="lede">{% if dept %}<a href="{{ url_for('cafsd.department', slug=dept.slug) }}">{{ dept.name }}</a>{% endif %}
+    {% if person.scholar %} · <a href="{{ person.scholar }}" rel="noopener">Google Scholar profile</a>{% endif %}</p>
+</header>
+{% if pubs %}
+<div class="stats">
+  {{ stat(stats.works, "Publications") }}
+  {{ stat(stats.scopus, "Scopus-indexed") }}
+  {{ stat(stats.q1q2, "Q1–Q2 journals") }}
+  {{ stat(stats.wos, "Web of Science Core") }}
+  {{ stat(stats.gs_cites, "Citations (GS, these works)") }}
+  {% if person.profile_cites is not none %}{{ stat(person.profile_cites, "Scholar profile citations", person.profile_cites_2021 ~ " since 2021") }}{% endif %}
+</div>
+{% if per_year|length > 1 %}
+{{ chart("person-year", "Publications per year", per_year,
+    [{"key": "scopus", "label": "Scopus-indexed"}, {"key": "other", "label": "Not Scopus-indexed"}]) }}
+{% endif %}
+<section class="panel">
+  <h2>Publications</h2>
+  <ol class="pubs">{% for p in pubs %}{{ pub_item(p) }}{% endfor %}</ol>
+</section>
+{% else %}
+<p class="panel empty-state">No publication by {{ person.name }} was found in Google Scholar or Crossref. This reflects public-index coverage, not necessarily research output; send the citation details to the college research office to add a work.</p>
+{% endif %}
+{% endblock %}

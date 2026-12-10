@@ -1,0 +1,96 @@
+{% extends "cafsd/base.html" %}
+{% from "cafsd/_macros.html" import chart, stat, pub_item %}
+{% block title %}Overview{% endblock %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">Mariano Marcos State University · Batac &amp; Dingras</p>
+  <h1>Research output of the College of Agriculture, Food and Sustainable Development</h1>
+  <p class="lede">Every publication and traceable citation of the college's {{ college.faculty }} faculty across {{ departments|length }} departments, with Scopus, Web of Science and ASEAN Citation Index coverage checked work by work.</p>
+  <p class="hero-actions">
+    <a class="button" href="{{ url_for('cafsd.publications') }}">Browse {{ college.works }} publications</a>
+    <a class="button ghost" href="{{ url_for('cafsd.report', slug='2026-q3') }}">Q3 2026 accomplishment report</a>
+  </p>
+</section>
+
+<section aria-labelledby="kpi-h">
+  <h2 id="kpi-h" class="visually-hidden">College totals</h2>
+  <div class="stats">
+    {{ stat(college.works, "Publications", "each work counted once") }}
+    {{ stat(college.scopus, "Scopus-indexed", ((college.scopus / college.works * 100)|round|int) ~ "% of works") }}
+    {{ stat(college.q1q2, "Q1–Q2 journals", "SJR quartile") }}
+    {{ stat(college.wos, "Web of Science Core", "SCIE / SSCI / ESCI") }}
+    {{ stat(college.aci, "ASEAN Citation Index") }}
+    {{ stat(college.gs_cites, "Citations (Google Scholar)", traced ~ " traced to a citing paper") }}
+    {{ stat(college.publishing ~ " / " ~ college.faculty, "Faculty with a publication") }}
+  </div>
+</section>
+
+<div class="grid-2">
+  {{ chart("pubs-year", "Publications per year, 2008–2026",
+      per_year,
+      [{"key": "scopus", "label": "Scopus-indexed"}, {"key": "other", "label": "Not Scopus-indexed"}],
+      caption="Not shown: " ~ early ~ " works published before 2008 and " ~ undated ~ " undated works. 2026 counts works found up to 10 Dec 2026.") }}
+  {{ chart("cites-year", "Traced citations received per year",
+      cites_split,
+      [{"key": "scopus", "label": "To Scopus-indexed works"}, {"key": "non_scopus", "label": "To other works"}],
+      caption="Citing papers found in Semantic Scholar and OpenCitations, by the citing paper's year (" ~ traced ~ " in total). Google Scholar counts " ~ college.gs_cites ~ " but does not release dates.") }}
+</div>
+
+<section class="panel" aria-labelledby="dept-h">
+  <div class="panel-head">
+    <h2 id="dept-h">Departments</h2>
+  </div>
+  <div class="table-scroll">
+  <table class="data sortable">
+    <thead><tr>
+      <th scope="col">Department</th><th scope="col" class="num">Faculty</th><th scope="col" class="num">Publishing</th>
+      <th scope="col" class="num">Works</th><th scope="col" class="num">Scopus</th><th scope="col" class="num">Q1–Q2</th>
+      <th scope="col" class="num">WoS</th><th scope="col" class="num">ACI</th><th scope="col" class="num">GS citations</th>
+    </tr></thead>
+    <tbody>
+      {% for d in departments %}
+      <tr>
+        <th scope="row"><a href="{{ url_for('cafsd.department', slug=d.slug) }}">{{ d.name }}</a></th>
+        <td class="num">{{ d.faculty }}</td><td class="num">{{ d.publishing }}</td><td class="num">{{ d.works }}</td>
+        <td class="num">{{ d.scopus }}</td><td class="num">{{ d.q1q2 }}</td><td class="num">{{ d.wos }}</td>
+        <td class="num">{{ d.aci }}</td><td class="num">{{ d.gs_cites }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+    <tfoot><tr>
+      <th scope="row">College (each work once)</th><td class="num">{{ college.faculty }}</td><td class="num">{{ college.publishing }}</td>
+      <td class="num">{{ college.works }}</td><td class="num">{{ college.scopus }}</td><td class="num">{{ college.q1q2 }}</td>
+      <td class="num">{{ college.wos }}</td><td class="num">{{ college.aci }}</td><td class="num">{{ college.gs_cites }}</td>
+    </tr></tfoot>
+  </table>
+  </div>
+  {% for n in dept_note %}<p class="note">{{ n }}</p>{% endfor %}
+</section>
+
+<div class="grid-2">
+  <section class="panel" aria-labelledby="mix-h">
+    <h2 id="mix-h">What the college publishes</h2>
+    <table class="data compact">
+      <thead><tr><th scope="col">Article type</th><th scope="col" class="num">Works</th></tr></thead>
+      <tbody>{% for t, n in types %}<tr><td>{{ t }}</td><td class="num">{{ n }}</td></tr>{% endfor %}</tbody>
+    </table>
+    <h3>Scopus works by journal quartile (SJR)</h3>
+    <div class="quartiles">
+      {% for q, n in quartiles %}<a class="quartile" href="{{ url_for('cafsd.publications', quartile=q) }}"><span class="stat-value">{{ n }}</span><span>{{ q }}</span></a>{% endfor %}
+    </div>
+    <p class="note">Quartile is the journal's best SJR quartile in the latest year available, not the paper's own rank.</p>
+  </section>
+  <section class="panel" aria-labelledby="cited-h">
+    <h2 id="cited-h">Most cited works</h2>
+    <ol class="pubs">{% for p in top_cited %}{{ pub_item(p) }}{% endfor %}</ol>
+  </section>
+</div>
+
+<section class="panel" aria-labelledby="recent-h">
+  <div class="panel-head">
+    <h2 id="recent-h">Latest 2026 publications</h2>
+    <a href="{{ url_for('cafsd.publications', year=2026) }}">All 2026 works →</a>
+  </div>
+  <ol class="pubs">{% for p in recent %}{{ pub_item(p, show_dept=True) }}{% endfor %}</ol>
+</section>
+{% endblock %}

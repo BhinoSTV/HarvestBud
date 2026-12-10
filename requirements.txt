@@ -1,2 +1,3 @@
-Flask
+Flask>=2.3
 gunicorn
+openpyxl  # only for cafsd-research-monitoring/scripts/export_site_data.py
