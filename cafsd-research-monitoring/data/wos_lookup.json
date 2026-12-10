@@ -1,0 +1,415 @@
+{
+"0022-1260": {
+"jid": "21076",
+"title": "JOURNAL OF GENERAL AND APPLIED MICROBIOLOGY",
+"indexes": [
+"SCIE"
+],
+"issn": "0022-1260",
+"eissn": "1349-8037"
+},
+"0022-5142": {
+"jid": "14219",
+"title": "JOURNAL OF THE SCIENCE OF FOOD AND AGRICULTURE",
+"indexes": [
+"SCIE"
+],
+"issn": "0022-5142",
+"eissn": "1097-0010"
+},
+"0031-7454": null,
+"0048-3753": null,
+"0115-463X": {
+"jid": "2928",
+"title": "Philippine Journal of Crop Science",
+"indexes": [
+"SCIE"
+],
+"issn": "0115-463X",
+"eissn": "Category:"
+},
+"0116-0710": null,
+"0167-1987": {
+"jid": "574",
+"title": "SOIL & TILLAGE RESEARCH",
+"indexes": [
+"SCIE"
+],
+"issn": "0167-1987",
+"eissn": "1879-3444"
+},
+"0167-6903": {
+"jid": "15850",
+"title": "PLANT GROWTH REGULATION",
+"indexes": [
+"SCIE"
+],
+"issn": "0167-6903",
+"eissn": "1573-5087"
+},
+"0718-3429": null,
+"0859-3132": null,
+"0957-8811": {
+"jid": "17911",
+"title": "European Journal of Development Research",
+"indexes": [
+"SSCI"
+],
+"issn": "0957-8811",
+"eissn": "1743-9728"
+},
+"0960-7412": {
+"jid": "2662",
+"title": "PLANT JOURNAL",
+"indexes": [
+"SCIE"
+],
+"issn": "0960-7412",
+"eissn": "1365-313X"
+},
+"0970-4884": null,
+"0971-765X": null,
+"0972-1045": null,
+"0973-7510": {
+"jid": "6207",
+"title": "Journal of Pure and Applied Microbiology",
+"indexes": [
+"ESCI"
+],
+"issn": "0973-7510",
+"eissn": "2581-690X"
+},
+"1097-0010": {
+"jid": "14219",
+"title": "JOURNAL OF THE SCIENCE OF FOOD AND AGRICULTURE",
+"indexes": [
+"SCIE"
+],
+"issn": "0022-5142",
+"eissn": "1097-0010"
+},
+"1161-0301": {
+"jid": "9302",
+"title": "EUROPEAN JOURNAL OF AGRONOMY",
+"indexes": [
+"SCIE"
+],
+"issn": "1161-0301",
+"eissn": "1873-7331"
+},
+"1229-2818": null,
+"1343-943X": {
+"jid": "17854",
+"title": "PLANT PRODUCTION SCIENCE",
+"indexes": [
+"SCIE"
+],
+"issn": "1343-943X",
+"eissn": "1349-1008"
+},
+"1349-1008": {
+"jid": "17854",
+"title": "PLANT PRODUCTION SCIENCE",
+"indexes": [
+"SCIE"
+],
+"issn": "1343-943X",
+"eissn": "1349-1008"
+},
+"1349-8037": {
+"jid": "21076",
+"title": "JOURNAL OF GENERAL AND APPLIED MICROBIOLOGY",
+"indexes": [
+"SCIE"
+],
+"issn": "0022-1260",
+"eissn": "1349-8037"
+},
+"1365-313X": {
+"jid": "2662",
+"title": "PLANT JOURNAL",
+"indexes": [
+"SCIE"
+],
+"issn": "0960-7412",
+"eissn": "1365-313X"
+},
+"1573-5087": {
+"jid": "15850",
+"title": "PLANT GROWTH REGULATION",
+"indexes": [
+"SCIE"
+],
+"issn": "0167-6903",
+"eissn": "1573-5087"
+},
+"1686-5456": null,
+"1686-6576": null,
+"1743-9728": {
+"jid": "17911",
+"title": "European Journal of Development Research",
+"indexes": [
+"SSCI"
+],
+"issn": "0957-8811",
+"eissn": "1743-9728"
+},
+"1755-1307": null,
+"1755-1315": null,
+"1814-5868": null,
+"1865-0473": {
+"jid": "17055",
+"title": "Earth Science Informatics",
+"indexes": [
+"SCIE"
+],
+"issn": "1865-0473",
+"eissn": "1865-0481"
+},
+"1865-0481": {
+"jid": "17055",
+"title": "Earth Science Informatics",
+"indexes": [
+"SCIE"
+],
+"issn": "1865-0473",
+"eissn": "1865-0481"
+},
+"1874-0707": null,
+"1874-2858": null,
+"1995-6983": null,
+"2012-0060": null,
+"2053-5805": null,
+"2053-5813": null,
+"2073-4425": {
+"jid": "14195",
+"title": "Genes",
+"indexes": [
+"SCIE"
+],
+"issn": "eISSN:",
+"eissn": "2073-4425"
+},
+"2073-4441": {
+"jid": "15353",
+"title": "Water",
+"indexes": [
+"SCIE"
+],
+"issn": "eISSN:",
+"eissn": "2073-4441"
+},
+"2077-0472": {
+"jid": "15544",
+"title": "Agriculture-Basel",
+"indexes": [
+"SCIE"
+],
+"issn": "eISSN:",
+"eissn": "2077-0472"
+},
+"2079-9276": {
+"jid": "11962",
+"title": "Resources-Basel",
+"indexes": [
+"ESCI"
+],
+"issn": "eISSN:",
+"eissn": "2079-9276"
+},
+"2085-191X": null,
+"2094-8271": null,
+"2159-5828": null,
+"2164-5795": null,
+"2189-0102": {
+"jid": "809",
+"title": "Horticulture Journal",
+"indexes": [
+"SCIE"
+],
+"issn": "2189-0102",
+"eissn": "2189-0110"
+},
+"2189-0110": {
+"jid": "809",
+"title": "Horticulture Journal",
+"indexes": [
+"SCIE"
+],
+"issn": "2189-0102",
+"eissn": "2189-0110"
+},
+"2199-7373": null,
+"2199-7381": null,
+"2212-4292": {
+"jid": "11597",
+"title": "Food Bioscience",
+"indexes": [
+"SCIE"
+],
+"issn": "2212-4292",
+"eissn": "2212-4306"
+},
+"2244-0410": {
+"jid": "5823",
+"title": "Mindanao Journal of Science and Technology",
+"indexes": [
+"ESCI"
+],
+"issn": "2244-0410",
+"eissn": "2449-3686"
+},
+"2296-6463": {
+"jid": "14943",
+"title": "Frontiers in Earth Science",
+"indexes": [
+"SCIE"
+],
+"issn": "eISSN:",
+"eissn": "2296-6463"
+},
+"2317-1537": {
+"jid": "20874",
+"title": "Journal of Seed Science",
+"indexes": [
+"SCIE"
+],
+"issn": "2317-1537",
+"eissn": "2317-1545"
+},
+"2317-1545": {
+"jid": "20874",
+"title": "Journal of Seed Science",
+"indexes": [
+"SCIE"
+],
+"issn": "2317-1537",
+"eissn": "2317-1545"
+},
+"2338-7610": null,
+"2338-9427": {
+"jid": "8336",
+"title": "Indonesian Journal of Pharmacy",
+"indexes": [
+"ESCI"
+],
+"issn": "2338-9486",
+"eissn": "2338-9427"
+},
+"2338-9486": {
+"jid": "8336",
+"title": "Indonesian Journal of Pharmacy",
+"indexes": [
+"ESCI"
+],
+"issn": "2338-9486",
+"eissn": "2338-9427"
+},
+"2348-1900": {
+"jid": "10885",
+"title": "Plant Science Today",
+"indexes": [
+"ESCI"
+],
+"issn": "2348-1900",
+"eissn": "2348-1900"
+},
+"2352-5398": null,
+"2357-0903": null,
+"2384-1397": null,
+"2386-1282": null,
+"2408-2384": null,
+"2447-0228": null,
+"2449-3686": {
+"jid": "5823",
+"title": "Mindanao Journal of Science and Technology",
+"indexes": [
+"ESCI"
+],
+"issn": "2244-0410",
+"eissn": "2449-3686"
+},
+"2454-1761": null,
+"2455-6939": null,
+"2507-9638": null,
+"2520-0860": null,
+"2524-342X": null,
+"2524-3438": null,
+"2575-6265": {
+"jid": "25436",
+"title": "Plant\u007fEnvironment Interactions",
+"indexes": [
+"ESCI"
+],
+"issn": "2575-6265",
+"eissn": "2575-6265"
+},
+"2576-098X": {
+"jid": "7282",
+"title": "Microbiology Resource Announcements",
+"indexes": [
+"ESCI"
+],
+"issn": "eISSN:",
+"eissn": "2576-098X"
+},
+"2581-4478": null,
+"2581-690X": {
+"jid": "6207",
+"title": "Journal of Pure and Applied Microbiology",
+"indexes": [
+"ESCI"
+],
+"issn": "0973-7510",
+"eissn": "2581-690X"
+},
+"2582-2160": null,
+"2617-4472": null,
+"2617-7277": null,
+"2619-7731": null,
+"2666-1543": {
+"jid": "6186",
+"title": "Journal of Agriculture and Food Research",
+"indexes": [
+"ESCI"
+],
+"issn": "2666-1543",
+"eissn": "2666-1543"
+},
+"2673-0014": null,
+"2753-8095": {
+"jid": "25102",
+"title": "Sustainable Food Technology",
+"indexes": [
+"ESCI"
+],
+"issn": "N/A",
+"eissn": "2753-8095"
+},
+"2773-8752": null,
+"2788-4538": null,
+"2788-4546": null,
+"2810-0271": null,
+"2980-437X": null,
+"3082-3765": null,
+"3155-7759": null,
+"0041-3216": {
+"jid": "10630",
+"title": "TROPICAL AGRICULTURE",
+"indexes": [
+"ESCI"
+],
+"issn": "0041-3216",
+"eissn": "0041-3216"
+},
+"1835-2693": null,
+"1071-2690": {
+"jid": "17008",
+"title": "IN VITRO CELLULAR & DEVELOPMENTAL BIOLOGY-ANIMAL",
+"indexes": [
+"SCIE"
+],
+"issn": "1071-2690",
+"eissn": "1543-706X"
+}
+}

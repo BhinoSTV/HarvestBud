@@ -1,0 +1,5461 @@
+{
+"W002": {
+"ratio": 1.0,
+"DOI": "10.31830/2454-1761.2026.cr-1149",
+"title": "Influence of salicylic acid and hydropriming on germination and seedling vigour of four rice (Oryza sativa) varieties after storage",
+"container": "Crop Research",
+"publisher": "Gaurav Publications",
+"issn_p": "0970-4884",
+"issn_e": "2454-1761",
+"isbn": null,
+"volume": "VOLUME 61",
+"issue": "ISSUE 5 AND 6 (SEP AND NOV) 2026",
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+10,
+18
+],
+"print": [
+null
+],
+"issued": [
+2026,
+10,
+18
+],
+"url": "https://doi.org/10.31830/2454-1761.2026.cr-1149",
+"cr_cites": 0,
+"authors": [
+[
+"TOMAS",
+"MARCEL B.",
+[]
+],
+[
+"ROSALES",
+"RAYMUND JULIUS G.",
+[]
+]
+],
+"abstract": "Seed deterioration during storage can reduce germination and seedling vigour, affecting uniform crop establishment in rice. Seed priming with hydropriming and salicylic acid can improve germination and early seedling growth, but varietal responses may differ. Therefore, the present study evaluated these priming methods in four rice varieties after 30 days of storage. Thus, this study was conducted to evaluate the effects of hydropriming and salicylic acid on four Philippine rice varieties (NSIC Rc 160, Rc 218, Rc 222, and Rc 402) before and after 30 days of ambient storage (temperature: 28\u00b1 2 \u00b0C; relative humidity: 65 \u00b1 5%) on seed germination and seedling vigour. Seed priming was done for 48 h. Unprimed seeds served as the control. The primed and unprimed seeds were arranged in a Completely Randomized Design in four replications. Results show that after 30 days of storage, salicylic acid improved the standard germination and germination index of the four rice varieties. During the same observation period, hydropriming induced seedling elongation in NSIC Rc 160. Hydropriming and salicylic acid improved root elongation in NSIC Rc 160 and Rc 402. Improved seedling vigour index-I was observed in all the rice varieties, but more responsive and more vigorous seedlings were only evident in salicylic acid-primed seeds of NSIC Rc 402. Application of salicylic acid is recommended for NSIC Rc 402 to produce more vigorous rice seedlings. For the other rice varieties, the seed priming method was no longer needed. However, without storage, either hydropriming or salicylic acid is needed to obtain more vigorous seedlings.",
+"relation": null
+},
+"W003": {
+"ratio": 1.0,
+"DOI": "10.21203/rs.3.rs-11240114/v1",
+"title": "Delayed seed germination and inhibited shoot emergence in glutinous corn (Zea mays L.) due to induced drought stress",
+"container": null,
+"publisher": "Springer Science and Business Media LLC",
+"issn_p": null,
+"issn_e": null,
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "posted-content",
+"online": [
+null
+],
+"print": [
+null
+],
+"issued": [
+2026,
+10,
+6
+],
+"url": "https://doi.org/10.21203/rs.3.rs-11240114/v1",
+"cr_cites": 0,
+"authors": [
+[
+"Bucao",
+"Jan Rowin",
+[
+"Mariano Marcos State University"
+]
+],
+[
+"Rosales",
+"Raymund Julius",
+[
+"Mariano Marcos State University"
+]
+],
+[
+"Pascua",
+"Glisten Faith",
+[
+"Mariano Marcos State University"
+]
+]
+],
+"abstract": "Abstract A study on the effect of induced drought stress on corn (MMSU Glut1 variety) seeds was conducted. It was conducted to determine the effect of seed priming methods and durations on the seed germination rate, seedling (root and shoot) elongation, root count per seedling, and seedling vigor index. Seeds were separately primed with potassium nitrate (KNO3) and hydropriming for different priming durations (8, 12, and 24 h). Unprimed seeds served as the control. The primed and unprimed seeds were exposed to drought stress with and without priming. They were arranged in a Completely Randomized Design with four replications under ambient conditions (temperature: 28 \u00b1 2 \u00b0C; relative humidity: 65 \u00b1 5%). Results show that seed priming improved the standard germination of corn seeds under drought stress conditions, but there was no improvement in the germination index. Moreover, under these conditions, it delayed germination. Likewise, drought stress impeded shoot growth, but with the aid of seed priming, root growth was observed. Without stress, seed priming improved shoot elongation using 8 h of KNO3 priming. Under similar conditions, 12 h of hydropriming produced longer roots at seven days after sowing. However, root growth (root length and root count per seedling) was reduced due to drought stress, but the use of 8 h of KNO3 priming resulted in longer roots than the other primed and unprimed seeds. Under non-drought stress conditions, longer seedlings were observed in seeds primed with 12 h of hydropriming owing to their longer roots. Vigorous seedlings were produced using 12 h of hydropriming with SVI-I and 12 h of either KNO3 or hydropriming with SVI-II. Corn farmers have the option to either use KNO3 or hydropriming, but it is recommended to use hydropriming due to its availability.",
+"relation": null
+},
+"W004": {
+"ratio": 1.0,
+"DOI": "10.31830/2454-1761.2026.cr-1094",
+"title": "Influence of seed priming agents on germination and seedling vigour in cucumber (Cucumis sativus)",
+"container": "Crop Research",
+"publisher": "Gaurav Publications",
+"issn_p": "0970-4884",
+"issn_e": "2454-1761",
+"isbn": null,
+"volume": "VOLUME 61",
+"issue": "ISSUE 1 AND 2 (JAN & MAR) 2026",
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+3,
+7
+],
+"print": [
+null
+],
+"issued": [
+2026,
+3,
+7
+],
+"url": "https://doi.org/10.31830/2454-1761.2026.cr-1094",
+"cr_cites": 0,
+"authors": [
+[
+"TACBIAN",
+"DJETRINA Y.",
+[]
+],
+[
+"ROSALES",
+"RAYMUND JULIUS G.",
+[]
+],
+[
+"BALBAS",
+"CHRISTIAN BUTCH ANDREW A.",
+[]
+],
+[
+"PASCUA",
+"GLISTEN FAITH S.",
+[]
+],
+[
+"BANGAYAN",
+"JOHN MARLO M.",
+[]
+],
+[
+"GREGORIO-BALBAS",
+"MICAH BENIZE S.",
+[]
+],
+[
+"PUNGTILAN",
+"AIRA LILAC I.",
+[]
+]
+],
+"abstract": "Cucumber is an important crop in the Philippines, yet poor seedling vigour from unprimed seeds often limits germination and overall productivity. Seed priming techniques such as hydropriming, gibberellic acid (GA\u2083), and calcium chloride (CaCl\u2082) have shown potential to enhance germination and seedling growth, but their effectiveness varies with cultivar. Based on this, a study was conducted to evaluate the germination and seedling vigour of cucumber after seed priming. Three priming methods (GA3, CaCl2, and hydropriming) were applied to cucumber seeds (Pegasus F1). Three concentrations (6.25, 12.50, and 25 ppm) of GA3 and two concentrations (200 and 400 ppm) of CaCl2 were used, whereas unprimed seeds served as the control. The seeds were primed for 3 h. Ambient condition was used to grow the primed and unprimed seeds. A Completely Randomized Design in 4 replicates was employed. An improved germination index and early seed germination were observed by exposing the seeds to priming. The three seed priming techniques hasten the germination with low mean germination time than the unprimed seeds. Moreover, at 8 days after sowing (DAS), hydropriming, GA\u2083, and CaCl\u2082 induced the growth of secondary root count per seedling. At DAS, 12.50 ppm GA3 produced longer roots and seedlings. Likewise, GA3 concentration produced more vigorous seedlings than the other seed priming techniques. Cucumber growers may consider using 12.50 ppm GA3 for vigorous seedlings.",
+"relation": null
+},
+"W005": {
+"ratio": 1.0,
+"DOI": "10.1007/978-981-92-1253-8_1",
+"title": "Hydropriming (Normal and Hydrogen-Rich Water) as a Technique to Improve Germination and Seedling Characteristics, and Antioxidants in Crops",
+"container": "Seed Priming - A Sustainable Approach to Agriculture : Volume 1",
+"publisher": "Springer Nature Singapore",
+"issn_p": null,
+"issn_e": null,
+"isbn": [
+"9789819212521",
+"9789819212538"
+],
+"volume": null,
+"issue": null,
+"page": "1-8",
+"type": "book-chapter",
+"online": [
+2026,
+7,
+2
+],
+"print": [
+2026
+],
+"issued": [
+2026
+],
+"url": "https://doi.org/10.1007/978-981-92-1253-8_1",
+"cr_cites": 0,
+"authors": [
+[
+"Rosales",
+"Raymund Julius G.",
+[]
+]
+],
+"abstract": "",
+"relation": {
+"is-part-of": [
+{
+"id-type": "doi",
+"id": "https://doi.org/10.1007/978-981-92-1253-8",
+"asserted-by": "object"
+}
+]
+}
+},
+"W006": {
+"ratio": 1.0,
+"DOI": "10.31830/2454-1761.2026.cr-1101",
+"title": "Improved germination, seedling length, and vigor index in eggplant (Solanum melongena L.) using Lacticaseibacillus paracasei and hydropriming",
+"container": "Crop Research",
+"publisher": "Gaurav Publications",
+"issn_p": "0970-4884",
+"issn_e": "2454-1761",
+"isbn": null,
+"volume": "VOLUME 61",
+"issue": "ISSUE 3 & 4 (MAY & JULY) 2026",
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+6,
+28
+],
+"print": [
+null
+],
+"issued": [
+2026,
+6,
+28
+],
+"url": "https://doi.org/10.31830/2454-1761.2026.cr-1101",
+"cr_cites": 0,
+"authors": [
+[
+"PERALTA",
+"JEREMIE L.",
+[]
+],
+[
+"ROSALES",
+"RAYMUND JULIUS G.",
+[]
+],
+[
+"PUNGTILAN",
+"AIRA LILAC I.",
+[]
+],
+[
+"BALBAS",
+"CHRISTIAN BUTCH ANDREW A.",
+[]
+],
+[
+"BUCAO",
+"DIONISIO S.",
+[]
+]
+],
+"abstract": "Lacticaseibacillus paracasei, as a biopriming agent, and hydropriming were used to evaluate their impact on the seedling vigor of eggplant (Cleopatra F1). Different priming periods (0.5, 3.5, 6.5, and 9.5 h) were used, whereas unprimed seeds served as the control. Seeds were arranged in a Completely Randomized Design with four replications. Ambient conditions (temperature: 30 \u00b1 2 \u00b0Cand relative humidity: 65 \u00b1 5%) of the Postharvest and Seed Technology were used. Results showed that hydropriming and biopriming had different effects on seed and seedling vigor parameters. A 3.5 h of hydropriming was enough to produce more than 85% germination percentage compared to biopriming. Hydropriming for 9.5 h improved the germination index as compared to unprimed and biopriming, except for 9.5 h. The former showed a similar germination index to the other priming periods. Faster germination was observed in 6.5 h of hydropriming than without priming. Hydropriming (9.5 h) and biopriming (0.5 h) induced root elongation. However, shoot elongation was stimulated by biopriming at 0.5 h. Biopriming at 0.5 h produced longer seedlings than the hydroprimed and unprimed seeds. But vigorous seedlings were observed in seeds with 3.5 h of hydropriming. Based on the results, hydropriming using 3.5 h can be used to produce vigorous seedlings.",
+"relation": null
+},
+"W007": {
+"ratio": 1.0,
+"DOI": "10.31830/2454-1761.2026.cr-1106",
+"title": "Postharvest maturation with different fruit maturity stages improved seed germination and seedling vigor in tomato (Solanum lycopersicum Mill.)",
+"container": "Crop Research",
+"publisher": "Gaurav Publications",
+"issn_p": "0970-4884",
+"issn_e": "2454-1761",
+"isbn": null,
+"volume": "VOLUME 61",
+"issue": "ISSUE 3 & 4 (MAY & JULY) 2026",
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+6,
+28
+],
+"print": [
+null
+],
+"issued": [
+2026,
+6,
+28
+],
+"url": "https://doi.org/10.31830/2454-1761.2026.cr-1106",
+"cr_cites": 0,
+"authors": [
+[
+"FLORENTINO",
+"OLIVE JENINE",
+[]
+],
+[
+"ROSALES",
+"RAYMUND JULIUS",
+[]
+],
+[
+"GREGORIO-BALBAS",
+"MICAH BENIZE",
+[]
+],
+[
+"BALBAS",
+"CHRISTIAN BUTCH ANDREW",
+[]
+],
+[
+"PASCUA",
+"GLISTEN FAITH",
+[]
+],
+[
+"PUNGTILAN",
+"AIRA LILAC",
+[]
+]
+],
+"abstract": "Three fruit stages (with peel colors of green mature, break stage, and red (fully ripe)) as indicators of maturity were used and stored for 5, 10, and 15 days under ambient conditions (temperature: 28 \u00b1 2 \u00b0C; relative humidity: 60 \u00b1 5%) to determine their impact on the germination and seedling vigor of the native tomato variety. Fruits of the native tomato that were not stored are used as a control. The fruits were arranged in a Completely Randomized Design in four replicates. Fully ripe fruits without postharvest maturation produced a higher standard germination. However, postharvest maturation of tomato fruits for 10 days was needed to improve germination of green mature and breaker stage fruit. Moreover, 5 days of postharvest maturation period of breaker stage and ripe fruits enhanced the germination index. Ten days of storage were required to stimulate a higher germination index in green mature fruits. Breaker stage maturity of tomato had the least mean germination time with or without postharvest maturation. With and without postharvest maturation for green mature and fully ripe fruits stimulated longer seedlings, whereas breaker stage fruits do not need storage. Vigorous seedlings were produced from green mature + 10 days, breaker stage + 5 days, and ripe + no storage. Thus, postharvest maturation offers a comparative advantage over no storage, which can avoid pest infestation and unpredictable weather conditions, which have an impact on seedling vigor. Benefits that can be offered by the postharvest maturation are higher germination, longer seedlings, and vigorous seedlings for all three fruit maturity stages.",
+"relation": null
+},
+"W008": {
+"ratio": 1.0,
+"DOI": "10.31830/2454-1761.2026.cr-1119",
+"title": "Influence of fermented Sargassum spp. on growth and fresh yield of radish microgreens",
+"container": "Crop Research",
+"publisher": "Gaurav Publications",
+"issn_p": "0970-4884",
+"issn_e": "2454-1761",
+"isbn": null,
+"volume": "VOLUME 61",
+"issue": "ISSUE 3 & 4 (MAY & JULY) 2026",
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+6,
+28
+],
+"print": [
+null
+],
+"issued": [
+2026,
+6,
+28
+],
+"url": "https://doi.org/10.31830/2454-1761.2026.cr-1119",
+"cr_cites": 0,
+"authors": [
+[
+"APONGOL",
+"VEE JAY S.",
+[]
+],
+[
+"ROSALES",
+"RAYMUND JULIUS G.",
+[]
+],
+[
+"PUNGTILAN",
+"AIRA LILAC I.",
+[]
+],
+[
+"BALBAS",
+"CHRISTIAN BUTCH ANDREW A.",
+[]
+],
+[
+"BANGAYAN",
+"JOHN MARLO M.",
+[]
+],
+[
+"PASCUA",
+"GLISTEN FAITH S.",
+[]
+]
+],
+"abstract": "The rising demand for nutrient-rich radish microgreens necessitates sustainable production approaches using alternative nutrient sources such as seaweed-based fertilizers. However, limited information exists on the optimal concentration and hormonal role of fermented Sargassum spp.; therefore, fermented Sargassum spp. as a nutrient source in the production of radish microgreens was used. The study was conducted during October and November 2025 at the Postharvest and Seed Technology laboratory room to evaluate the root characteristics and fresh yield of radish microgreens applied with different concentrations of fermented Sargassum. Radish (Improved Valiant variety) microgreens were grown under ambient conditions (30\u00b12 \u00b0C temperature and 65\u00b15 % relative humidity). Different concentrations (0 (distilled water), 25, 50, 75, and 100%) of fermented Sargassum from 2 to 13 days after sowing (DAS) were sprayed separately on the microgreens. Radish microgreens were exposed to light for 10 hours and 14 hours of darkness from 2 to 13 DAS. The microgreens were arranged in a Completely Randomized Design with four replications. Radish microgreens were taller in stature and had longer hypocotyls using 50% concentration. However, fresh weight per microgreen and fresh yield of microgreens increased at 25% concentration. Additionally, at this concentration, root count per microgreen was stimulated. Further increase of concentration to 50% showed no improvement in weight. Irrespective of concentration, root elongation was enhanced. It is recommended to use 25% fermented Sargassum for a higher fresh yield of radish microgreens.",
+"relation": null
+},
+"W009": {
+"ratio": 1.0,
+"DOI": "10.22194/jgias/26.1861",
+"title": "Hormonal and Hydropriming Methods Enhanced the Seedling Growth of Squash",
+"container": "Journal of Global Innovations in Agricultural Sciences",
+"publisher": "Society for Innovative Agriculture",
+"issn_p": "2788-4538",
+"issn_e": "2788-4546",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "749-754",
+"type": "journal-article",
+"online": [
+2026,
+5,
+30
+],
+"print": [
+2026,
+5,
+30
+],
+"issued": [
+2026,
+5,
+30
+],
+"url": "https://doi.org/10.22194/jgias/26.1861",
+"cr_cites": 2,
+"authors": [
+[
+"Cruz",
+"Sean Mark D. Dela",
+[]
+],
+[
+"G. Rosales",
+"Raymund Julius",
+[]
+]
+],
+"abstract": "Seed priming is a crucial technique for enhancing the quality of planting materials, which in turn improves overall crop performance. The study was conducted to evaluate the effects of hydropriming and gibberellic acid (GA3) on the seedling growth of squash. Seed priming methods (hydropriming and GA3 at 25 and 50 ppm) were used. Seeds were primed for 4 h, whereas unprimed seeds served as the control. The experiment was laid out in a Completely Randomized Design with four replications under greenhouse conditions (29\u00b14 \u00b0C t-mperature and 68\u00b15% relative humidity). The study lasted for 12 days after sowing. Results showed that primed seeds significantly improved the shoot and root systems growth of squash. Priming with GA3 at 25 ppm significantly enhanced plant height, leaf width and length, root length and root count per seedling, and chlorophyll content. Moreover, at this GA3 concentration, the fresh and dry weights of shoots, roots, and seedlings were improved. However, GA\u2083 at 50 ppm did not further improve leaf or root growth, nor seedling biomass may be due to the inhibitory effect. Therefore, improving the seedling performance of squash can be obtained through seed priming, particularly with GA3 at 25 ppm, due to its better root and shoot systems. Likewise, hydropriming can be used as an alternative priming method if the availability and finances of GA3 are a concern. Keywords: Gibberellic acid, GA3, seed germination, seed priming, seed quality enhancement.",
+"relation": null
+},
+"W010": {
+"ratio": 1.0,
+"DOI": "10.1590/2317-1545v48304301",
+"title": "Gibberellic acid and calcium chloride: stimulatory effect on seed germination and enhanced seedling vigor of okra (Abelmoschus esculentus (L.) Moench)",
+"container": "Journal of Seed Science",
+"publisher": "FapUNIFESP (SciELO)",
+"issn_p": "2317-1537",
+"issn_e": "2317-1545",
+"isbn": null,
+"volume": "48",
+"issue": null,
+"page": "e202648007",
+"type": "journal-article",
+"online": [
+2026
+],
+"print": [
+null
+],
+"issued": [
+2026
+],
+"url": "https://doi.org/10.1590/2317-1545v48304301",
+"cr_cites": 0,
+"authors": [
+[
+"Aguete",
+"Michael Ray C.",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Rosales",
+"Raymund Julius G.",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Balbas",
+"Christian Butch Andrew A.",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Pascua",
+"Glisten Faith S.",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Bangayan",
+"John Marlo M.",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Pungtilan",
+"Aira Lilac I.",
+[
+"Mariano Marcos State University,  Philippines"
+]
+]
+],
+"abstract": "ABSTRACT: Seed priming improves the seed germination in various crops, including okra. In this study, Gibberellic acid (GA3) (12.50, 25, and 50 ppm), calcium chloride (CaCl2 at 3000 and 6000 ppm), and hydropriming were applied to okra (cv Smooth Green) by priming the seeds for 3 h. It was conducted to evaluate the stimulation effect of seed priming methods on the seedling vigor of okra. Seeds without priming served as the control. Ambient conditions, with a temperature of 29 \u00b1 5 \u00b0C and a relative humidity of 65 \u00b1 5%, were maintained, along with a photoperiod of 10h/14h (light/dark). A Completely Randomized Design with four replications was used in the study. Standard germination, germination index, mean germination time, chlorophyll content, seedling length, fresh and dry weights of seedling, secondary root count per seedling, and seedling vigor were gathered. GA3 and CaCl2 improved germination, resulting in more than 85% germination and a faster germination rate compared to unprimed seeds. Moreover, at 21 days after sowing (DAS), GA3 (25 ppm) and CaCl2 (3000 and 6000 ppm) produced longer seedlings. However, CaCl2 outperformed the other priming methods and unprimed seeds in its root count per seedling and seedling fresh weight. GA3 (50 ppm) and CaCl2 (3000 ppm) displayed heavier seedling dry weight and vigorous seedlings. CaCl2 influenced the chlorophyll by obtaining a higher content. Thus, to obtain vigorous seedlings, either GA3 (50 ppm) or CaCl2 (3000 ppm) is recommended.",
+"relation": null
+},
+"W011": {
+"ratio": 1.0,
+"DOI": "10.14719/pst.13160",
+"title": "Effects of substrates and light-emitting diode illumination on the phytochemical content of roselle (Hibiscus sabdariffa L.) microgreens",
+"container": "Plant Science Today",
+"publisher": "Horizon E-Publishing Group",
+"issn_p": null,
+"issn_e": "2348-1900",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+3,
+9
+],
+"print": [
+null
+],
+"issued": [
+2026,
+3,
+9
+],
+"url": "https://doi.org/10.14719/pst.13160",
+"cr_cites": 0,
+"authors": [
+[
+"Gladys",
+"A D S",
+[]
+],
+[
+"Raymund",
+"J G R",
+[]
+]
+],
+"abstract": "A study was conducted to investigate the effect of substrates and illumination using light-emitting diodes on the total phenolic content (TPC) and flavonoid content (TFC) of roselle microgreens. Light-emitting diodes such as red, blue, a combination of red and blue (RB) and white were used as artificial lights of the roselle microgreens. Cocopeat, carbonized rice hull (CRH) and vermiculite are the substrates of microgreens. Newly sown seeds were exposed to 48 hr of darkness followed by light exposure. Light exposure of 10 hr was done, depending on the LEDs (red (R), blue (B), RB and white), while 14 hr of darkness until 7 days after sowing (DAS), the time of harvesting (with true leaves). Roselle microgreens were grown under ambient conditions (temperature: 28 \u00b1 3 \u00b0C; relative humidity: 60 \u00b1 5 %). For a fresh yield of microgreens, blue LED + CRH and red LED + vermiculite obtained the highest. Roselle microgreens grow best in RB LED + cocopeat to obtain higher TPC and TFC. The antioxidant activity was higher in roselle microgreens grown under cocopeat and vermiculite with either blue, red, or RB LEDs. The availability of the substrate may be considered when combining it with the LED, using the following combinations to obtain high TPC and TFC. For TPC, these include cocopeat + RB, CRH + RB or white and vermiculite + white. For TFC, the suitable substrates are cocopeat and CRH + RB, as well as vermiculite + white.",
+"relation": null
+},
+"W013": {
+"ratio": 1.0,
+"DOI": "10.14719/pst.10659",
+"title": "Influence of light emitting diodes as alternative lighting for cabbage (Brassica oleracea var. capitata) microgreens grown under ambient conditions",
+"container": "Plant Science Today",
+"publisher": "Horizon E-Publishing Group",
+"issn_p": null,
+"issn_e": "2348-1900",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+1,
+8
+],
+"print": [
+null
+],
+"issued": [
+2026,
+1,
+8
+],
+"url": "https://doi.org/10.14719/pst.10659",
+"cr_cites": 0,
+"authors": [
+[
+"Mayvee",
+"Gudayen",
+[]
+],
+[
+"Raymund",
+"Julius G Rosales",
+[]
+],
+[
+"Micah",
+"Benize S Gregorio-Balbas",
+[]
+],
+[
+"Aira",
+"Lilac I Pungtilan",
+[]
+],
+[
+"Christian",
+"Butch Andrew A Balbas",
+[]
+]
+],
+"abstract": "Artificial lighting is essential in indoor farming, wherein light quality is considered in crop production. In this study, light-emitting diodes (LEDs) using different colours (red (R), blue (B), RB and white (as control) were used to determine the impact on the growth of cabbage microgreens under ambient conditions. A completely randomised design with 4 replications was used. Microgreens were exposed to LEDs for 10 hr and 14 hr in darkness. The microgreens were harvested 10 days after emergence by cutting them from the surface of vermicast (as the substrate) using a sterilised pair of scissors. Results showed that white LED had shorter microgreens and hypocotyls than the other LEDs. Whereas the leaves were longer by exposing the microgreens to blue and RB LEDs than the white LED, the former LEDs showed a similarity with the red LED. A high root count was observed in microgreens with blue and RB LEDs, which was higher than red LEDs. But the white LED showed a similar root count to the other LEDs. Moreover, white LED produced a higher chlorophyll content based on its high SPAD index. Red and RB LEDs produced a higher fresh weight of microgreens than white LEDs. Fresh weight per microgreen had a positive relationship with the fresh weight yield of microgreens. Likewise, microgreen height, hypocotyl length and leaf length displayed a positive and significant association with a high yield of cabbage microgreens. Either red or RB LED is recommended to obtain a higher yield of microgreens for ambient indoor growing conditions.",
+"relation": null
+},
+"W014": {
+"ratio": 1.0,
+"DOI": "10.14719/pst.13261",
+"title": "Impact of gamma irradiation doses on early growth of Philippine garlic (Allium sativum L.) varieties",
+"container": "Plant Science Today",
+"publisher": "Horizon E-Publishing Group",
+"issn_p": null,
+"issn_e": "2348-1900",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+5,
+12
+],
+"print": [
+null
+],
+"issued": [
+2026,
+5,
+12
+],
+"url": "https://doi.org/10.14719/pst.13261",
+"cr_cites": 0,
+"authors": [
+[
+"Jeremay",
+"Q Layaoen",
+[]
+],
+[
+"Noralyn",
+"B Legaspi",
+[]
+],
+[
+"Raymund",
+"Julius G Rosales",
+[]
+],
+[
+"Dionisio",
+"S Bucao",
+[]
+],
+[
+"Micah",
+"Benize S Gregorio-Balbas",
+[]
+],
+[
+"Clarita",
+"O Palacio",
+[]
+]
+],
+"abstract": "This study aimed to determine the effect of different gamma irradiation doses on the early growth characteristics of the 5 National Seed Industry Council (NSIC)-registered garlic varieties. Garlic cloves of the varieties, Ilocos Pink, Ilocos White, Ilocos Tan Bolters, Mexican and MMSU Gem, were exposed to different doses (1, 2, 4, 6, 8, 10 and 12 Gy) of gamma irradiation. Non-irradiated garlic served as a control. Both irradiated and non-irradiated garlic cloves were planted in plastic cups under screenhouse conditions. The treatments were arranged in a factorial completely randomized design with 3 replications. Generally, gamma irradiation was observed to have an inhibitory effect on plant height, wherein, as irradiation doses increase, plant height decreases. Regarding leaf length, a decreasing trend was observed as gamma irradiation increased from 1\u20136 Gy. Higher doses of irradiation (4\u20138 Gy) had an inhibitory effect on root length, while lower doses were comparable to untreated. Root count increased with gamma irradiation, with the effective dose varying depending on the garlic variety. The results indicate that the optimal gamma irradiation dose is variety-dependent. These results are vital for successful crop improvement works on garlic, as specific doses of irradiation showed phenotypic changes that signify alteration of the genetic make-up of the crop, which needs further study.",
+"relation": null
+},
+"W015": {
+"ratio": 1.0,
+"DOI": "10.37855/jah.2026.v28i02.58",
+"title": "Comparative effects of hydropriming and Lacticaseibacillus paracasei biopriming on root architecture and seedling vigor of okra (Abelmoschus esculentus L. Moench)",
+"container": "Journal of Applied Horticulture",
+"publisher": "Society for the Advancement of Horticulture",
+"issn_p": null,
+"issn_e": "0972-1045",
+"isbn": null,
+"volume": "28",
+"issue": "2",
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+6,
+22
+],
+"print": [
+null
+],
+"issued": [
+2026,
+6,
+22
+],
+"url": "https://doi.org/10.37855/jah.2026.v28i02.58",
+"cr_cites": 0,
+"authors": [
+[
+"Villegas",
+"J.",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, City of Batac 2906 Ilocos Norte, Philippines."
+]
+],
+[
+"Rosales",
+"R.J.",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, City of Batac 2906 Ilocos Norte, Philippines."
+]
+],
+[
+"Balbas",
+"C.B.A.",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, City of Batac 2906 Ilocos Norte, Philippines."
+]
+],
+[
+"Pungtilan",
+"A.L.",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, City of Batac 2906 Ilocos Norte, Philippines."
+]
+],
+[
+"Bangayan",
+"J.M.",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, City of Batac 2906 Ilocos Norte, Philippines."
+]
+],
+[
+"Bucao",
+"D.",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, City of Batac 2906 Ilocos Norte, Philippines."
+]
+]
+],
+"abstract": "Seed priming is a pregerminative technique used to improve seedling vigor in different crops, including okra. The effect of hydropriming and biopriming (Lacticaseibacillus paracasei) on the root characteristics and seedling vigor of okra was evaluated. The two priming methods with different priming durations, 0.5, 1.5, 3.0, 4.5, and 6.0 h, were applied in the Smooth Green variety of okra. Unprimed seeds served as the control. The primed and unprimed seeds were arranged in a Completely Randomized Design with four replications and grown under ambient conditions with a temperature of 29 \u00b1 2 \u00b0C and a relative humidity of 60 \u00b1 5%. Results showed that hydropriming for 6.0 h improved the germination percentage more than without priming, but it was comparable to other hydropriming (3.0 and 4.5 h) and biopriming (4.5 h) durations. Germination index was improved by hydropriming for 4.5 h, and this was comparable with 1.5 and 3.0 h. Hydropriming for 6.0 h was similar to hydropriming for 4.5 h and biopriming durations, resulting in faster germination. Stimulation of the root elongation and production of a higher number of secondary roots per seedling was observed in hydropriming for 6.0 h. At this hydropriming duration, it produced vigorous okra seedlings.",
+"relation": null
+},
+"W017": {
+"ratio": 1.0,
+"DOI": "10.3390/blsf2025054002",
+"title": "Fruit Storage of Bitter Gourd (Momordica charantia) to Enhance Its Seedling Vigor",
+"container": "IOCAG 2025",
+"publisher": "MDPI",
+"issn_p": null,
+"issn_e": null,
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "2",
+"type": "proceedings-article",
+"online": [
+2025,
+12,
+8
+],
+"print": [
+null
+],
+"issued": [
+2025,
+12,
+8
+],
+"url": "https://doi.org/10.3390/blsf2025054002",
+"cr_cites": 0,
+"authors": [
+[
+"Dahilig",
+"Mariz",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+],
+[
+"Rosales",
+"Raymund Julius",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+],
+[
+"Balbas",
+"Christian Butch Andrew",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+],
+[
+"Pascua",
+"Glisten Faith",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+],
+[
+"Gregorio-Balbas",
+"Micah Benize",
+[
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W018": {
+"ratio": 1.0,
+"DOI": "10.1590/2317-1545v47299394",
+"title": "Fruit maturity and storage affected the germination and seedling vigor of bell pepper (Capsicum annuum L.)",
+"container": "Journal of Seed Science",
+"publisher": "FapUNIFESP (SciELO)",
+"issn_p": "2317-1537",
+"issn_e": "2317-1545",
+"isbn": null,
+"volume": "47",
+"issue": null,
+"page": "e202547023",
+"type": "journal-article",
+"online": [
+2025
+],
+"print": [
+null
+],
+"issued": [
+2025
+],
+"url": "https://doi.org/10.1590/2317-1545v47299394",
+"cr_cites": 0,
+"authors": [
+[
+"Maligsay",
+"Mark Angelo",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Rosales",
+"Raymund Julius",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Balbas",
+"Christian Butch Andrew",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Pascua",
+"Glisten Faith",
+[
+"Mariano Marcos State University,  Philippines"
+]
+],
+[
+"Gregorio-Balbas",
+"Micah Benize",
+[
+"Mariano Marcos State University,  Philippines"
+]
+]
+],
+"abstract": "ABSTRACT: Fruit storage is beneficial to growers to avoid the exposure of fruits to adverse weather conditions and infestation by pests and diseases that may affect the seed quality. This study was conducted to evaluate the influence of fruit maturity and fruit storage on the germination and vigor of bell pepper. Fruits of California Wonder cultivar were evaluated. A storage of bell pepper fruits (green mature, half-ripe (green and red) and fully-ripe (red)) at room temperature was conducted for 0, 5, 10 and 25 days. The experiment was arranged in a Completely Randomized Design with four replications. Results showed that fruit weight was higher in green mature bell peppers without storage. However, fruit storage was advantageous due to the increase in total soluble solids and dry matter. Heavier dried seeds were obtained from fruits without storage. Half-ripe with five days of storage and fully-ripe without storage exhibited the highest germination percentage and germination index of bell pepper seeds, which was higher than the standard germination rate. However, a shorter mean germination time was observed in green mature and half-ripe fruits after five days of storage. Longer and vigorous seedlings were produced from half-ripe fruits with 25 days of storage.",
+"relation": null
+},
+"W019": {
+"ratio": 1.0,
+"DOI": "10.31830/2454-1761.2025.cr-1015",
+"title": "Effect of seed priming in squash on germination and seedling vigor",
+"container": "Crop Research",
+"publisher": "Gaurav Publications",
+"issn_p": "0970-4884",
+"issn_e": "2454-1761",
+"isbn": null,
+"volume": "VOLUME 60",
+"issue": "ISSUE 3 AND 4 (MAY AND JUL) 2025",
+"page": null,
+"type": "journal-article",
+"online": [
+2025,
+7,
+5
+],
+"print": [
+null
+],
+"issued": [
+2025,
+7,
+5
+],
+"url": "https://doi.org/10.31830/2454-1761.2025.cr-1015",
+"cr_cites": 2,
+"authors": [
+[
+"CRUZ",
+"SEAN MARK D. DELA",
+[]
+],
+[
+"ROSALES",
+"RAYMUND JULIUS G.",
+[]
+],
+[
+"GREGORIO-BALBAS",
+"MICAH BENIZE S.",
+[]
+],
+[
+"BALBAS",
+"CHRISTIAN BUTCH ANDREW A.",
+[]
+],
+[
+"PASCUA",
+"GLISTEN FAITH S.",
+[]
+]
+],
+"abstract": "Seed priming improves germination and seedling vigor of the different crops, including squash. A study on the priming methods using hydropriming and gibberellic acid (GA3 at 25 and 50 ppm) on squash was conducted. Untreated seeds were served as a control. The treated seeds were primed for 4 h and dried until the seeds reached the original moisture content. Ambient conditions (30 \u00b1 2 \u00b0C temperature, 65 \u00b1 5% relative humidity) were used to conduct the study for 8 days. Priming significantly enhanced the growth of squash seeds, especially using GA3 at 25 ppm. At this concentration displayed a higher germination index and shortened the mean germination time. Likewise, it had a longer seedling and a heavier seedling, thus a higher seedling vigor index. GA3-primed seed at 25 ppm produced a greater SPAD index than unprimed, 50 ppm GA3, and hydropriming. Vigorous seedlings were attained using 25 ppm and an inhibitory effect was observed beyond this concentration. Thus, 25 ppm GA3 can be used by farmers to produce vigorous seedlings.",
+"relation": null
+},
+"W020": {
+"ratio": 1.0,
+"DOI": "10.21608/ejoh.2025.350252.1281",
+"title": "Early or Late Harvesting of Pumpkins: A study on its Effect on Seed and Flesh Production",
+"container": "Egyptian Journal of Horticulture",
+"publisher": "Egyptian Knowledge Bank",
+"issn_p": null,
+"issn_e": "2357-0903",
+"isbn": null,
+"volume": "52",
+"issue": "1",
+"page": "77-83",
+"type": "journal-article",
+"online": [
+2025,
+4,
+1
+],
+"print": [
+2025,
+4,
+1
+],
+"issued": [
+2025,
+4,
+1
+],
+"url": "https://doi.org/10.21608/ejoh.2025.350252.1281",
+"cr_cites": 0,
+"authors": [
+[
+"Rosales",
+"Raymund Julius",
+[]
+],
+[
+"Photchanachai",
+"Songsin",
+[]
+],
+[
+"Khanobdee",
+"Chanulak",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W021": {
+"ratio": 1.0,
+"DOI": "10.21608/ejoh.2024.313614.1275",
+"title": "Quality Assessment of Selected Pumpkins Based on their Dry Matter and Total Soluble Solids",
+"container": "Egyptian Journal of Horticulture",
+"publisher": "Egyptian Knowledge Bank",
+"issn_p": null,
+"issn_e": "2357-0903",
+"isbn": null,
+"volume": "0",
+"issue": "0",
+"page": "13-30",
+"type": "journal-article",
+"online": [
+2025,
+4,
+1
+],
+"print": [
+2025,
+4,
+1
+],
+"issued": [
+2025,
+4,
+1
+],
+"url": "https://doi.org/10.21608/ejoh.2024.313614.1275",
+"cr_cites": 1,
+"authors": [
+[
+"Rosales",
+"Raymund Julius G.",
+[]
+],
+[
+"Photchanachai",
+"Songsin",
+[]
+],
+[
+"Khanobdee",
+"Chanulak",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W022": {
+"ratio": 1.0,
+"DOI": "10.53550/eec.2025.v31i01.050",
+"title": "Improving the seedling vigor and seedling performance of glutinous corn by hydropriming",
+"container": "Ecology, Environment and Conservation",
+"publisher": "EM International",
+"issn_p": null,
+"issn_e": "0971-765X",
+"isbn": null,
+"volume": "31",
+"issue": "01",
+"page": "296-299",
+"type": "journal-article",
+"online": [
+2025
+],
+"print": [
+2025
+],
+"issued": [
+2025
+],
+"url": "https://doi.org/10.53550/eec.2025.v31i01.050",
+"cr_cites": 1,
+"authors": [
+[
+"R.J.G. Rosales",
+null,
+[]
+],
+[
+"G.F.S. Pascua",
+null,
+[]
+]
+],
+"abstract": "A study on hydropriming with different durations (4, 8, and 12 h) tested the seedling vigor of glutinous corn. Ambient conditions (temperature: 30 \u00c2\u00b1 2 \u00cb\u2020C; relative humidity - 65 \u00c2\u00b1 5%) were used as the growing conditions for the hydro primed and unprimed seeds (control). The treatments were arranged in a Completely Randomized Design in four replicates. Results show that longer hydropriming of 12 h exhibited a higher germination index (GI), germination speed, seedling vigor, and lower mean germination time (MGT). The longer the hydropriming, the faster the germination of corn seeds than unprimed and shorter durations of less than 12 h. There was an increasing trend of GI as the hydropriming duration increased. However, the seedling length of 12 h hydroprimed seeds was similar to 4 and 8 h, but they exhibited longer seedlings than unprimed seeds. Likewise, 8 and 12 h hydro primed seeds displayed a comparable seedling vigor index, but they were significantly higher than 4 h and unprimed seeds. Thus, it can be recommended that to improve the seedling vigor of corn seeds, 12 h of hydropriming is needed due to its significant enhancement on the parameters than the unprimed and shorter hydropriming durations.",
+"relation": null
+},
+"W023": {
+"ratio": 1.0,
+"DOI": "10.53550/eec.2025.v31i01.004",
+"title": "CARBONIZED RICE HULL AND VERMICULITE AS SUBSTRATES FOR INDOOR FARMING OF PECHAY MICROGREENS",
+"container": "Ecology, Environment and Conservation",
+"publisher": "EM International",
+"issn_p": null,
+"issn_e": "0971-765X",
+"isbn": null,
+"volume": "31",
+"issue": "01",
+"page": "27-32",
+"type": "journal-article",
+"online": [
+2025
+],
+"print": [
+2025
+],
+"issued": [
+2025
+],
+"url": "https://doi.org/10.53550/eec.2025.v31i01.004",
+"cr_cites": 0,
+"authors": [
+[
+"Y. Fermin",
+"Joanah Rose",
+[]
+],
+[
+"G. Rosales",
+"Raymund Julius.",
+[]
+],
+[
+"Gregorio-Balbas",
+"Micah Benize S.",
+[]
+],
+[
+"Pungtilan",
+"Aira Lilac I.",
+[]
+],
+[
+"Andrew A. Balbas",
+"Christian Butch",
+[]
+]
+],
+"abstract": "Two varieties (Black Behi and Bok Choy) of pechay were used as microgreens to determine their response from two substrates (carbonized rice hull and vermiculite). The microgreens were grown under ambient conditions where the temperature and relative humidity 28 \u00c2\u00b1 2 and 65 \u00c2\u00b1 5% were recorded. The microgreens were arranged in a Completely Randomized Design with four replications. Harvesting was done 12 days after sowing using a sterilized scissors. Results showed that CRH produced a better growth performance of Bok Choy than Black Behi. Likewise, varietal differences in growth and yield attributes were observed. Microgreens grown in CRH showed that Bok Choy had taller microgreens, longer hypocotyls, and higher fresh weight, ultimately contributing to its higher yield than Black Behi. The yield of Bok Choy was almost three times higher and nearly two times higher than Black Behi in CRH and vermiculite, respectively. Based on the difference between the two substrates, CRH displayed better growth characteristics, particularly taller stature, longer hypocotyls, greater fresh weight, and higher microgreen yields than vermiculite. It can be suggested that CRH must be used for greater yields for Black Behi and Bok Choy, but to obtain more yields the latter variety had a higher yield than the former. Microgreen cultivation is successful for indoor farming. The promotion of microgreens in the Philippines is promising due to their phytochemicals, which benefit human health.",
+"relation": null
+},
+"W024": {
+"ratio": 1.0,
+"DOI": "10.14719/pst.10952",
+"title": "Bulb maturity and storage effect on total phenolic and flavonoid contents and antioxidant activity of freeze-dried garlic",
+"container": "Plant Science Today",
+"publisher": "Horizon E-Publishing Group",
+"issn_p": null,
+"issn_e": "2348-1900",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2025,
+11,
+10
+],
+"print": [
+null
+],
+"issued": [
+2025,
+11,
+10
+],
+"url": "https://doi.org/10.14719/pst.10952",
+"cr_cites": 0,
+"authors": [
+[
+"Franz",
+"J B D",
+[]
+],
+[
+"Christian",
+"B A A B",
+[]
+],
+[
+"Raymund",
+"J G R",
+[]
+],
+[
+"Glisten",
+"F S P",
+[]
+],
+[
+"Micah",
+"B S G B",
+[]
+]
+],
+"abstract": "A study on the morphological characterization of one local garlic variety was conducted. The effects of various maturity levels and storage were evaluated via measurement of parameters such as Total Phenolic Content (TPC), Total Flavonoid Contents (TFC) and antioxidant activity. The assessments were done in plants divided into four groups depending upon the period of maturity i.e. 90, 100, 110 and 120 Days After Planting (DAP) and three storage periods i.e. 30, 60 and 90 days under ambient conditions. Results showed that bulb weight, bulb diameter and clove weight increased as the garlic matured. These morphological characteristics showed highest values at maturity achieved at 120 DAP. Before storage, TPC and TFC were not affected by maturity, irrespective of the group. The antioxidant activity was higher at 90 and 110 DAP. After storage, maturity group and storage period showed a significant effect on the TPC, TFC and antioxidant activity. TPC was significantly decreased after storage as compared to without storage. Values of the parameters were highest at maturity achieved at 100 and 120 DAP. Whereas storage exhibited a decline in contents across maturity groups in the case of TFC. In 90 to 120 DAP, a decreasing trend of the TFC was observed from 30 to 90 days of storage. A 120 DAP maturity and storage for 90 days is recommended for the farmers to obtain bigger bulbs and cloves due to its higher weight and higher TPC and TFC and comparable antioxidant activity with the other maturity groups. Analysis of other secondary metabolites is recommended.",
+"relation": null
+},
+"W026": {
+"ratio": 1.0,
+"DOI": "10.37077/25200860.2024.37.2.21",
+"title": "Utilization of Locally Available Substrates And Their Effect on the Growth And Yield of Cauliflower (Brassica oleracea botrytis group) Microgreens",
+"container": "Basrah Journal of Agricultural Sciences",
+"publisher": "Basrah Journal of Agricultural Sciences, College of Agriculture, University of Basrah",
+"issn_p": "1814-5868",
+"issn_e": "2520-0860",
+"isbn": null,
+"volume": "37",
+"issue": "2",
+"page": "276-287",
+"type": "journal-article",
+"online": [
+2024,
+12,
+31
+],
+"print": [
+null
+],
+"issued": [
+2024,
+12,
+31
+],
+"url": "https://doi.org/10.37077/25200860.2024.37.2.21",
+"cr_cites": 0,
+"authors": [
+[
+"Rabago",
+"Aeron H. R.",
+[]
+],
+[
+"Rosales",
+"Raymund J. G.",
+[]
+],
+[
+"Gregorio-Balbas",
+"Micah B.",
+[]
+],
+[
+"Pungtilan",
+"Aira L. I.",
+[]
+]
+],
+"abstract": "The present study was conducted to investigate the effects of substrates on the growth and production of cauliflower microgreens (Brassica oleracea botrytis group), Two varieties (Makita and Moonlight) were grown in different substrates consisting of cocopeat, carbonized rice hull (CRH), perlite with cocopeat (equal parts) and vermiculite and were harvested 6 days after emergence. The study was conducted under ambient conditions (temperature: 28 \u00b1 2 \u00b0C and relative humidity: 65 \u00b1 5%) for 8 days of cultivation from sowing. The results showed that the types of substrates significantly affect the growth and production of cauliflower microgreens. Based on the effects of substrates on each variety, for the Makita variety, perlite with cocopeat showed longer roots and similar fresh weight compared to CRH. While Moonlight variety showed taller microgreens, longer hypocotyls, and longer leaves when grown in perlite with cocopeat medium compared to other substrates. Moreover, the fresh weight of microgreens grown in perlite with cocopeat was higher compared to cocopeat and CRH, Perlite with cocopeat and cocopeat showed higher yields which were similarly higher than vermiculite and CRH. Substrates did not record a significant effect on total soluble solids for both varieties, On the other hand, Moonlight yields outperformed Makita yields, especially in perlite with cocopeat substrate which also recorded better growth for Moonlight Hence for high-yielding microgreens.a",
+"relation": null
+},
+"W027": {
+"ratio": 1.0,
+"DOI": "10.4067/s0718-34292024000300094",
+"title": "Effect of ambient storage on physicochemical properties of some fruit vegetables: A review",
+"container": "Idesia (Arica)",
+"publisher": "SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)",
+"issn_p": null,
+"issn_e": "0718-3429",
+"isbn": null,
+"volume": "42",
+"issue": "3",
+"page": "94-101",
+"type": "journal-article",
+"online": [
+2024,
+9
+],
+"print": [
+null
+],
+"issued": [
+2024,
+9
+],
+"url": "https://doi.org/10.4067/s0718-34292024000300094",
+"cr_cites": 0,
+"authors": [
+[
+"Rosales",
+"Raymund Julius G.",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W028": {
+"ratio": 1.0,
+"DOI": "10.4067/s0718-34292024000200027",
+"title": "Improving the yield of ridge gourd (Luffa acutangula) by the application of an exogenous gibberellin",
+"container": "Idesia (Arica)",
+"publisher": "SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)",
+"issn_p": null,
+"issn_e": "0718-3429",
+"isbn": null,
+"volume": "42",
+"issue": "2",
+"page": "27-31",
+"type": "journal-article",
+"online": [
+2024,
+6
+],
+"print": [
+null
+],
+"issued": [
+2024,
+6
+],
+"url": "https://doi.org/10.4067/s0718-34292024000200027",
+"cr_cites": 0,
+"authors": [
+[
+"Ugot",
+"Abbie",
+[]
+],
+[
+"Sajonia",
+"Rhoan",
+[]
+],
+[
+"Rosales",
+"Raymund Julius",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W029": {
+"ratio": 0.993,
+"DOI": "10.36349/easjals.2024.v07i11.001",
+"title": "Influence of Planting Distances, Boron Application and Varying Fertilizer Levels on the yield Performance of Shallot (Allium Cepa var. Aggregatum) Across Season in Ilocos Norte, Philippines",
+"container": "East African Scholars Journal of Agriculture and Life Sciences",
+"publisher": "SASPR Edu International Pvt. Ltd",
+"issn_p": "2617-4472",
+"issn_e": "2617-7277",
+"isbn": null,
+"volume": "7",
+"issue": "11",
+"page": "149-164",
+"type": "journal-article",
+"online": [
+2024,
+11,
+4
+],
+"print": [
+2024,
+11,
+4
+],
+"issued": [
+2024,
+11,
+4
+],
+"url": "https://doi.org/10.36349/easjals.2024.v07i11.001",
+"cr_cites": 0,
+"authors": [
+[
+"I",
+"Jimenez, J.",
+[]
+],
+[
+"S",
+"Bucao, D.",
+[]
+],
+[
+"A",
+"Bernabe, J.",
+[]
+],
+[
+"G",
+"Rosales, R.",
+[]
+],
+[
+"Legaspi",
+"N. B.",
+[]
+],
+[
+"Antonio",
+"M. A.",
+[]
+]
+],
+"abstract": "Shallots are gaining importance in the Ilocos region, due to their culinary uses in traditional cuisine, medicinal properties, and export potential. However, the reduction of inherent soil fertility and the manifestation of multiple nutrient deficiencies have led to low yields which is 13.70% lower than the national average. Consequently, researchers and farmers are aware in the improvement of shallot production in the region. This study, conducted from March, 2023 to February, 2024, at Mariano Marcos State University using a Strip-Split-Plot design with three replicates and analyzed using STAR. Planting distances as vertical plot, boron application as horizontal plot, and fertilizer level as the subplot. The study aimed to evaluate the influence of planting distances on yield performance of shallots, and to develop better nutrient management strategies for optimal shallot production. To optimized shallot productivity per land unit area, particularly during the off-season, it is recommended to adopt closer planting distances of 15cm x 10cm combined with the application of 30-30-30 kgha\u207b\u00b9 NP\u2082O\u2085K\u2082O and 5 tha\u207b\u00b9 of organic fertilizer. This technique has been shown to produce higher yields, reaching up to 17.39 tha\u207b\u00b9. Additionally, pure organic fertilizer application at a rate of 7.5 tha\u207b\u00b9 during the off-season is also recommended, as it has demonstrated high yields of 16.12 tha\u207b\u00b9 when using the same planting distance of 15 cm x 10 cm. This approach not only increases yield but also improves soil health, making it a sustainable option for long-term cultivation. For the regular season, planting distances of 20 cm x 10 cm and 15 cm x 15 cm, applied with 60-60-60 kg ha\u207b\u00b9 NP\u2082O\u2085K\u2082O and 2.5 tons ha\u207b\u00b9 of organic fertilizer, are recommended, as they have produced yields of up to 29.4 tons ha\u207b\u00b9. While pure inorganic fertilizer results in high yields during the regular season, a combination of organic and inorganic fertilizers is preferred to enhance soil health and prevent soil d",
+"relation": null
+},
+"W030": {
+"ratio": 1.0,
+"DOI": "10.4067/s0718-34292023000400015",
+"title": "Effect of exogenous application of gibberellin on growth, fruit yield and quality of tomato",
+"container": "Idesia (Arica)",
+"publisher": "SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)",
+"issn_p": null,
+"issn_e": "0718-3429",
+"isbn": null,
+"volume": "41",
+"issue": "4",
+"page": "15-20",
+"type": "journal-article",
+"online": [
+2023,
+12
+],
+"print": [
+null
+],
+"issued": [
+2023,
+12
+],
+"url": "https://doi.org/10.4067/s0718-34292023000400015",
+"cr_cites": 1,
+"authors": [
+[
+"Rebollo",
+"Karen Mae B.",
+[]
+],
+[
+"Rosales",
+"Raymund Julius G.",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W032": {
+"ratio": 1.0,
+"DOI": "10.2503/hortj.qh-042",
+"title": "Dry Matter, Adhesiveness and Their Relationship with Other Attributes as Quality Indicators for Pumpkin Consumption",
+"container": "The Horticulture Journal",
+"publisher": "Japanese Society for Horticultural Science",
+"issn_p": "2189-0102",
+"issn_e": "2189-0110",
+"isbn": null,
+"volume": "92",
+"issue": "4",
+"page": "464-475",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2023
+],
+"issued": [
+2023
+],
+"url": "https://doi.org/10.2503/hortj.qh-042",
+"cr_cites": 2,
+"authors": [
+[
+"Julius G. Rosales",
+"Raymund",
+[
+"Division of Postharvest Technology, School of Bioresources and Technology, King Mongkut\u2019s University of Technology Thonburi (Bang Khun Thian)",
+"Postharvest Technology Innovation Center, Ministry of Higher Education, Science, Research and Innovation"
+]
+],
+[
+"Photchanachai",
+"Songsin",
+[
+"Division of Postharvest Technology, School of Bioresources and Technology, King Mongkut\u2019s University of Technology Thonburi (Bang Khun Thian)",
+"Postharvest Technology Innovation Center, Ministry of Higher Education, Science, Research and Innovation"
+]
+],
+[
+"Khanobdee",
+"Chanulak",
+[
+"Rajamangala University of Technology Lanna, Agricultural Technology Research Institute"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W033": {
+"ratio": 0.93,
+"DOI": "10.37077/25200860.2023.36.1.21",
+"title": "Short Notes: Application of Vesicular Arbuscular Mycorrhiza: Increasing the Yield of Okra",
+"container": "Basrah Journal of Agricultural Sciences",
+"publisher": "Basrah Journal of Agricultural Sciences, College of Agriculture, University of Basrah",
+"issn_p": "1814-5868",
+"issn_e": "2520-0860",
+"isbn": null,
+"volume": "36",
+"issue": "1",
+"page": "271-275",
+"type": "journal-article",
+"online": [
+2023,
+6,
+30
+],
+"print": [
+null
+],
+"issued": [
+2023,
+6,
+30
+],
+"url": "https://doi.org/10.37077/25200860.2023.36.1.21",
+"cr_cites": 1,
+"authors": [
+[
+"Dahilig",
+"Maricar O.",
+[]
+],
+[
+"Rosales",
+"Raymund J. G.",
+[]
+]
+],
+"abstract": "A commercially available arbuscular mycorrhizal fungi was applied to investigate the response of okra plants, particularly the yield components. Okra plants were separately treated with inorganic fertilizer, organic fertilizer, and mycorrhiza. Untreated plants were used as a control (without fertilizers and mycorrhiza). Based on the results, the fruit number per plant, fruit length, and yield were significantly affected by treatments. The high fruit number and yield were observed in plants with mycorrhiza than those plants with fertilizers. The fruit length in plants applied with mycorrhiza was higher than the organic fertilizer, but mycorrhiza and organic fertilizer showed a similarity with inorganic fertilizer and control. The increase yield of okra by application of mycorrhiza was due to the positive association of number of fruits per plant. The fruit length and yield also showed a positive correlation.",
+"relation": null
+},
+"W034": {
+"ratio": 1.0,
+"DOI": "10.1088/1755-1315/1182/1/012070",
+"title": "Store or not to store: a comparative study on the physicochemical properties of pumpkin",
+"container": "IOP Conference Series: Earth and Environmental Science",
+"publisher": "IOP Publishing",
+"issn_p": "1755-1307",
+"issn_e": "1755-1315",
+"isbn": null,
+"volume": "1182",
+"issue": "1",
+"page": "012070",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2023,
+6,
+1
+],
+"issued": [
+2023,
+6,
+1
+],
+"url": "https://doi.org/10.1088/1755-1315/1182/1/012070",
+"cr_cites": 2,
+"authors": [
+[
+"Rosales",
+"R",
+[]
+],
+[
+"Photchanachai",
+"S",
+[]
+],
+[
+"Khanobdee",
+"C",
+[]
+],
+[
+"Boonyaritthongchai",
+"P",
+[]
+],
+[
+"Wongs-Aree",
+"C",
+[]
+]
+],
+"abstract": "Abstract The nutritional value of postharvest pumpkin is affected by different factors, including storage which can maintain or reduce quality. This study was conducted to determine the influence of storage on the physicochemical properties and antioxidant capacity of pumpkins. Storage of raw pumpkins under room temperature (28 \u00b1 2 \u00b0C and 60 \u00b1 5% RH) conditions for 20 days was beneficial without unfavorable effects on the fruit weight, flesh thickness, dry matter (DM), and total soluble solids (TSS). Storage changed the pulp color from yellow-orange to orange. Likewise, the rind became orange with a white substance on the surface from mixed colors of green and yellow. Storage positively increased total sugar contents by 10 folds compared to non-stored raw pumpkins. However, storage adversely affected the total flavonoid contents, which resulted in the content\u2019s decline. Additionally, the antioxidant capacity (2,2-diphenyl-2-picryl-hydrazyl (DPPH) scavenging radical activity and Ferric Reducing Antioxidant Power (FRAP) assays) exhibited lower values in stored pumpkins. In addition, it would hold the fruits for 20 days avoiding surplus supply in the market, sweeter pulps, and reasonable antioxidant capacity, and a suitable mitigation strategy for postharvest loss.",
+"relation": null
+},
+"W036": {
+"ratio": 1.0,
+"DOI": "10.9734/ajahr/2022/v9i4213",
+"title": "Possible Effect on the Recovery of Grafted Mango Seedlings Using Naphthalene Acetic Acid",
+"container": "Asian Journal of Agricultural and Horticultural Research",
+"publisher": "Sciencedomain International",
+"issn_p": null,
+"issn_e": "2581-4478",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "258-261",
+"type": "journal-article",
+"online": [
+2022,
+12,
+9
+],
+"print": [
+null
+],
+"issued": [
+2022,
+12,
+9
+],
+"url": "https://doi.org/10.9734/ajahr/2022/v9i4213",
+"cr_cites": 1,
+"authors": [
+[
+"Sugui",
+"Myra Anne D.",
+[]
+],
+[
+"Rosales",
+"Raymund Julius G.",
+[]
+]
+],
+"abstract": "The application of naphthalene acetic acid (NAA) of different concentrations (25, 50, and 75 ppm) was applied to grafted mango seedlings to identify its effect on callus formation, callus diameter, shoot emergence, and plant survival. NAA effectively reduced the number of days to callus formation, mainly using 75 ppm. Lower than this concentration exhibited a comparable callus formation, the same as the untreated seedlings. The callus diameter, shoot emergence, and plant survival showed no significant effect by applying NAA, even with how high or low the concentration was. Low and higher than the concentrations used, young scions may be used for further investigation. Likewise, other plant growth regulators should be used to hasten the callus development and higher plant recovery rate in grafted mango seedlings.",
+"relation": null
+},
+"W037": {
+"ratio": 1.0,
+"DOI": "10.9734/ajahr/2019/v4i230014",
+"title": "Priming Methods: Alternative Strategy to Improve Seed and Seedling Performance of Soursop (Annona muricata)",
+"container": "Asian Journal of Agricultural and Horticultural Research",
+"publisher": "Sciencedomain International",
+"issn_p": null,
+"issn_e": "2581-4478",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "1-7",
+"type": "journal-article",
+"online": [
+2019,
+7,
+10
+],
+"print": [
+null
+],
+"issued": [
+2019,
+7,
+10
+],
+"url": "https://doi.org/10.9734/ajahr/2019/v4i230014",
+"cr_cites": 1,
+"authors": [
+[
+"Najorda",
+"D. J. A.",
+[]
+],
+[
+"Rosales",
+"R. J. G.",
+[]
+]
+],
+"abstract": "The evaluation of seed priming methods on the seed and seedling performance of soursop was conducted January 9 to April 3, 2019 in San Nicolas, Ilocos Norte, Philippines. The study was conducted to investigate the effect of seed priming methods capable of breaking dormancy; improve germination rate; determine the seed vigor of soursop; and identify the best seed priming method that provide better seedling performance. The experimental treatments (unprimed and three priming methods, hydropriming, halopriming and hormonal priming) were laid out in Completely Randomized Design with three replications. A total of 20 polyethylene bags were used per treatment per replication with one seed sown in every bag.&#x0D; Alternative way to improve seed and seedling performance is the use of these seed priming methods. The seed and seedling performance of soursop were significantly affected by priming methods. Primed seeds had higher percentage germination rate (PGR) than unprimed seeds. But numerically, the highest PGR was hydropriming. Hormonal priming produced significantly taller seedlings at 10 and 40 days after emergence (DAE) than unprimed seeds and more leaves per seedling at 30 to 50 DAE. Hormonal, hydropriming and halopriming produced significantly higher fresh weight of seedlings than unprimed seeds.",
+"relation": null
+},
+"W040": {
+"ratio": 1.0,
+"DOI": "10.5010/jpb.2026.53.015.130",
+"title": "Biochemical and compositional variation among five Philippine garlic cultivars",
+"container": "Journal of Plant Biotechnology",
+"publisher": "The Korean Society for Plant Biotechnology",
+"issn_p": "1229-2818",
+"issn_e": "2384-1397",
+"isbn": null,
+"volume": "53",
+"issue": null,
+"page": "15",
+"type": "journal-article",
+"online": [
+2026,
+10,
+1
+],
+"print": [
+null
+],
+"issued": [
+2026,
+10,
+1
+],
+"url": "https://doi.org/10.5010/jpb.2026.53.015.130",
+"cr_cites": 0,
+"authors": [
+[
+"Prades",
+"Jericho",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Pe\u00f1a",
+"Mc Harold",
+[
+"Science Education Institute, Department of Science and Technology, Taguig 1631, Metro Manila, Philippines"
+]
+],
+[
+"Balloyan",
+"Lemuel Ray T.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Beltran",
+"Kristian Gay",
+[
+"Department of Pharmacy, College of Health Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippine"
+]
+],
+[
+"Ines-Ramil",
+"Ma Danica",
+[
+"Department of Pharmacy, College of Health Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippine"
+]
+],
+[
+"Maoirat-Abad",
+"Mae Rose",
+[
+"Department of Biology, College of Arts and Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Maraon",
+"Ariane Blanch",
+[
+"Center for Research and Development, Davao Medical School Foundation - Inc., Davao City 8000, Davao del Sur, Philippines"
+]
+],
+[
+"Anas",
+"Andrea Roxanne J.",
+[
+"Faculty of Pharmacy, Meijo University, Tempaku-Ku, Nagoya, 468-8503, Japan",
+"Balik Scientist Program, Department of Science and Technology-Philippine Council for Health Research and Development (DOST-PCHRD), Saliksik Building, Science Community Complex Gen. Santos Ave., Bicutan, Taguig City 1631, Philippines"
+]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W041": {
+"ratio": 1.0,
+"DOI": "10.3390/genes17091055",
+"title": "Mutations in Distal Cis-Regulatory Elements in the Beta Globin (HBB) Gene Promoter of Filipinos Influences Transcriptional Activity",
+"container": "Genes",
+"publisher": "MDPI AG",
+"issn_p": null,
+"issn_e": "2073-4425",
+"isbn": null,
+"volume": "17",
+"issue": "9",
+"page": "1055",
+"type": "journal-article",
+"online": [
+2026,
+8,
+31
+],
+"print": [
+null
+],
+"issued": [
+2026,
+8,
+31
+],
+"url": "https://doi.org/10.3390/genes17091055",
+"cr_cites": 0,
+"authors": [
+[
+"Lawal",
+"Yousef Abdulrahman E.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines",
+"Department of Biology, College of Arts and Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Garvida",
+"Norman C.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines",
+"Department of Biology, College of Arts and Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Espiritu",
+"Christian Adam L.",
+[
+"Center for Research and Development, Davao Medical School Foundation, Inc., Davao City 8000, Davao del Sur, Philippines",
+"Department of Biochemistry and Molecular Biology, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Peralta",
+"James Patrick K.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines",
+"Department of Medical Microbiology, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Maceda",
+"Ebner Bon G.",
+[
+"Institute of Human Genetics, National Institutes of Health, University of the Philippines Manila, Manila 1000, Philippines"
+]
+],
+[
+"Fabia",
+"Jimmbeth Zenila P.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Gann",
+"Peter James Icalia",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines",
+"Department of Biochemistry and Molecular Biology, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+]
+],
+"abstract": "Background/Objectives: Hemoglobin is a component of the red blood cell responsible for carrying oxygen. It is composed of four chains, two of each for the alpha and beta globin. Mutations in the gene, beta-globin (HBB), coding for the beta-globin chains causes beta-thalassemia. Common diagnostic methods for this genetic disorder cover only the coding region of the HBB gene. Methods: Cis-regulatory elements within the distal HBB promoter region were predicted in silico. Promoter variants were identified through PCR amplification and Sanger sequencing, while HBB gene expression was assessed. Hematologic parameters were measured, and associations between promoter variants, gene expression, and hematologic parameters were statistically analyzed. Results: Sequencing showed varying mutations in the predicted cis-regulatory elements which suggests less binding of transcription factors leading to a potential change in HBB gene activity. This is corroborated by the gene expression analysis where the presence of more mutations in the promoter region resulted in a higher downregulation of the HBB gene which manifested in hematologic analysis as lower mean corpuscular volume (MCV) and hemoglobin (HGB). Among the cis-regulatory element mutations that potentially explain the reduced expression in HBB are binding to transcription factors such as TATA and GATA. Conclusions: Our work illuminates the importance of expanding analysis of beta-globin variations to the promoter region for understanding the causes of thalassemia traits that cannot be explained by conventional diagnostic methods to employ appropriate treatment strategies.",
+"relation": null
+},
+"W043": {
+"ratio": 1.0,
+"DOI": "10.1128/mra.00325-26",
+"title": "Draft genome sequence of Limosilactobacillus fermentum PJG11 isolated from wild yam, Dioscorea luzonensis in Ilocos Norte, Philippines",
+"container": "Microbiology Resource Announcements",
+"publisher": "American Society for Microbiology",
+"issn_p": null,
+"issn_e": "2576-098X",
+"isbn": null,
+"volume": "15",
+"issue": "6",
+"page": "e00325-26",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026,
+6,
+9
+],
+"issued": [
+2026,
+6,
+9
+],
+"url": "https://doi.org/10.1128/mra.00325-26",
+"cr_cites": 0,
+"authors": [
+[
+"Agcaoili",
+"Ma. Joy Theresa",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Balloyan",
+"Lemuel Ray",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University"
+]
+],
+[
+"Fabia",
+"Jimmbeth Zenila",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Olivar",
+"Marvielyn",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Macugay",
+"Patrick James",
+[
+"Department of Biological Sciences, College of Arts and Sciences, Mariano Marcos State University"
+]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Department of Biochemistry and Molecular Biochemistry, College of Medicine, Mariano Marcos State University"
+]
+]
+],
+"abstract": "ABSTRACT This report presents the draft genome sequence of a lactic acid bacterium, Limosilactobacillus fermentum PJG11, isolated from wild yam, Dioscorea luzonensis , an endemic root crop in Ilocos Norte, Philippines. The discovered genomic characteristics of the strain shall have implications in the study of its beneficial properties and toward comparative genomic analyses involving strains of the same species.",
+"relation": null
+},
+"W044": {
+"ratio": 1.0,
+"DOI": "10.1128/mra.00480-26",
+"title": "Draft genome sequence of Lacticaseibacillus paracasei subsp. paracasei SCA72564 isolated from Dioscorea esculenta (Lour.) Burkill in Ilocos Norte, Philippines",
+"container": "Microbiology Resource Announcements",
+"publisher": "American Society for Microbiology",
+"issn_p": null,
+"issn_e": "2576-098X",
+"isbn": null,
+"volume": "15",
+"issue": "7",
+"page": "e00480-26",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026,
+7,
+9
+],
+"issued": [
+2026,
+7,
+9
+],
+"url": "https://doi.org/10.1128/mra.00480-26",
+"cr_cites": 0,
+"authors": [
+[
+"Porillo",
+"Marvielyn",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University Ilocos Norte"
+]
+],
+[
+"Vallente",
+"Jan Ephraim R.",
+[
+"Department of Biological Sciences, College of Arts and Sciences, Mariano Marcos State University"
+]
+],
+[
+"Balloyan",
+"Lemuel Ray",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University"
+]
+],
+[
+"Fabia",
+"Jimmbeth Zenila",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University Ilocos Norte"
+]
+],
+[
+"Oaquera",
+"Shaira Dawn",
+[
+"Department of Biological Sciences, College of Arts and Sciences, Mariano Marcos State University"
+]
+],
+[
+"Domingo",
+"Doreen",
+[
+"Department of Biological Sciences, College of Arts and Sciences, Mariano Marcos State University"
+]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Department of Biochemistry and Molecular Biochemistry, College of Medicine, Mariano Marcos State University"
+]
+]
+],
+"abstract": "ABSTRACT Here, we report the draft genome sequence of Lacticaseibacillus paracasei subsp. paracasei SCA72564, a potential plant-derived probiotic isolated from Dioscorea esculenta tubers in the Philippines. The de novo assembly comprises 40 contigs, with a total length of 3.07 Mb, an N50 of 347,929 bp, and a GC content of 46.12%.",
+"relation": null
+},
+"W045": {
+"ratio": 0.959,
+"DOI": "10.1128/mra.01227-25",
+"title": "Draft genome sequence of potential probiotic Lacticaseibacillus paracasei subsp. paracasei S1 isolated from Nypa fruticans Wurmb. in Cagayan, Northern Philippines",
+"container": "Microbiology Resource Announcements",
+"publisher": "American Society for Microbiology",
+"issn_p": null,
+"issn_e": "2576-098X",
+"isbn": null,
+"volume": "15",
+"issue": "4",
+"page": "e01227-25",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026,
+4,
+9
+],
+"issued": [
+2026,
+4,
+9
+],
+"url": "https://doi.org/10.1128/mra.01227-25",
+"cr_cites": 1,
+"authors": [
+[
+"Balloyan",
+"Lemuel Ray",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University"
+]
+],
+[
+"Fabia",
+"Jimmbeth Zenila",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Agcaoili",
+"Ma. Joy Theresa",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Acang",
+"James Patrick",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Computer Science Department, Mariano Marcos State University"
+]
+],
+[
+"Peralta",
+"James Patrick",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Department of Medical Microbiology, College of Medicine, Mariano Marcos State University"
+]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Department of Biochemistry and Molecular Biology, College of Medicine, Mariano Marcos State University"
+]
+]
+],
+"abstract": "ABSTRACT Here, we present the draft genome assembly of a putative probiotic Lactocaseibacillus paracasei subsp. paracasei strain S1 isolated from Nypa fruticans . The L. paracasei subsp. paracasei strain S1 genome is 3.1 Mbp in size, and its annotation revealed the presence of genes involved in several probiotic functionalities.",
+"relation": null
+},
+"W046": {
+"ratio": 1.0,
+"DOI": "10.1128/mra.01290-25",
+"title": "Draft genome sequence of potential probiotic Lentilactobacillus hilgardii S5 isolated from Nypa fruticans Wurmb. in Pangasinan, Northern Philippines",
+"container": "Microbiology Resource Announcements",
+"publisher": "American Society for Microbiology",
+"issn_p": null,
+"issn_e": "2576-098X",
+"isbn": null,
+"volume": "15",
+"issue": "4",
+"page": "e01290-25",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026,
+4,
+9
+],
+"issued": [
+2026,
+4,
+9
+],
+"url": "https://doi.org/10.1128/mra.01290-25",
+"cr_cites": 1,
+"authors": [
+[
+"Balloyan",
+"Lemuel Ray",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University"
+]
+],
+[
+"Fabia",
+"Jimmbeth Zenila",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Olivar",
+"Marvielyn",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Jalani",
+"Grace Sheila",
+[
+"Department of Biological Sciences, College of Arts and Sciences, Mariano Marcos State University"
+]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Department of Biochemistry and Molecular Biochemistry, College of Medicine, Mariano Marcos State University"
+]
+]
+],
+"abstract": "ABSTRACT Here, we present the draft genome assembly of a potential plant-based probiotic, Lentilactobacillus hilgardii strain S5, isolated from Nypa fruticans . This draft assembly provides insights into the genomic characteristics of L. hilgardii S5 and will support future in vitro studies in its probiotic characteristics.",
+"relation": null
+},
+"W047": {
+"ratio": 1.0,
+"DOI": "10.2174/0118742858448770260210051054",
+"title": "Epithelial Upregulation of Toll-like Receptor 2 (TLR2) Fast-tracks Tissue Repair in ICR Mice Treated with Postbiotic Hydrogel Infused with Lactobacillus paracasei 7060",
+"container": "The Open Microbiology Journal",
+"publisher": "Bentham Science Publishers Ltd.",
+"issn_p": "1874-2858",
+"issn_e": null,
+"isbn": null,
+"volume": "20",
+"issue": "1",
+"page": "e18742858448770",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026,
+3,
+3
+],
+"issued": [
+2026,
+3,
+3
+],
+"url": "https://doi.org/10.2174/0118742858448770260210051054",
+"cr_cites": 4,
+"authors": [
+[
+"Pagurayan",
+"Althea Gay B.",
+[]
+],
+[
+"Fabia",
+"Jimmbeth Zenila P.",
+[]
+],
+[
+"Agcaoili",
+"Ma. Joy Theresa T.",
+[]
+],
+[
+"Acang",
+"James Patrick A.",
+[]
+],
+[
+"Peralta",
+"James Patrick K.",
+[]
+],
+[
+"Domingo",
+"Alvin",
+[]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[]
+]
+],
+"abstract": "Introduction Impaired epithelial wound repair contributes to increased infection risk and delayed tissue recovery. Limitations associated with conventional topical therapies, including antimicrobial resistance, highlight the need for alternative strategies. Postbiotics, defined as bioactive microbial metabolites, have emerged as potential modulators of tissue repair and immune responses. Methods A postbiotic hydrogel formulated with metabolites derived from Lactobacillus paracasei 7060 was applied to full-thickness dorso-lumbar wounds in a murine model. Wound closure was assessed over a 21-day period. Histological analyses evaluated epithelialization and tissue organization, and expression of immune- and repair-associated genes was quantified by quantitative PCR. Results Treatment with the postbiotic hydrogel resulted in accelerated wound closure and earlier epithelial restoration compared with both the commercial hydrogel and untreated control groups. Histological assessment demonstrated improved epidermal continuity and reduced inflammatory cell infiltration in treated wounds. Gene expression analysis revealed a transient upregulation of Toll-Like Receptor 2 ( TLR2 ) during the early phase of healing. Discussion The observed transient activation of TLR2 suggests a regulated immune response that may support early host defense and macrophage recruitment without sustained inflammation. Genomic features of L. paracasei 7060 are consistent with the production of metabolites involved in immune modulation, tissue repair, angiogenesis, and stress response pathways. Conclusion These findings indicate that a L. paracasei 7060\u2013derived postbiotic hydrogel supports epithelial wound repair through coordinated immune and regenerative mechanisms.",
+"relation": null
+},
+"W048": {
+"ratio": 0.915,
+"DOI": "10.2323/jgam.2026.02.001",
+"title": "Natural amylase expression enhances starch utilization in &lt;i&gt;Limosilactobacillus fermentum&lt;/i&gt; PJG11 from &lt;i&gt;Dioscorea luzonensis&lt;/i&gt;",
+"container": "The Journal of General and Applied Microbiology",
+"publisher": "Microbiology Research Foundation",
+"issn_p": "0022-1260",
+"issn_e": "1349-8037",
+"isbn": null,
+"volume": "72",
+"issue": "1",
+"page": "n/a",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026
+],
+"issued": [
+2026
+],
+"url": "https://doi.org/10.2323/jgam.2026.02.001",
+"cr_cites": 5,
+"authors": [
+[
+"Baranda",
+"Suerte M.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Fabia",
+"Jimmbeth Zenila P.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Jalani",
+"Grace Sheila P.",
+[
+"Department of Biology, College of Arts and Sciences, Mariano Marcos State University"
+]
+],
+[
+"Racho",
+"Arc Josam J.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Olivar",
+"Marvielyn P.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Balloyan",
+"Lemuel Ray T.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University"
+]
+],
+[
+"Agcaoili",
+"Ma. Joy Theresa T.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Research Directorate, Mariano Marcos State University"
+]
+],
+[
+"Gann",
+"Peter James Icalia",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University",
+"Department of Biochemistry and Molecular Biology, College of Medicine, Mariano Marcos State University",
+"Department of Agricultural Sciences, College of Agriculture, Food, and Sustainable Development, Mariano Marcos State University"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W049": {
+"ratio": 1.0,
+"DOI": "10.20944/preprints202409.1780.v2",
+"title": "Phenotypic and Genomic Analysis of a ProbioGel with Antimicrobial Activity Against Skin Pathogens",
+"container": null,
+"publisher": "MDPI AG",
+"issn_p": null,
+"issn_e": null,
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "posted-content",
+"online": [
+null
+],
+"print": [
+null
+],
+"issued": [
+2025,
+7,
+11
+],
+"url": "https://doi.org/10.20944/preprints202409.1780.v2",
+"cr_cites": 0,
+"authors": [
+[
+"Domingo",
+"Alvin",
+[]
+],
+[
+"Castro",
+"Abigail",
+[]
+],
+[
+"Gamboa",
+"Francis",
+[]
+],
+[
+"Pascua",
+"Aira Nadine",
+[]
+],
+[
+"Fabia",
+"Jimmbeth Zenila",
+[]
+],
+[
+"Gann",
+"Peter James",
+[]
+],
+[
+"Agrupis",
+"Shirley",
+[]
+]
+],
+"abstract": "The growing misuse of antibiotics has contributed to multidrug resistance, making bacterial infections a growing concern for public health. Numerous current wound dressings, which can cause skin irritation or allergies, are often insufficient for managing large wounds, frequently leading to infections. This highlights the need for better antibacterial materials. Nypa fruticans (Nipa palm), native to Southeast Asia, has been utilized for various purposes due to its multiple benefits, including antimicrobial properties, the presence of probiotics, and high cellulose content. This study evaluated the use of cellulose hydrogels from Nipa fronds loaded with probiotics (ProbioGel) as antimicrobial agents to prevent infections. The study involved an in vitro assay in which the Kirby\u2013Bauer method was used to evaluate the antimicrobial properties of the gel against common wound pathogens. Additionally, whole-genome sequencing and promoter analysis were performed to identify genes supporting their biochemical properties. The results showed that ProbioGel exhibited the presence of genes for Class II bacteriocin and lysozyme M1 precursor in Lacticaseibacillus paracasei BCRC-16100 is linked to its notable antimicrobial activity against S. aureus, E. coli, S. epidermidis, and C. albicans. This study highlighted the potential of ProbioGel as an innovative and effective antimicrobial and anti-infection agent for wound care. The discovery of genes in the probiotic strain responsible for encoding antimicrobial peptides further supports its therapeutic potential.",
+"relation": {
+"is-version-of": [
+{
+"id-type": "doi",
+"id": "10.20944/preprints202409.1780.v1",
+"asserted-by": "subject"
+}
+]
+}
+},
+"W050": {
+"ratio": 1.0,
+"DOI": "10.1007/s10725-025-01290-x",
+"title": "A vacuolar proton pump controls the post-germinative growth of rice (Oryza sativa ssp. japonica)",
+"container": "Plant Growth Regulation",
+"publisher": "Springer Science and Business Media LLC",
+"issn_p": "0167-6903",
+"issn_e": "1573-5087",
+"isbn": null,
+"volume": "105",
+"issue": "3",
+"page": "675-686",
+"type": "journal-article",
+"online": [
+2025,
+2,
+14
+],
+"print": [
+2025,
+6
+],
+"issued": [
+2025,
+2,
+14
+],
+"url": "https://doi.org/10.1007/s10725-025-01290-x",
+"cr_cites": 4,
+"authors": [
+[
+"Gann",
+"Peter James Icalia",
+[]
+],
+[
+"Nandy",
+"Soumen",
+[]
+],
+[
+"Botelho",
+"Fl\u00e1via Barbosa Silva",
+[]
+],
+[
+"Vinzant",
+"Kari",
+[]
+],
+[
+"Khodakovskaya",
+"Mariya",
+[]
+],
+[
+"Srivastava",
+"Vibha",
+[]
+]
+],
+"abstract": "Abstract Post-germinative growth in plants is controlled by sucrose mobilization from the endosperm. Regulation of this process, however, is not fully understood. Transcriptional suppression of the rice vacuolar H + translocating pyrophosphatase ( V-PPase ) referred to as VPP5 led to enhanced starch content in mature grains. However, vpp5 suppressed lines displayed a slower post-germinative growth rescuable by sucrose, indicating inefficient sucrose mobilization from the endosperm. Biochemical and gene expression analyses showed a slower rate of starch to sucrose conversion and altered expression of the key starch utilization pathway genes. We hypothesized that the modulation of metabolic activities in the vpp5 lines was based on the perturbation in the homeostasis of H + and/or inorganic pyrophosphate (PPi). Concurring with this, we found enhanced levels of PPi in vpp5 germinating seeds. Metabolomic analysis of the germinating seeds at two different stages of germination revealed a slower rate of metabolism and a differential enrichment of metabolites associated with starch and sucrose metabolism in vpp5 compared to the wildtype. Notably, the yield traits of vpp5 lines, at least in the greenhouse conditions, were not impacted as grain numbers and grain weight of the greenhouse-ripened seeds were similar to that of the wildtype. In conclusion, VPP5 encoding the endosperm-specific V-PPase regulates starch to sucrose conversion in germinating seeds, and its suppression results in a slower post-germinative growth but does not impact the reproductive development the plants.",
+"relation": {
+"has-preprint": [
+{
+"id-type": "doi",
+"id": "10.21203/rs.3.rs-4356079/v1",
+"asserted-by": "object"
+}
+]
+}
+},
+"W051": {
+"ratio": 1.0,
+"DOI": "10.2174/0118740707370638250424053824",
+"title": "Wound Healing Efficacy of Cellulose Hydrogel in ICR Mice: A Morphoanatomical, Histological, and Genomic Study",
+"container": "The Open Biotechnology Journal",
+"publisher": "Bentham Science Publishers Ltd.",
+"issn_p": "1874-0707",
+"issn_e": null,
+"isbn": null,
+"volume": "19",
+"issue": "1",
+"page": "e18740707370638",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2025,
+4,
+30
+],
+"issued": [
+2025,
+4,
+30
+],
+"url": "https://doi.org/10.2174/0118740707370638250424053824",
+"cr_cites": 0,
+"authors": [
+[
+"Castro",
+"Abigail S.",
+[]
+],
+[
+"Domingo",
+"Alvin G.",
+[]
+],
+[
+"Cariaga",
+"Jayon F.",
+[]
+],
+[
+"Gamboa",
+"Francis A.",
+[]
+],
+[
+"Castro",
+"Aira Cassandra S.",
+[]
+],
+[
+"Pascua",
+"Aira Nadine Q.",
+[]
+],
+[
+"Fabia",
+"Jimmbeth Zenila P.",
+[]
+],
+[
+"Gann",
+"Peter James Icalia",
+[]
+],
+[
+"Santos",
+"Bjorn S.",
+[]
+],
+[
+"Agrupis",
+"Shirley C.",
+[]
+]
+],
+"abstract": "Introduction Chronic wounds pose a significant healthcare challenge due to the risk of infection and the limitations of conventional dressings. Advanced wound care solutions are needed to enhance healing and reduce complications. This study evaluated the wound healing potential of NIMO-CH, a cellulose hydrogel derived from nipa fronds and enriched with nipa indigenous microorganisms, particularly Lacticaseibacillus paracasei BCRC-16100. Methods 12 male ICR mice with excisional wounds were assigned to three treatment groups: no treatment (negative control), NIMO-CH, and DuoDERM with povidone-iodine (positive control). Wound healing was assessed through macroscopic observation, histological analysis, and genome sequencing of L. paracasei BCRC-16100 to determine its potential role in the healing process. Results Both NIMO-CH and DuoDERM achieved 100% wound closure. NIMO-CH-treated wounds exhibited complete healing with hair regrowth by days 18\u201320, whereas untreated wounds healed by day 20. Minimal scarring was observed in both NIMO-CH and DuoDERM groups. Histological analysis revealed comparable healing processes, including granulation tissue formation and moderate inflammatory responses, with no significant differences in collagen fiber orientation. Genome sequencing of L. paracasei BCRC-16100 identified the presence of sodA and gsiC genes, which encode enzymes essential for wound healing. Conclusion The findings suggested NIMO-CH to be an effective alternative for wound care, demonstrating comparable healing efficacy to DuoDERM while promoting hair regrowth and minimal scarring. The presence of beneficial genes in L. paracasei BCRC-16100 further supported its potential role in enhancing the wound healing process.",
+"relation": null
+},
+"W052": {
+"ratio": 0.99,
+"DOI": "10.22207/jpam.18.4.53",
+"title": "Carbohydrate Hydrolytic Activity, Antimicrobial Resistance, and Stress Tolerance of Lacticaseibacillus paracasei BCRC-16100 and Lacticaseibacillus paracasei ZFM54 for Probiotics Using Genomic and Biochemical Approaches",
+"container": "Journal of Pure and Applied Microbiology",
+"publisher": "Journal of Pure and Applied Microbiology",
+"issn_p": "0973-7510",
+"issn_e": "2581-690X",
+"isbn": null,
+"volume": "18",
+"issue": "4",
+"page": "2806-2822",
+"type": "journal-article",
+"online": [
+2024,
+11,
+27
+],
+"print": [
+2024,
+12,
+1
+],
+"issued": [
+2024,
+11,
+27
+],
+"url": "https://doi.org/10.22207/jpam.18.4.53",
+"cr_cites": 6,
+"authors": [
+[
+"Gann",
+"Peter James Icalia",
+[]
+],
+[
+"Fabia",
+"Jimmbeth Zenila P.",
+[]
+],
+[
+"Pagurayan",
+"Althea Gay B.",
+[]
+],
+[
+"Agcaoili",
+"Ma. Joy Theresa",
+[]
+],
+[
+"Pascual",
+"Ryan James J.",
+[]
+],
+[
+"Baranda",
+"Suerte M.",
+[]
+],
+[
+"Racho",
+"Arc Josam J.",
+[]
+],
+[
+"Olivar",
+"Marvielyn P.",
+[]
+],
+[
+"Cariaga",
+"Jayson F.",
+[]
+],
+[
+"Domingo",
+"Alvin",
+[]
+],
+[
+"Bucao",
+"Dionisio S.",
+[]
+],
+[
+"Agrupis",
+"Shirley C.",
+[]
+]
+],
+"abstract": "Probiotics are microorganisms that are safe and stable under product development conditions and are used as adjuncts to food and drugs to promote health, including the acceleration of nutrient digestion. Here, we present evidence on the ability of two isolates, Lacticaseibacillus paracasei BCRC-16100 and L. paracasei ZFM54, to (1) enhance carbohydrate digestion, (2) tolerate processing conditions, and (3) demonstrate safety in terms of antimicrobial resistance (AMR). These approaches include whole-genome sequence (WGS) analysis, gene expression, and bioactivity assays. WGS revealed genes encoding enzymes involved in carbohydrate digestion, tolerance to processing conditions, and AMR. The ability of the two strains to digest carbohydrates was confirmed by glucose release when cultured alongside starch. The isolates also showed versatility across a range of temperatures and alcohol concentrations, indicating their suitability for product development. Genes cause AMR, particularly against vancomycin, through three mechanisms: transporter control, transcriptional regulation, and efflux pumps. Furthermore, promoter, gene expression, and transposable element analyses showed that some upregulated AMR genes in the presence of antimicrobials were transposable. Altogether, we show the potential of the two isolates for incorporation into products as probiotics to improve carbohydrate digestion, while considering precautions regarding mobile AMR genes that may compromise safety.",
+"relation": null
+},
+"W053": {
+"ratio": 1.0,
+"DOI": "10.1111/tpj.16317",
+"title": "Targeted mutagenesis of the vacuolar H+ translocating pyrophosphatase gene reduces grain chalkiness in rice",
+"container": "The Plant Journal",
+"publisher": "Wiley",
+"issn_p": "0960-7412",
+"issn_e": "1365-313X",
+"isbn": null,
+"volume": "115",
+"issue": "5",
+"page": "1261-1276",
+"type": "journal-article",
+"online": [
+2023,
+6,
+12
+],
+"print": [
+2023,
+9
+],
+"issued": [
+2023,
+6,
+12
+],
+"url": "https://doi.org/10.1111/tpj.16317",
+"cr_cites": 16,
+"authors": [
+[
+"Gann",
+"Peter James Icalia",
+[
+"Cell and Molecular Biology Program University of Arkansas  115 Plant Science Building Fayetteville AR 72701 USA",
+"Department of Crop, Soil and Environmental Sciences University of Arkansas Division of Agriculture  115 Plant Science Building Fayetteville AR 72701 USA"
+]
+],
+[
+"Dharwadker",
+"Dominic",
+[
+"Department of Chemistry and Biochemistry University of Arkansas  119 Chemistry Building Fayetteville West Maple Street, AR 72701 USA"
+]
+],
+[
+"Cherati",
+"Sajedeh Rezaei",
+[
+"Department of Biology University of Arkansas Little Rock  2801 S University Avenue Little Rock AR 727704 USA"
+]
+],
+[
+"Vinzant",
+"Kari",
+[
+"Department of Biology University of Arkansas Little Rock  2801 S University Avenue Little Rock AR 727704 USA"
+]
+],
+[
+"Khodakovskaya",
+"Mariya",
+[
+"Department of Biology University of Arkansas Little Rock  2801 S University Avenue Little Rock AR 727704 USA"
+]
+],
+[
+"Srivastava",
+"Vibha",
+[
+"Cell and Molecular Biology Program University of Arkansas  115 Plant Science Building Fayetteville AR 72701 USA",
+"Department of Crop, Soil and Environmental Sciences University of Arkansas Division of Agriculture  115 Plant Science Building Fayetteville AR 72701 USA",
+"Department of Horticulture University of Arkansas Division of Agriculture  315 Plant Science Building Fayetteville AR 72701 USA"
+]
+]
+],
+"abstract": "SUMMARY Grain chalkiness is a major concern in rice production because it impacts milling yield and cooking quality, eventually reducing market value of the rice. A gene encoding vacuolar H + translocating pyrophosphatase ( V\u2010PPase ) is a major quantitative trait locus in indica rice, controlling grain chalkiness. Higher transcriptional activity of this gene is associated with increased chalk content. However, whether the suppression of V\u2010PPase could reduce chalkiness is not clear. Furthermore, natural variation in the chalkiness of japonica rice has not been linked with V\u2010PPase . Here, we describe promoter targeting of the japonica V\u2010PPase allele that led to reduced grain chalkiness and the development of more translucent grains. Disruption of a putative GATA element by clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR\u2010associated protein 9 suppressed V\u2010PPase activity, reduced grain chalkiness and impacted post\u2010germination growth that could be rescued by the exogenous supply of sucrose. The mature grains of the targeted lines showed a much lower percentage of large or medium chalk. Interestingly, the targeted lines developed a significantly lower chalk under heat stress, a major inducer of grain chalk. Metabolomic analysis showed that pathways related to starch and sugar metabolism were affected in the developing grains of the targeted lines that correlated with higher inorganic pyrophosphate and starch contents and upregulation of starch biosynthesis genes. In summary, we show a biotechnology approach of reducing grain chalkiness in rice by downregulating the transcriptional activity of V\u2010PPase that presumably leads to altered metabolic rates, including starch biosynthesis, resulting in more compact packing of starch granules and formation of translucent rice grains.",
+"relation": null
+},
+"W058": {
+"ratio": 1.0,
+"DOI": "10.2991/assehr.k.220103.046",
+"title": "Phenotypic and Molecular Diversity of Native Chicken Genetic Groups in the Philippines",
+"container": "Advances in Social Science, Education and Humanities Research",
+"publisher": "Atlantis Press",
+"issn_p": null,
+"issn_e": "2352-5398",
+"isbn": null,
+"volume": "630",
+"issue": null,
+"page": null,
+"type": "proceedings-article",
+"online": [
+2022
+],
+"print": [
+null
+],
+"issued": [
+2022
+],
+"url": "https://doi.org/10.2991/assehr.k.220103.046",
+"cr_cites": 1,
+"authors": [
+[
+"Santiago",
+"Jeremy Christian Q.",
+[]
+],
+[
+"Achuela",
+"Hazel H.",
+[]
+],
+[
+"Batara",
+"Don Carlo R.",
+[]
+],
+[
+"Gann",
+"Peter James I.",
+[]
+],
+[
+"Vingua",
+"Elmer C.",
+[]
+],
+[
+"Cacho",
+"Renee Christopher C.",
+[]
+],
+[
+"Agcaoili",
+"Ma. Joy Theresa T.",
+[]
+],
+[
+"Aguinaldo",
+"Roylesther S.",
+[]
+],
+[
+"Calventas",
+"Ryan Dave Q.",
+[]
+],
+[
+"Palafox",
+"Luis Augustus G.",
+[]
+],
+[
+"Balneg",
+"Benito B.",
+[]
+],
+[
+"Calpito",
+"Mary Cris H.",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W059": {
+"ratio": 1.0,
+"DOI": "10.1002/pei3.10054",
+"title": "Genotype\u2010dependent and heat\u2010induced grain chalkiness in rice correlates with the expression patterns of starch biosynthesis genes",
+"container": "Plant-Environment Interactions",
+"publisher": "Wiley",
+"issn_p": "2575-6265",
+"issn_e": "2575-6265",
+"isbn": null,
+"volume": "2",
+"issue": "4",
+"page": "165-176",
+"type": "journal-article",
+"online": [
+2021,
+6,
+15
+],
+"print": [
+2021,
+8
+],
+"issued": [
+2021,
+6,
+15
+],
+"url": "https://doi.org/10.1002/pei3.10054",
+"cr_cites": 20,
+"authors": [
+[
+"Gann",
+"Peter James",
+[
+"Cell and Molecular Biology Program University of Arkansas Fayetteville AR USA",
+"Department of Crop, Soil and Environmental Sciences University of Arkansas Fayetteville AR USA"
+]
+],
+[
+"Esguerra",
+"Manuel",
+[
+"Rice Research and Extension Center Stuttgart AR USA"
+]
+],
+[
+"Counce",
+"Paul Allen",
+[
+"Cell and Molecular Biology Program University of Arkansas Fayetteville AR USA",
+"Department of Crop, Soil and Environmental Sciences University of Arkansas Fayetteville AR USA",
+"Rice Research and Extension Center Stuttgart AR USA"
+]
+],
+[
+"Srivastava",
+"Vibha",
+[
+"Cell and Molecular Biology Program University of Arkansas Fayetteville AR USA",
+"Department of Crop, Soil and Environmental Sciences University of Arkansas Fayetteville AR USA",
+"Department of Horticulture University of Arkansas Fayetteville AR USA"
+]
+]
+],
+"abstract": "Abstract Starch biosynthesis is a complex process underlying grain chalkiness in rice in a genotype\u2010dependent manner. Coordinated expression of starch biosynthesis genes is important for producing translucent rice grains, while disruption in this process leads to opaque or chalky grains. To better understand the dynamics of starch biosynthesis genes in grain chalkiness, six rice genotypes showing variable chalk levels were subjected to gene expression analysis during reproductive stages. In the chalky genotypes, peak expression of the large subunit genes of ADP\u2010glucose pyrophosphorylase ( AGPase ), encoding the first key step in starch biosynthesis, occurred in the stages before grain filling commenced, creating a gap with the upregulation of starch synthase genes, granule bound starch synthase I ( GBSSI ) and starch synthase IIA ( SSIIA ). Whereas, in low\u2010chalk genotypes, AGPase large subunit genes expressed at later stages, generally following the expression patterns of GBSSI and SSIIA . However, heat treatment altered the expression in a genotype\u2010dependent manner that was accompanied by transformed grain morphology and increased chalkiness. The suppression of AGPase subunit genes during early grain filling stages was observed in the chalky genotypes or upon heat treatment, which could result in a limited pool of ADP\u2010Glucose for synthesizing amylose and amylopectin, the major components of the starch. This suboptimal starch biosynthesis process could subsequently lead to inefficient grain filling and air pockets that contribute to chalkiness. In summary, this study suggests a mechanism of grain chalkiness based on the expression patterns of the starch biosynthesis genes in rice.",
+"relation": {
+"has-preprint": [
+{
+"id-type": "doi",
+"id": "10.1101/2020.10.16.342873",
+"asserted-by": "object"
+}
+]
+}
+},
+"W064": {
+"ratio": 0.909,
+"DOI": "10.5010/jpb.2026.53.015.130",
+"title": "Biochemical and compositional variation among five Philippine garlic cultivars",
+"container": "Journal of Plant Biotechnology",
+"publisher": "The Korean Society for Plant Biotechnology",
+"issn_p": "1229-2818",
+"issn_e": "2384-1397",
+"isbn": null,
+"volume": "53",
+"issue": null,
+"page": "15",
+"type": "journal-article",
+"online": [
+2026,
+10,
+1
+],
+"print": [
+null
+],
+"issued": [
+2026,
+10,
+1
+],
+"url": "https://doi.org/10.5010/jpb.2026.53.015.130",
+"cr_cites": 0,
+"authors": [
+[
+"Prades",
+"Jericho",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Pe\u00f1a",
+"Mc Harold",
+[
+"Science Education Institute, Department of Science and Technology, Taguig 1631, Metro Manila, Philippines"
+]
+],
+[
+"Balloyan",
+"Lemuel Ray T.",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Beltran",
+"Kristian Gay",
+[
+"Department of Pharmacy, College of Health Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippine"
+]
+],
+[
+"Ines-Ramil",
+"Ma Danica",
+[
+"Department of Pharmacy, College of Health Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippine"
+]
+],
+[
+"Maoirat-Abad",
+"Mae Rose",
+[
+"Department of Biology, College of Arts and Sciences, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Maraon",
+"Ariane Blanch",
+[
+"Center for Research and Development, Davao Medical School Foundation - Inc., Davao City 8000, Davao del Sur, Philippines"
+]
+],
+[
+"Anas",
+"Andrea Roxanne J.",
+[
+"Faculty of Pharmacy, Meijo University, Tempaku-Ku, Nagoya, 468-8503, Japan",
+"Balik Scientist Program, Department of Science and Technology-Philippine Council for Health Research and Development (DOST-PCHRD), Saliksik Building, Science Community Complex Gen. Santos Ave., Bicutan, Taguig City 1631, Philippines"
+]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[
+"Center for Cellular and Molecular Medical Research, College of Medicine, Mariano Marcos State University, Batac 2906, Ilocos Norte, Philippines"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W065": {
+"ratio": 1.0,
+"DOI": "10.22146/ijp.23541",
+"title": "Interleukin-1\u03b2 (IL-1\u03b2) and Interleukin 10 (IL-10) Regulation Reduces Epithelial Inflammation in Mice Using a Topical Cream with Ficus minahassae",
+"container": "Indonesian Journal of Pharmacy",
+"publisher": "Universitas Gadjah Mada",
+"issn_p": "2338-9427",
+"issn_e": "2338-9486",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2026,
+9,
+8
+],
+"print": [
+null
+],
+"issued": [
+2026,
+9,
+8
+],
+"url": "https://doi.org/10.22146/ijp.23541",
+"cr_cites": 0,
+"authors": [
+[
+"Manglal-lan",
+"Franchezka Yda",
+[]
+],
+[
+"Agcaoili",
+"Ma. Joy Theresa",
+[]
+],
+[
+"Fabia",
+"Jimmbeth Zenila",
+[]
+],
+[
+"Balloyan",
+"Lemuel Ray",
+[]
+],
+[
+"Beltran",
+"Kristian Gay",
+[]
+],
+[
+"Irapta",
+"Ina Krista",
+[]
+],
+[
+"Icalia-Gann",
+"Peter James",
+[]
+]
+],
+"abstract": "Inflammation is an immune response contributing substantially to morbidity and mortality. However, anti-inflammatory treatments present limitations including availability of resources, high costs, and adverse reactions. Here, we investigated the anti-inflammatory properties of a traditionally used medicinal indigenous plant in the Philippines, Ficus minahassae (Hagimit), as a potential natural and cost-effective alternative in the form of a topical cream. We utilized a carrageenan-induced paw edema in mice and evaluated phenotypic, hematological, and genetic markers. Our findings demonstrated that the hagimit cream reduced paw edema comparable to a commercially available cream. After 8 hours, significant difference in paw temperature was observed among mice treated with mometasone furoate cream and F. minahassae cream which may suggest different mechanisms of inflammation resolution. The resolution of inflammation is parallel to the upregulation of Interleukin-1\u03b2 (IL-1\u03b2) and Interleukin-10 (IL-10), pro and anti-inflammatory markers, respectively. This is corroborated by hematological parameters where neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR) and granulocyte (%) showed marked reduction. The upregulation of IL-1\u03b2 and IL-10 reflects a systemic inflammatory resolution response, as evidenced by the hematological measurements. Our work underscores the therapeutic promise of hagimit as a natural, accessible, and sustainable anti-inflammatory agent and suggests the corresponding molecular mechanisms.",
+"relation": null
+},
+"W068": {
+"ratio": 1.0,
+"DOI": "10.3389/feart.2026.1857327",
+"title": "Quantified impact of projected climate change on groundwater recharge and river discharge leveraging the use of open access geospatial data",
+"container": "Frontiers in Earth Science",
+"publisher": "Frontiers Media SA",
+"issn_p": null,
+"issn_e": "2296-6463",
+"isbn": null,
+"volume": "14",
+"issue": null,
+"page": "1857327",
+"type": "journal-article",
+"online": [
+2026,
+10,
+12
+],
+"print": [
+null
+],
+"issued": [
+2026,
+10,
+12
+],
+"url": "https://doi.org/10.3389/feart.2026.1857327",
+"cr_cites": 0,
+"authors": [
+[
+"Jimenez",
+"Julius Incillo",
+[
+"Remote Sensing and Geographic Information Systems/Water Resources Management and Development, Asian Institute of Technology-Thailand/Indian Institute of Technology Roorkee",
+"Department of Agricultural Sciences, Mariano Marcos State University"
+]
+],
+[
+"Tripathi",
+"Nitin Kumar",
+[
+"Remote Sensing and Geographic Information Systems, Asian Institute of Technology"
+]
+],
+[
+"Pandey",
+"Ashish",
+[
+"Water Resources Development and Management, Indian Institute of Technology-Roorkee"
+]
+],
+[
+"Shrestha",
+"Sangam",
+[
+"Water Engineering and Management, Asian Institute of Technology"
+]
+],
+[
+"Chao",
+"Kuo Chieh",
+[
+"Geotechnical Engineering, Asian Institute of Technology"
+]
+]
+],
+"abstract": "In previous years, water is abundant in the Padsan River Watershed, even in tropical climates. However, with increasing variability due to global warming, the watershed faces disruption of water resources. This requires thorough study, yet with fragmented data management, it becomes challenging. With technological advantages, integrated water resources management (IWRM) becomes possible using open-access data to understand the potential impact of climate variability. The corrected Climate Hazards Group InfraRed Precipitation (CHIRPS) and ten Coupled Model Intercomparison Project Phase 6 (CMIP6) becomes the notable open-access data including request-based institutional data were used as inputs for the Soil and Water Assessment Tools (SWAT) to quantify the impact of climate change on river discharge and groundwater recharge. Results showed that all Shared Socioeconomic Pathways (SSPs) will disrupt river discharge and groundwater recharge, with a prominent increase in river discharge. Furthermore, SSP 585 in the 2090s has a more notable impact on river discharge than others. In contrast, the SSP 126 has a lesser impact but displays higher variability across the rest of the century. This important simulated observation highly supports the Philippine Development Plan (PDP) aims, which is that climate change's impact could disrupt existing infrastructure and recharge conservation while establishing recharge areas to combat water scarcity during the dry period in the watershed. In contrast to the PDP regarding groundwater use, the study also supports the increasing conjunctive use of surface and subsurface resources, given that comprehensive management of the subsurface extraction must be established based on the study\u2019s results.",
+"relation": null
+},
+"W069": {
+"ratio": 1.0,
+"DOI": "10.3389/fsoil.2026.1789869",
+"title": "The drip irrigation paradox in an arid irrigated system: a soil quality index reveals secondary salinization and nutrient accumulation in Southern Peru",
+"container": "Frontiers in Soil Science",
+"publisher": "Frontiers Media SA",
+"issn_p": null,
+"issn_e": "2673-8619",
+"isbn": null,
+"volume": "6",
+"issue": null,
+"page": "1789869",
+"type": "journal-article",
+"online": [
+2026,
+6,
+4
+],
+"print": [
+null
+],
+"issued": [
+2026,
+6,
+4
+],
+"url": "https://doi.org/10.3389/fsoil.2026.1789869",
+"cr_cites": 0,
+"authors": [
+[
+"Poma-Chamana",
+"Russell",
+[
+"Direcci\u00f3n de Servicios Estrat\u00e9gicos Agrarios, Estaci\u00f3n Experimental Agraria de Arequipa, Instituto Nacional de Innovaci\u00f3n Agraria (INIA), Calle Saco Oliveros N\u00b0 402 - Cerro July"
+]
+],
+[
+"Vilca-Gamarra",
+"Cesar",
+[
+"Direcci\u00f3n de Servicios Estrat\u00e9gicos Agrarios, Estaci\u00f3n Experimental Agraria de Arequipa, Instituto Nacional de Innovaci\u00f3n Agraria (INIA), Calle Saco Oliveros N\u00b0 402 - Cerro July"
+]
+],
+[
+"Cama-Moreno",
+"Elick",
+[
+"Direcci\u00f3n de Servicios Estrat\u00e9gicos Agrarios, Estaci\u00f3n Experimental Agraria de Arequipa, Instituto Nacional de Innovaci\u00f3n Agraria (INIA), Calle Saco Oliveros N\u00b0 402 - Cerro July"
+]
+],
+[
+"G\u00f3mez-Campos",
+"Pilar",
+[
+"Direcci\u00f3n de Servicios Estrat\u00e9gicos Agrarios, Estaci\u00f3n Experimental Agraria de Arequipa, Instituto Nacional de Innovaci\u00f3n Agraria (INIA), Calle Saco Oliveros N\u00b0 402 - Cerro July"
+]
+]
+],
+"abstract": "In arid regions, the conversion of deserts into agricultural land through irrigation is critical for food security but may intensify soil salinization processes. In this context, integrated and spatial soil quality assessment is essential for guiding sustainable management strategies. In this study, we developed a spatially explicit weighted Soil Quality Index (SQIw) and evaluated the effects of irrigation system (drip vs. surface) on soil salinity and fertility within an emerging irrigation scheme in the Peruvian coastal desert. A total of 930 composite soil samples (0\u201320 cm depth), each composed of 10 subsamples collected within 1-ha parcels, were analyzed for texture, pH, electrical conductivity (EC1:5), organic matter (OM), available phosphorus (Pav), available potassium (Kav), exchangeable sodium (exNa), and carbonates. Principal Component Analysis identified a Minimal Data Set (sand, EC1:5, Kav, OM, pH) explaining 76.8% of the total variance. Indicators were transformed into dimensionless scores (0.1\u20131.0) using threshold-based scoring functions and weighted according to PCA-derived communalities. Spatial patterns were characterized using semivariogram modeling and Ordinary Kriging, with 10-fold cross-validation confirming unbiased spatial predictions (ME \u2248 0; RMSE = 0.100), though the coefficient of determination remained limited (R\u00b2 = 0.246), consistent with the moderate nugget effects observed across soil properties. The SQIw revealed that 46.7% of the interpolated area fell into the \u201cPoor\u201d category, primarily associated with high salinity areas (EC1:5 &amp;gt; 8 dS m -1 ) and the predominance of coarse-textured soils, whereas the \u201cAcceptable\u201d category accounted for 53.1% of the evaluated area. Additionally, soils under drip irrigation were associated with significantly higher EC, Kav, and Pav values than surface irrigation, consistent with inadequate leaching fractions, though differences in land development age and management history among sampled fields should be considered when interpreting these results. The SQIw effectively discriminated spatial gradients of soil quality, demonstrating that management-induced improvements remain constrained by inherent edaphic limitations. In naturally saline soils, drip irrigation without specific management practices (e.g., salt leaching) poses a risk of secondary salinization. The proposed methodological framework provides a data-driven tool to support differentiated soil management in arid regions worldwide.",
+"relation": null
+},
+"W070": {
+"ratio": 1.0,
+"DOI": "10.5935/jetia.v12i58.3153",
+"title": "A GIS-Based Site Suitability Assessment System for Sustainable and Productive Fish Rearing",
+"container": "ITEGAM- Journal of Engineering and Technology for Industrial Applications (ITEGAM-JETIA",
+"publisher": "GN1 Sistemas e Publicacoes Ltd.",
+"issn_p": "2447-0228",
+"issn_e": null,
+"isbn": null,
+"volume": "12",
+"issue": "58",
+"page": "877-883",
+"type": "journal-article",
+"online": [
+2026
+],
+"print": [
+2026
+],
+"issued": [
+2026
+],
+"url": "https://doi.org/10.5935/jetia.v12i58.3153",
+"cr_cites": 0,
+"authors": [
+[
+"Contillo",
+"Gerry L.",
+[]
+],
+[
+"Castro",
+"Nathaniel S.",
+[]
+],
+[
+"Jimenez",
+"Julius",
+[]
+],
+[
+"del Rosario",
+"Ernesto Jr. S.",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W071": {
+"ratio": 1.0,
+"DOI": "10.3389/frwa.2025.1716842",
+"title": "Multi-scale geospatial assessment of water reuse potential in the contiguous U.S.",
+"container": "Frontiers in Water",
+"publisher": "Frontiers Media SA",
+"issn_p": null,
+"issn_e": "2624-9375",
+"isbn": null,
+"volume": "7",
+"issue": null,
+"page": "1716842",
+"type": "journal-article",
+"online": [
+2025,
+12,
+5
+],
+"print": [
+null
+],
+"issued": [
+2025,
+12,
+5
+],
+"url": "https://doi.org/10.3389/frwa.2025.1716842",
+"cr_cites": 0,
+"authors": [
+[
+"Cintura",
+"Ingrid",
+[]
+],
+[
+"Arenas",
+"Antonio",
+[]
+],
+[
+"Ikuma",
+"Kaoru",
+[]
+],
+[
+"Liu",
+"Lu",
+[]
+],
+[
+"Rehmann",
+"Chris R.",
+[]
+]
+],
+"abstract": "Integrated water resources management faces significant challenges due to water scarcity and declining water quality. In the context of growing global water demand, efficient management and reuse have become essential for maintaining adequate supplies and ensuring sustainability. Consequently, access to accurate data and advanced tools is vital for informed decision-making in water reuse strategies. This study addresses this need by developing a water inventory for the contiguous U.S. and an interactive application with advanced visualization tools to analyze water availability across multiple spatial scales. The inventory categorizes water into two traditional sources (surface runoff and recharge) and four sources for reuse (rainwater, stormwater, treated wastewater, and agricultural runoff). Multiple reanalysis datasets and geospatial databases were utilized to estimate water volumes, covering 48 states, 3,108 counties, and 31,099 communities (incorporated and unincorporated). The WaterWise application allows users to interactively analyze water availability, generating charts of water volumes by source and aggregating data at community, county, state, and watershed levels. This work demonstrates that water reuse is a sustainable solution to U.S. water scarcity: favorable climate conditions in the eastern U.S. make water reuse highly feasible, while in the west, strategies must be adapted regionally to optimize available resources and enhance resilience to future water challenges.",
+"relation": null
+},
+"W072": {
+"ratio": 1.0,
+"DOI": "10.52939/ijg.v21i10.4525",
+"title": "Geospatial Governance for Sustainable Water Resources Management: Integrating SWAT Modeling, Satellite Data, and Hydrogeological Units in Padsan River Watershed",
+"container": "International Journal of Geoinformatics",
+"publisher": "Geoinformatics International",
+"issn_p": "1686-6576",
+"issn_e": "2673-0014",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2025,
+11,
+5
+],
+"print": [
+null
+],
+"issued": [
+2025,
+11,
+5
+],
+"url": "https://doi.org/10.52939/ijg.v21i10.4525",
+"cr_cites": 1,
+"authors": [],
+"abstract": "",
+"relation": null
+},
+"W073": {
+"ratio": 0.997,
+"DOI": "10.1007/s12145-025-01707-1",
+"title": "Assessment of the spatiotemporal dynamics of river discharge and groundwater recharge to support sustainable water management for irrigated agriculture in the Padsan river watershed",
+"container": "Earth Science Informatics",
+"publisher": "Springer Science and Business Media LLC",
+"issn_p": "1865-0473",
+"issn_e": "1865-0481",
+"isbn": null,
+"volume": "18",
+"issue": "2",
+"page": "203",
+"type": "journal-article",
+"online": [
+2025,
+1,
+24
+],
+"print": [
+2025,
+6
+],
+"issued": [
+2025,
+1,
+24
+],
+"url": "https://doi.org/10.1007/s12145-025-01707-1",
+"cr_cites": 5,
+"authors": [
+[
+"Jimenez",
+"Julius Incillo",
+[]
+],
+[
+"Tripathi",
+"Nitin Kumar",
+[]
+],
+[
+"Pandey",
+"Ashish",
+[]
+],
+[
+"Chao",
+"Kuo Chieh",
+[]
+],
+[
+"Shrestha",
+"Sangam",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W074": {
+"ratio": 1.0,
+"DOI": "10.2991/assehr.k.220103.018",
+"title": "Quantifying Impacts of Climate and Land Use Change on Groundwater Hydrology and Sustainability of the Quaioit River Watershed",
+"container": "Advances in Social Science, Education and Humanities Research",
+"publisher": "Atlantis Press",
+"issn_p": null,
+"issn_e": "2352-5398",
+"isbn": null,
+"volume": "630",
+"issue": null,
+"page": null,
+"type": "proceedings-article",
+"online": [
+2022
+],
+"print": [
+null
+],
+"issued": [
+2022
+],
+"url": "https://doi.org/10.2991/assehr.k.220103.018",
+"cr_cites": 4,
+"authors": [
+[
+"Jimenez",
+"Julius",
+[]
+],
+[
+"Alibuyog",
+"Nathaniel",
+[]
+],
+[
+"Manzano",
+"Virgilio Julius",
+[]
+],
+[
+"Calixto",
+"Bethany Grace",
+[]
+],
+[
+"Caoili",
+"Reynold",
+[]
+],
+[
+"Pascual",
+"Carlos",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W077": {
+"ratio": 1.0,
+"DOI": "10.36349/easjals.2025.v08i10.002",
+"title": "Effect of Carrageenan Plant Growth Regulator on the Growth and Yield of Three Peanut (Arachis hypogaea L.) Varieties Under Wet Season Planting",
+"container": "East African Scholars Journal of Agriculture and Life Sciences",
+"publisher": "SASPR Edu International Pvt. Ltd",
+"issn_p": "2617-4472",
+"issn_e": "2617-7277",
+"isbn": null,
+"volume": "8",
+"issue": "10",
+"page": "259-266",
+"type": "journal-article",
+"online": [
+2025,
+11,
+17
+],
+"print": [
+2025,
+11,
+17
+],
+"issued": [
+2025,
+11,
+17
+],
+"url": "https://doi.org/10.36349/easjals.2025.v08i10.002",
+"cr_cites": 0,
+"authors": [
+[
+"Cristobal",
+"Reign Hurd S.",
+[]
+],
+[
+"Bernabe",
+"Jocelyn A.",
+[]
+]
+],
+"abstract": "The study was conducted at the experimental farm of the Mariano Marcos State University, Dingras, Ilocos Norte from August to December 2018. The area is rainfed and was grown with corn during dry season. The adjoining fields of the experimental area were planted with soybean, cowpea and peanut during the conduct of the study. The study was conducted to determine the yield and growth performance of the peanut varieties applied with Carrageenan Plant Growth Regulator (CPGR); to identify the best variety that would produce the highest yield under wet season cropping; and to determine the production economics of peanut applied with CPGR. The study was laid out in a 2 factorial RCBD design with three replications. The varieties: Farmers\u2019 variety (Ilocos Red), improved peanut varieties (NSIC Pn 9 and NSIC Pn 12) was assigned as factor A, and CPGR (with and without) as factor B.",
+"relation": null
+},
+"W078": {
+"ratio": 1.0,
+"DOI": "10.9734/bpi/naer/v11/11528d",
+"title": "Determination of Promising Peanut Lines in Northeastern Philippines",
+"container": "New Approaches in Engineering Research Vol. 11",
+"publisher": "Book Publisher International (a part of SCIENCEDOMAIN International)",
+"issn_p": null,
+"issn_e": null,
+"isbn": [
+"9789391882990"
+],
+"volume": null,
+"issue": null,
+"page": "94-101",
+"type": "book-chapter",
+"online": [
+2021,
+8,
+25
+],
+"print": [
+2021,
+8,
+25
+],
+"issued": [
+2021,
+8,
+25
+],
+"url": "https://doi.org/10.9734/bpi/naer/v11/11528d",
+"cr_cites": 0,
+"authors": [
+[
+"Bernabe",
+"Jocelyn Aoalin",
+[]
+]
+],
+"abstract": "",
+"relation": {
+"is-part-of": [
+{
+"id-type": "doi",
+"id": "https://doi.org/10.9734/bpi/naer/v11",
+"asserted-by": "object"
+}
+]
+}
+},
+"W079": {
+"ratio": 1.0,
+"DOI": "10.36349/easjals.2021.v04i04.002",
+"title": "A Promising Vegetable Pigeonpea (Cajanus cajan L.) Variety Released for Ilocos Region, Philippines",
+"container": "East African Scholars Journal of Agriculture and Life Sciences",
+"publisher": "SASPR Edu International Pvt. Ltd",
+"issn_p": "2617-4472",
+"issn_e": "2617-7277",
+"isbn": null,
+"volume": "4",
+"issue": "4",
+"page": "89-95",
+"type": "journal-article",
+"online": [
+2021,
+4,
+16
+],
+"print": [
+2021,
+4,
+16
+],
+"issued": [
+2021,
+4,
+16
+],
+"url": "https://doi.org/10.36349/easjals.2021.v04i04.002",
+"cr_cites": 0,
+"authors": [
+[
+"A. Bernabe",
+"\u00a0Jocelyn",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W080": {
+"ratio": 1.0,
+"DOI": "10.17265/2159-5828/2019.05.005",
+"title": "Promising Peanut Lines in Northeastern Philippines",
+"container": "Journal of Food Science and Engineering",
+"publisher": "David Publishing Company",
+"issn_p": "2159-5828",
+"issn_e": "2164-5795",
+"isbn": null,
+"volume": "9",
+"issue": "5",
+"page": null,
+"type": "journal-article",
+"online": [
+2019,
+5,
+28
+],
+"print": [
+2019,
+5,
+28
+],
+"issued": [
+2019,
+5,
+28
+],
+"url": "https://doi.org/10.17265/2159-5828/2019.05.005",
+"cr_cites": 0,
+"authors": [
+[
+"Jocelyn Aoalin Bernabe",
+null,
+[]
+],
+[
+"Corazon C. Sugui",
+null,
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W082": {
+"ratio": 1.0,
+"DOI": "10.17501/icoaf.2016.2108",
+"title": "ENERGY UTILIZATION OF YAM BEAN (Pachyrhizus erosus L. Urban) GENOTYPES IN ILOCOS NORTE, PHILIPPINES",
+"container": "International Conference on Fisheries and Aquaculture",
+"publisher": "TIIKM",
+"issn_p": "2386-1282",
+"issn_e": null,
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "72-98",
+"type": "proceedings-article",
+"online": [
+2016,
+11,
+30
+],
+"print": [
+null
+],
+"issued": [
+2016,
+11,
+30
+],
+"url": "https://doi.org/10.17501/icoaf.2016.2108",
+"cr_cites": 1,
+"authors": [
+[
+null,
+null,
+[]
+],
+[
+"A. Bernabe",
+"Jocelyn",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W085": {
+"ratio": 1.0,
+"DOI": "10.63943/sajaas.vol2iss1art12pp1-14",
+"title": "Perceived Effectiveness of BSWM\u2019s Institutional Support to Pilot Small Water Irrigation System Associations (SWISAs)",
+"container": "Southeast Asian Journal of Agriculture and Allied Sciences",
+"publisher": "Bulacan Agricultural State College",
+"issn_p": "3082-3765",
+"issn_e": "2980-437X",
+"isbn": null,
+"volume": "2",
+"issue": "1",
+"page": "1-14",
+"type": "journal-article",
+"online": [
+2022,
+12,
+31
+],
+"print": [
+null
+],
+"issued": [
+2022,
+12,
+31
+],
+"url": "https://doi.org/10.63943/sajaas.vol2iss1art12pp1-14",
+"cr_cites": 0,
+"authors": [
+[
+"Angel",
+"Estepanie A.",
+[]
+],
+[
+"Dayag",
+"Dinah Marie C.",
+[]
+]
+],
+"abstract": "The objective of this study was to assess the perceived effectiveness of institutional support of the Bureau of Soils and Water Management (BSWM) to pilot Small Water Irrigation System Associations (SWISAs) in Luzon. SWISA is an association of organized farmer-beneficiaries of Small-Scale Irrigation Projects specifically for community-managed Small Water Impounding Project and Diversion Dam. Institutional support provided to SWISAs are facilitated by contracted CDOs assigned in regions. Correlational research design was used in the study. Of the 22 pilot SWISAs with 520 farmer members, 226 respondents were identified. The respondents were selected from the members of active pilot SWISAs with an operational irrigation system for at least three years. Based on the results of this study, as the level of participation of SWISA members in the organizational undertakings, operation and maintenance activities, and implementation of activity plans increases, the perception of effectiveness of BSWM\u2019s institutional support to pilot SWISAs also increases. Moreover, as the level of understanding of CDOs of their roles in conducting organizational and monitoring activities, capacity enhancement, and coordinating activities increases, the perception on the effectiveness of the provided extension support also increases. Hence, generating the actual needs of farmers and the continuous strengthening of extension staff are necessary for the effective implementation of institutional program.",
+"relation": null
+},
+"W086": {
+"ratio": 1.0,
+"DOI": "10.63943/sajaas.vol2iss1art17pp76-82",
+"title": "Determinants of Loan Application and Level of Satisfaction of Farmer-Borrowers of Different Lending Institutions in the Fourth District of Nueva Ecija",
+"container": "Southeast Asian Journal of Agriculture and Allied Sciences",
+"publisher": "Bulacan Agricultural State College",
+"issn_p": "3082-3765",
+"issn_e": "2980-437X",
+"isbn": null,
+"volume": "2",
+"issue": "1",
+"page": "76-82",
+"type": "journal-article",
+"online": [
+2022,
+12,
+31
+],
+"print": [
+null
+],
+"issued": [
+2022,
+12,
+31
+],
+"url": "https://doi.org/10.63943/sajaas.vol2iss1art17pp76-82",
+"cr_cites": 0,
+"authors": [
+[
+"Nieto",
+"Emmanuel",
+[]
+],
+[
+"Navarro",
+"Imelda",
+[]
+],
+[
+"Dayag",
+"Dinah Marie",
+[]
+]
+],
+"abstract": "This study aimed to identify the determinants of loan application of farmers and their satisfaction level on the different lending institutions in fourth District of Nueva Ecija. Out of eight Municipality, seven Municipality were included in the farmers interview, from 736 total population, 259 respondents were selected using slovins formula. Respondents was come from three lending institution namely; Land Bank of the Philippines, Rural Bank of San Leonardo, and Tulay sa Pag-unlad Inc. The respondents were selected based on their socio demographic characteristics that would fall on the interest of the study, farmer respondents were identified based the data from the Office of the Municipal Agriculturist of the Fourth District of Nueva Ecija. Socio-demographic characteristics of the farmer respondents were significant to their level of satisfaction, wherein demographic characteristics affects the decision of the borrower in availing for loan. The better the demographic characteristics of the borrower the more satisfied they are on the loan programs offered by their respective lending institution in addition the more acceptable the determinants the higher the satisfaction of the borrower. Relationship of determinants and levels of satisfaction shows that, there is significant relationship between loan determinants and level of satisfaction. There is strong positive correlation between the two variables wherein the loan determinants were more acceptable, the level of satisfaction increases. Likewise, the higher the acceptance of determinants of loan application the higher the levels of satisfaction of the respondents.",
+"relation": null
+},
+"W087": {
+"ratio": 1.0,
+"DOI": "10.63943/sajaas.vol2iss1art14pp30-43",
+"title": "Assessing Household\u2019s Awareness, Attitude and Practices for Effective Implementation of Modified Waste Segregation Scheme in Selected Barangays of Baliwag, Bulacan",
+"container": "Southeast Asian Journal of Agriculture and Allied Sciences",
+"publisher": "Bulacan Agricultural State College",
+"issn_p": "3082-3765",
+"issn_e": "2980-437X",
+"isbn": null,
+"volume": "2",
+"issue": "1",
+"page": "30-43",
+"type": "journal-article",
+"online": [
+2022,
+12,
+31
+],
+"print": [
+null
+],
+"issued": [
+2022,
+12,
+31
+],
+"url": "https://doi.org/10.63943/sajaas.vol2iss1art14pp30-43",
+"cr_cites": 2,
+"authors": [
+[
+"Matic",
+"Rhommelie SA.",
+[]
+],
+[
+"Dayag",
+"Dinah Marie C.",
+[]
+]
+],
+"abstract": "The study aimed to assess the effectiveness on the implementation of modified waste segregation scheme in the pilot barangays of Baliwag, Bulacan such as Barangay Tangos, Pinagbarilan and Virgen delas Flores. Quantitative descriptive and correlational research designs were used in the study. The respondents were selected among the barangays with initial implementation of modified waste segregation scheme for at least two years. Based on the results of this study, the level of awareness, attitude and practices of the respondents and significantly affect the effectiveness on the implementation of the modified scheme for waste segregation. As the level of awareness, attitude and practices of household respondent\u2019s increases, the perception on the effectiveness on the implementation of modified waste segregation also increases. Likewise, the more information drives and environmental activities conducted by the educators, the higher the level of awareness for effective implementation of modified waste segregation scheme are perceived by the respondents. Results also revealed that there was a significant difference and improvement of SWM practices of the waste segregation before and after implementation of the modified waste segregation scheme. This research has demonstrated that solid waste management awareness, attitude, and practices of households are closely linked, which suggests that one strategic approach to implement successfully a solid waste management program is education, adoption and good governance.",
+"relation": null
+},
+"W089": {
+"ratio": 1.0,
+"DOI": "10.32945/atr3629.2014",
+"title": "Aerobic Rice Production System(ARPS): Improving Productivity and Profitability in Water-Scarce Areas of Bulacan",
+"container": "Annals of Tropical Research",
+"publisher": "Annals of Tropical Research, Visayas State University",
+"issn_p": null,
+"issn_e": "0116-0710",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "190-199",
+"type": "journal-article",
+"online": [
+2014,
+8,
+5
+],
+"print": [
+2014,
+11,
+21
+],
+"issued": [
+2014,
+8,
+5
+],
+"url": "https://doi.org/10.32945/atr3629.2014",
+"cr_cites": 0,
+"authors": [
+[
+"Dayag",
+"Dinah Marie",
+[
+"Bulacan Agricultural State College"
+]
+],
+[
+"Soriano",
+"Junel",
+[
+"ICRISAT, Pantencheru, India"
+]
+],
+[
+"Valdez",
+"Josie",
+[
+"Bulacan Agricultural State College"
+]
+],
+[
+"Villacorta",
+"Gregory Moses",
+[
+"Bulacan Agricultural State College"
+]
+]
+],
+"abstract": "On-farm study on rice-based cropping system following recent water-saving technologies for rice production such as ARPS-ARPS, ARPS-alternate wetting and drying (AWD) and existing or Farmers\u2019 Practice (FP) was conducted in a rainfed lowland area in Brgy. Mataas na Parang, San Ildefonso, Bulacan. Field experiments were conducted from June to November 2011 for the wet season and December 2011 to March 2012 for the dry season. Variety used for the ARPS and AWD was NSIc Rc192 and PSB Rc18 for FP. Yield and yield components of the three treatments showed no significant difference during WS. Significant higher number of tillers hill-1 was observed for ARPS-ARPS and ARPS-AWD compared to FP. No significant difference was observed for the yield and yield components during the dry season (DS) for ARPS-ARPS and ARPS-AWD. FP was not established during the DS because of the unavailability of water during the time. During WS, ARPS was the most appropriate cropping system since this intervention obtained higher water productivity and ROI when compared with the FP. During the dry season, AWD and ARPS were suitable to the rainfed lowland areas of Bulacan. Results of this study showed that aerobic rice production system for the rainfed lowland areas improved water and land productivity as well as increased annual rice production and farmers\u2019 income most particularly in ARPS-AWD which consistently gave the highest net income of PhP 36,896.20, PhP 14,417.50 and PhP51,313.70 during the Wet Season, Dry Season and for the total two cropping seasons, respectively",
+"relation": null
+},
+"W090": {
+"ratio": 1.0,
+"DOI": "10.1016/j.still.2007.12.004",
+"title": "Faster residue decomposition of brittle stem rice mutant due to finer breakage during threshing",
+"container": "Soil and Tillage Research",
+"publisher": "Elsevier BV",
+"issn_p": "0167-1987",
+"issn_e": null,
+"isbn": null,
+"volume": "98",
+"issue": "2",
+"page": "211-216",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2008,
+3
+],
+"issued": [
+2008,
+3
+],
+"url": "https://doi.org/10.1016/j.still.2007.12.004",
+"cr_cites": 20,
+"authors": [
+[
+"Cabiles",
+"Dinah M.S.",
+[]
+],
+[
+"Angeles",
+"Olivyn R.",
+[]
+],
+[
+"Johnson-Beebout",
+"Sarah E.",
+[]
+],
+[
+"Sanchez",
+"Pearl B.",
+[]
+],
+[
+"Buresh",
+"Roland J.",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W094": {
+"ratio": 1.0,
+"DOI": "10.61310/mjst.v23i2.2500",
+"title": "Effect of Diets Formulated with Different Apparent Metabolizable Energy Values of Basal Feedstuffs on the Growth and Shank and Keel Lengths of ItikPINAS-Itim (Anas platyrhynchos)",
+"container": "Mindanao Journal of Science and Technology",
+"publisher": "University of Science and Technology of Southern Philippines",
+"issn_p": "2244-0410",
+"issn_e": "2449-3686",
+"isbn": null,
+"volume": "23",
+"issue": "2",
+"page": "268-285",
+"type": "journal-article",
+"online": [
+2025,
+11,
+24
+],
+"print": [
+null
+],
+"issued": [
+2025,
+11,
+24
+],
+"url": "https://doi.org/10.61310/mjst.v23i2.2500",
+"cr_cites": 0,
+"authors": [
+[
+"Vidad",
+"Sean R. Vidad",
+[]
+],
+[
+"Vidad",
+"Sean R. Vidad",
+[]
+],
+[
+"Barroga",
+"Antonio J.",
+[]
+],
+[
+"Mingala",
+"Claro N.",
+[]
+],
+[
+"San Andres",
+"Joice V.",
+[]
+],
+[
+"Latonio",
+"Anna Maria Lourdes S.",
+[]
+],
+[
+"Lazaro",
+"Sharon E.",
+[]
+]
+],
+"abstract": "The study examined how diets formulated based on the actual (AV), intermediate (IV), and published (PV) apparent metabolizable energy (AME) values of basal feeds (BF), such as corn (local), rice bran (D1), and soybean meal (US), affect the performance of ItikPINAS-Itim (IP-Itim) (Anas platyrhynchos). The AME values for corn, rice bran, and soybean meal were 3690, 3498, and 3100 kcal/kg for AV; 3495, 2949, and 2803 kcal/kg for IV; and 3300, 2400, and 2500 kcal/kg for PV. A total of 190-day-old female IP-Itim ducks were randomly divided into three dietary treatments, with six replicates per group, and raised intensively for 12 weeks. Researchers measured growth performance, feed-related economics, and shank and keel length (SKL). Data analysis involved one-way ANOVA using STAR (v. 2.0.1) and repeated measures (RM) ANOVA. The ducks' growth performance, livability, and uniformity showed no significant differences across diet groups. RM analysis also revealed no interaction effect between diet and week on the weekly measured parameters. Ducks fed AV and IV diets had significantly higher total feed intake (p &lt; 0.05) and feed conversion ratios (p &lt; 0.01). However, these groups showed significantly lower total feed costs (p &lt; 0.01) and feed cost per kilogram of gain (p &lt; 0.01). Finally, SKL measurements were statistically similar among all groups. The findings suggest that AV and IV AME values for BF can be used in formulating cost-effective diets for IP-Itim without affecting growth performance.",
+"relation": null
+},
+"W096": {
+"ratio": 1.0,
+"DOI": "10.22137/ijst.2022.v6n1.02",
+"title": "Energy Values of Corn and Rice Bran and Energy Levels for Ducks \u2013 Basis in Establishing Energy Requirement for Improved Philippine Mallard Duck",
+"container": "CLSU International Journal of Science &amp; Technology",
+"publisher": "Central Luzon State University International Affairs Office",
+"issn_p": null,
+"issn_e": "2507-9638",
+"isbn": null,
+"volume": "6",
+"issue": "1",
+"page": "11-22",
+"type": "journal-article",
+"online": [
+2022,
+2,
+28
+],
+"print": [
+null
+],
+"issued": [
+2022,
+2,
+28
+],
+"url": "https://doi.org/10.22137/ijst.2022.v6n1.02",
+"cr_cites": 0,
+"authors": [
+[
+"R. Vidad",
+"Sean",
+[]
+],
+[
+"Duran",
+"Danilda H.",
+[]
+]
+],
+"abstract": "New breeds of Philippine Mallard Ducks (PMD) were developed to ensure the availability of outstanding stocks for egg production. Maximizing the potentials of these new breeds can be achieved with sound nutrition. Energy is considered the most important and occupy big fraction in the diet of duck as it influences feed intake and proportion of other nutrients in the diet. Optimaldietary energy levels for the new breeds of PMD is yet to be established.. Determining the energy values of common and locally abundant basal feeds such as corn and rice bran for PMDwill serve as a basis in the inclusion of these feeds to duck\u2019s diet. Ducks are considered more efficient in maximizing the energy values of corn (CO) and rice bran (RB) despite of the large proportion of non-starch polysaccharides of RB compared to chickens. Dietary energy levels have not been established for PMD unlike in Pekin ducks (PD) and some indigenous or country ducks. Fast growing PD tend to require a denser energy ranging from 3008 to 3284 kcal/kg compared to 2700 to 2950 kcal/kg for indigenous breeds and khaki Campbell (KC) for optimal performance. It has been found out that the PMD is closely more related to KC than PD. Hence, the possibility of requiring a lower dietary energy than PD. The determination of energy values of CO and RB for PMD and establishment of optimal dietary energy level will facilitate the formulation of PMD specific diet. Thus, this condensed information will serve as concrete viewpoints in understanding bioenergetic dynamics of PMD.",
+"relation": null
+},
+"W098": {
+"ratio": 1.0,
+"DOI": "10.55164/ajstr.v29i11.263562",
+"title": "Effects of Land Preparation Timing and Weed Management Strategies on Weed Dynamics, Yield, and Profitability of Rainfed Lowland Rice",
+"container": "ASEAN Journal of Scientific and Technological Reports",
+"publisher": "Thaksin University",
+"issn_p": null,
+"issn_e": "2773-8752",
+"isbn": null,
+"volume": "29",
+"issue": "11",
+"page": "e263562",
+"type": "journal-article",
+"online": [
+2026,
+10,
+10
+],
+"print": [
+null
+],
+"issued": [
+2026,
+10,
+10
+],
+"url": "https://doi.org/10.55164/ajstr.v29i11.263562",
+"cr_cites": 0,
+"authors": [
+[
+"G. Inocencio",
+"Leo",
+[]
+],
+[
+"Fileza M. Inocencio",
+"Milen",
+[]
+]
+],
+"abstract": "The study aimed to evaluate the effect of the timing of land preparation on the weed population of transplanted rice, identify and document the major weeds, evaluate the most effective weed management for transplanted rice in a rainfed ecosystem, and conduct a cost and return analysis. We evaluated four land-preparation timings and three weed controls in a field experiment. The results showed that the major weed species observed at 25 DAT were T. portulacastrum, S. zeylanica, E. crus-galli, and C. difformis, which were unaffected by the timing of land preparation. Five major weed species: A. sessilis, E.crus-gali, I. aquatica, S. zeylanica, and P. virginiana were observed at 55 DAT. S. zeylanica was the most dominant weed observed in plots with hand weeding at 30 DAT. Herbicide application (Bispyribac Sodium) at 30 DAT significantly reduced S. zeylanica compared with hand weeding alone at 30 DAT. A combination of proper land-preparation timing and weed control also reduced the dominant weed species. Land preparation timing did not significantly affect grain yield; however, it influenced crop growth, weed dynamics, and economic returns. Among the treatments, single plowing two weeks before harrowing and final leveling (TLP2) produced the highest net income and return on investment (ROI), indicating that moderate land preparation provided better economic efficiency under rainfed conditions. The study highlights the importance of integrating appropriate land-preparation timing with effective, cost-efficient weed-management strategies to improve productivity and profitability in rainfed lowland rice systems.",
+"relation": null
+},
+"W099": {
+"ratio": 0.952,
+"DOI": "10.15294/biosaintifika.v17i2.24324",
+"title": "Agronomic Traits of Direct-Seeded Rice (&lt;i&gt;Oryza sativa&lt;/i&gt;) Applied with Microbial Inoculants and Varying Fertilizer Levels",
+"container": "Biosaintifika: Journal of Biology &amp; Biology Education",
+"publisher": "Universitas Negeri Semarang",
+"issn_p": "2085-191X",
+"issn_e": "2338-7610",
+"isbn": null,
+"volume": "17",
+"issue": "2",
+"page": "187-199",
+"type": "journal-article",
+"online": [
+2025,
+8,
+1
+],
+"print": [
+null
+],
+"issued": [
+2025,
+8,
+1
+],
+"url": "https://doi.org/10.15294/biosaintifika.v17i2.24324",
+"cr_cites": 1,
+"authors": [
+[
+"Inocencio",
+"Leo G.",
+[]
+],
+[
+"Eda\u00f1o",
+"Ma. Lourdes",
+[]
+],
+[
+"Sta. Cruz",
+"Pompe",
+[]
+],
+[
+"Ocampo",
+"Eureka Teresa",
+[]
+],
+[
+"Sanchez",
+"Pearl",
+[]
+]
+],
+"abstract": "The study was conducted to evaluate the effects of microbial inoculants and nutrient levels on the agronomic performance of dry direct-seeded NSIC Rc192 rice under aerobic conditions. Six biofertilizer treatments (control, Bio-N, BioGroe, Mykovam, MykoPlus, and Avatar) were combined with four nutrient levels (0 %, 25 %, 50 %, and 75 % NP + full K). The study aimed to assess the impact of these treatments on root colonization, tiller production, and overall plant growth. Root and soil colonization at 60 days after sowing (DAS) revealed that MykoPlus facilitated more effective root colonization than other inoculants. However, unfavorable environmental conditions, including high temperatures and moisture deficits, negatively impacted tiller production and grain yield. Despite these challenges, BioGroe showed the most promise, significantly enhancing root development and tiller count, particularly when combined with 50 % NP + full K. The study concluded that microbial inoculants, especially BioGroe, can improve rice growth under aerobic conditions, but environmental factors are crucial in determining their effectiveness. Further research is needed to optimize these inoculants for varying environmental conditions to maximize their benefits in rice cultivation.",
+"relation": null
+},
+"W103": {
+"ratio": 1.0,
+"DOI": "10.1016/j.eja.2022.126553",
+"title": "Nitrogen fertilizer response of dry direct-seeded rice in rainfed lowlands of the Philippines",
+"container": "European Journal of Agronomy",
+"publisher": "Elsevier BV",
+"issn_p": "1161-0301",
+"issn_e": null,
+"isbn": null,
+"volume": "139",
+"issue": null,
+"page": "126553",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2022,
+9
+],
+"issued": [
+2022,
+9
+],
+"url": "https://doi.org/10.1016/j.eja.2022.126553",
+"cr_cites": 10,
+"authors": [
+[
+"Banayo",
+"Ni\u00f1o P.M.C.",
+[]
+],
+[
+"Kanno",
+"Noriko",
+[]
+],
+[
+"Rahon",
+"Raymond E.",
+[]
+],
+[
+"Cruz",
+"Pompe C. Sta.",
+[]
+],
+[
+"Bueno",
+"Crisanta S.",
+[]
+],
+[
+"Suralta",
+"Roel S.",
+[]
+],
+[
+"Kato",
+"Yoichiro",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W104": {
+"ratio": 1.0,
+"DOI": "10.1080/1343943x.2020.1847668",
+"title": "Fertilizer responsiveness of high-yielding drought-tolerant rice in rainfed lowlands",
+"container": "Plant Production Science",
+"publisher": "Informa UK Limited",
+"issn_p": "1343-943X",
+"issn_e": "1349-1008",
+"isbn": null,
+"volume": "24",
+"issue": "3",
+"page": "279-286",
+"type": "journal-article",
+"online": [
+2020,
+11,
+20
+],
+"print": [
+2021,
+7,
+3
+],
+"issued": [
+2020,
+11,
+20
+],
+"url": "https://doi.org/10.1080/1343943x.2020.1847668",
+"cr_cites": 10,
+"authors": [
+[
+"Banayo",
+"Ni\u00f1o P. M.",
+[
+"International Rice Research Institute, Metro Manila, The Philippines",
+"College of Agriculture and Food Science, University of the Philippines Los Ba\u00f1os, Laguna, Philippines"
+]
+],
+[
+"Rahon",
+"Raymond E.",
+[
+"College of Agriculture, Food and Sustainable Development, Mariano Marcos State University, Philippines"
+]
+],
+[
+"Sta. Cruz",
+"Pompe",
+[
+"College of Agriculture and Food Science, University of the Philippines Los Ba\u00f1os, Laguna, Philippines"
+]
+],
+[
+"Kato",
+"Yoichiro",
+[
+"Graduate School of Agricultural and Life Sciences, University of Tokyo, Tokyo, Japan"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W106": {
+"ratio": 1.0,
+"DOI": "10.36948/ijfmr.2024.v06i03.20630",
+"title": "Supplementation of Naturally Fermented Solutions (NFS) to Production Management of Strawberry (Fragaria x ananassa) Grown in Isabela, Philippines",
+"container": "International Journal For Multidisciplinary Research",
+"publisher": "International Journal for Multidisciplinary Research (IJFMR)",
+"issn_p": null,
+"issn_e": "2582-2160",
+"isbn": null,
+"volume": "6",
+"issue": "3",
+"page": "20630",
+"type": "journal-article",
+"online": [
+2024,
+6,
+1
+],
+"print": [
+null
+],
+"issued": [
+2024,
+6,
+1
+],
+"url": "https://doi.org/10.36948/ijfmr.2024.v06i03.20630",
+"cr_cites": 0,
+"authors": [
+[
+"-",
+"JEMMARIE G. SUETOS",
+[]
+]
+],
+"abstract": "Strawberry production in Benguet is highly dependent on inorganic fertilizers which added to its high production cost. Cost cost-cutting strategy is imperative to elevate income and reduce the chemical substance added to the soil. To promote environmentally-friendly crop nutrients, supplementation of Naturally Fermented Solutions (NFS) to production management strawberries was conducted in Cabagan, Isabela from October 2021 to April 2022. Specifically, it aimed to determine which among the Naturally Fermented Solutions would yield the highest; determine the best Naturally Fermented Solutions that would give a quality fruit of strawberry; determine which among the Naturally Fermented Solutions gives the sweetest fruit of the strawberry; and determine the profitability of using NFS to strawberry production. Treatments were set following the split-plot statistical design and analysis. Treatments used were as follows: T1 (2 tbsp Vermitea), T2 (Kuhol Amino Acid + 2 tbsp/L vermitea), T3(2 tbsp/L Fermented Plant Juice + Calcium applied at flowering), T4 (2 tbsp/L Kuhol Amino Acid + 2 tbsp/L FFJ applied at flowering), T5 (2 tbsp/L Kuhol Amino Acid + Calcium applied at flowering), T6 (2 tbps/L Combinations of FPJ, FFJ, KAA, and Calcium), T7 (Control no application). The study revealed that vermitea added with NFS increases strawberry production. Among the 7 treatments evaluated, the highest yield (1,720.00 kg) was recorded by T1 using the Sweet Charlie variety. This treatment remarkably gave the highest of ROI of 248.18%. On contrary, T1 yielded 831.11 kg under the Japanese Shoga variety having a return of investment of 68.24%. Further, strawberries supplemented with NFS can yield comparable to those plants applied with inorganic fertilizers.",
+"relation": null
+},
+"W109": {
+"ratio": 1.0,
+"DOI": "10.3390/agriculture16040448",
+"title": "Land Use Classification, Prediction, and the Relationship Between Land Use and Sediment Loss in the Lam Phra Phlong Watershed, Thailand",
+"container": "Agriculture",
+"publisher": "MDPI AG",
+"issn_p": null,
+"issn_e": "2077-0472",
+"isbn": null,
+"volume": "16",
+"issue": "4",
+"page": "448",
+"type": "journal-article",
+"online": [
+2026,
+2,
+14
+],
+"print": [
+null
+],
+"issued": [
+2026,
+2,
+14
+],
+"url": "https://doi.org/10.3390/agriculture16040448",
+"cr_cites": 5,
+"authors": [
+[
+"Seeboonruang",
+"Uma",
+[
+"Civil Engineering Department, School of Engineering, King Mongkut\u2019s Institute of Technology Ladkrabang, Bangkok 10520, Thailand"
+]
+],
+[
+"Mandadi",
+"Ranadheer",
+[
+"Civil Engineering Department, School of Engineering, King Mongkut\u2019s Institute of Technology Ladkrabang, Bangkok 10520, Thailand"
+]
+],
+[
+"Thammaboribal",
+"Prapas",
+[
+"Remote Sensing and Geographic Information Systems Field of Study (FoS), Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Gonzales",
+"Arlene L.",
+[
+"Department of Environmental Science, College of Agriculture, Food and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+],
+[
+"Ganni",
+"Satya Venkata Sai Aditya Bharadwaz",
+[
+"Disaster Preparedness, Mitigation and Management, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+]
+],
+"abstract": "This study aims to assess the evolution of land cover in the Lam Phra Phloeng (LPP) watershed and predict future land use patterns. By employing the Gray Level Co-occurrence Matrix (GLCM) and several spectral indices, high classification accuracy (&gt;92%) was achieved using the Random Forest (RF) algorithm. Based on classified land use maps from 2003 and 2023, future land use predictions for 2030, and 2050 were generated using the CA-Markov chain model. The predictions suggest a gradual trend toward deforestation and the expansion of croplands, driven by population growth and increased anthropogenic activity in the region. The Sediment Delivery Ratio (SDR) model, part of the Integrated Valuation of Ecosystem Services and Tradeoffs (InVEST) suite, was used to simulate soil loss in the LPP watershed. The results indicate minimal soil loss in vegetated areas and significant erosion in regions adjacent to water bodies, primarily due to rainfall erosivity. This research highlights the social, ecological, and economic implications of land use change. Furthermore, best management practices (BMPs) are identified as effective strategies for land restoration and erosion reduction. The study also discusses three widely adopted soil erosion control techniques, providing recommendations for reforestation and erosion mitigation programmes.",
+"relation": null
+},
+"W110": {
+"ratio": 1.0,
+"DOI": "10.1007/978-3-032-00361-4_30",
+"title": "ACHIEVE-ing Sustainability Through Strategic and Committed Action: The Case of Mariano Marcos State University",
+"container": "World Sustainability Series",
+"publisher": "Springer Nature Switzerland",
+"issn_p": "2199-7373",
+"issn_e": "2199-7381",
+"isbn": [
+"9783032003607",
+"9783032003614"
+],
+"volume": null,
+"issue": null,
+"page": "559-580",
+"type": "book-chapter",
+"online": [
+2026,
+2,
+13
+],
+"print": [
+2026
+],
+"issued": [
+2026
+],
+"url": "https://doi.org/10.1007/978-3-032-00361-4_30",
+"cr_cites": 0,
+"authors": [
+[
+"Aquino",
+"Luvee Hazel C.",
+[]
+],
+[
+"Agrupis",
+"Shirley C.",
+[]
+],
+[
+"Santos",
+"Bjorn S.",
+[]
+],
+[
+"Gonzales",
+"Arlene L.",
+[]
+],
+[
+"Domingo",
+"Mee Jay A.",
+[]
+],
+[
+"Nisperos",
+"Saturnina F.",
+[]
+],
+[
+"Cariaga",
+"Jayson F.",
+[]
+]
+],
+"abstract": "",
+"relation": {
+"is-part-of": [
+{
+"id-type": "doi",
+"id": "https://doi.org/10.1007/978-3-032-00361-4",
+"asserted-by": "object"
+}
+]
+}
+},
+"W111": {
+"ratio": 1.0,
+"DOI": "10.3390/agriculture15232511",
+"title": "Assessing the Combined Impacts of Future Climate and Land Use Changes on Soil Loss and Sediment Retention in the Lam Phra Phloeng Watershed, Thailand",
+"container": "Agriculture",
+"publisher": "MDPI AG",
+"issn_p": null,
+"issn_e": "2077-0472",
+"isbn": null,
+"volume": "15",
+"issue": "23",
+"page": "2511",
+"type": "journal-article",
+"online": [
+2025,
+12,
+3
+],
+"print": [
+null
+],
+"issued": [
+2025,
+12,
+3
+],
+"url": "https://doi.org/10.3390/agriculture15232511",
+"cr_cites": 4,
+"authors": [
+[
+"Seeboonruang",
+"Uma",
+[
+"Civil Engineering Department, School of Engineering, King Mongkut\u2019s Institute of Technology Ladkrabang, Bangkok 10520, Thailand"
+]
+],
+[
+"Mandadi",
+"Ranadheer",
+[
+"Civil Engineering Department, School of Engineering, King Mongkut\u2019s Institute of Technology Ladkrabang, Bangkok 10520, Thailand"
+]
+],
+[
+"Thammaboribal",
+"Prapas",
+[
+"Remote Sensing and Geographic Information Systems FoS, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Gonzales",
+"Arlene L.",
+[
+"Department of Environmental Science, College of Agriculture, Food and Sustainable Development, Mariano Marcos State University, Batac 2906, Philippines"
+]
+],
+[
+"Kanchan",
+"Arun",
+[
+"Urban Innovation and Sustainability, School of Environment, Resources, and Development, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Ganni",
+"Satya Venkata Sai Aditya Bharadwaz",
+[
+"Disaster Preparedness, Mitigation and Management, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+]
+],
+"abstract": "Soil erosion is a significant challenge to the environment, ecology, and economy, and areas that undergo fast land use change and climate change are the most affected. This research evaluates the effects that climate change and Land-Use/Land-Cover (LULC) change have, separately and together, on soil loss and sediment retention in the Lam Phra Phloeng (LPP) watershed, Thailand. The InVEST Sediment Delivery Ratio (SDR) model was applied under the Shared from Socioeconomic Pathways (SSP2-4.5 and SSP5-8.5), using projected LULC for 2050 and 2100. The Cellular Automata\u2013Markov (CA\u2013Markov) model has been utilized to generate future land use/land cover (LULC) scenarios demonstrating how land changes over spatial and temporal scale. Results show a marked decline in sediment retention and a rise in soil loss, especially under high-emission scenarios and cropland expansion. By 2100, cropland soil loss increased by 57.35%, while forest cover\u2014a key determinant of sediment retention\u2014declined from 45.41% in 2020 to 22.19%. When climate and land-use changes are considered together, they have a much greater effect on sediment loss, especially in cropland and built-up areas. These results highlight the vital role that forest conservation and adaptive land management, e.g., afforestation and sustainable agriculture, play in ensuring the continued availability of clean water in watersheds and in erosion control. The research provides policy-makers with real-life scenarios to draw on when sketching integrated watershed management plans aimed at reducing the negative effects of land use and climate change on soil stability and water resources in the LPP watershed.",
+"relation": null
+},
+"W112": {
+"ratio": 1.0,
+"DOI": "10.3390/w17233339",
+"title": "Estimation of Soil Erosion and Enhancing Sediment Retention in the Lam Phra Phloeng Watershed: Insights from RUSLE and InVEST Modelling",
+"container": "Water",
+"publisher": "MDPI AG",
+"issn_p": null,
+"issn_e": "2073-4441",
+"isbn": null,
+"volume": "17",
+"issue": "23",
+"page": "3339",
+"type": "journal-article",
+"online": [
+2025,
+11,
+21
+],
+"print": [
+null
+],
+"issued": [
+2025,
+11,
+21
+],
+"url": "https://doi.org/10.3390/w17233339",
+"cr_cites": 10,
+"authors": [
+[
+"Seeboonruang",
+"Uma",
+[
+"Civil Engineering Department, School of Engineering, King Mongkut\u2019s Institute of Technology Ladkrabang, Bangkok 10520, Thailand"
+]
+],
+[
+"Mandadi",
+"Ranadheer",
+[
+"Civil Engineering Department, School of Engineering, King Mongkut\u2019s Institute of Technology Ladkrabang, Bangkok 10520, Thailand"
+]
+],
+[
+"Thammaboribal",
+"Prapas",
+[
+"Remote Sensing and Geographic Information Systems FoS, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Gonzales",
+"Arlene L.",
+[
+"College of Agriculture, Food and Sustainable Development, Department of Environmental Science, Mariano Marcos State University, City of Batac 2906, Philippines"
+]
+],
+[
+"Bharadwaz",
+"Ganni S. V. S. A.",
+[
+"Disaster Preparedness, Mitigation and Management, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+]
+],
+"abstract": "The increasing rate of land use change, particularly deforestation and agricultural expansion, has intensified soil degradation, leading to reduced sediment retention and accelerated soil erosion. This study aims to analyze soil erosion and sediment retention in the Lam Phra Phloeng (LPP) watershed, Thailand, using a coupled modelling approach integrating the Revised Universal Soil Loss Equation (RUSLE) and the Sediment Delivery Ratio (SDR) model from the Integrated Valuation of Ecosystem Services and Tradeoffs (InVEST) suite. Six land use classes (forest, cropland, rangeland, flooded vegetation, built-up areas, and water bodies) were identified using Sentinel-2 MSI satellite data, with a Random Forest (RF) classification algorithm achieving an overall accuracy of 91.3% (Kappa coefficient = 0.89). The results indicate that forested areas exhibit the highest sediment retention, whereas croplands and rangelands experience the most significant soil loss due to erosion. The RUSLE model estimated an average annual soil loss ranging between 50 and 90 tons/ha/year, with the highest erosion rates observed in agricultural lands with steep slopes and minimal vegetation cover. The InVEST SDR model further corroborates these findings, showing that sediment retention is predominantly concentrated in densely vegetated areas, reinforcing the crucial role of natural forests in preventing soil displacement. This complementary modelling approach identifies priority areas for soil conservation practices. This study is the first study to integrate the RUSLE and InVEST models for the Lam Phra Phloeng watershed, providing a coupled assessment of erosion risk and sediment retention capacity and offering a novel and transferable framework for watershed-scale conservation planning and soil management in tropical monsoonal environments.",
+"relation": null
+},
+"W113": {
+"ratio": 1.0,
+"DOI": "10.32526/ennrj/23/20250035",
+"title": "Soil Carbon Sequestration in Rice-Based Cropping Systems in Batac, Philippines",
+"container": "Environment and Natural Resources Journal",
+"publisher": "Faculty of Environment and Resource Studies - Mahidol University",
+"issn_p": "1686-5456",
+"issn_e": "2408-2384",
+"isbn": null,
+"volume": "23",
+"issue": "6",
+"page": "1-12",
+"type": "journal-article",
+"online": [
+2025,
+9,
+3
+],
+"print": [
+2025,
+11,
+1
+],
+"issued": [
+2025,
+9,
+3
+],
+"url": "https://doi.org/10.32526/ennrj/23/20250035",
+"cr_cites": 0,
+"authors": [
+[
+null,
+null,
+[]
+],
+[
+"Gonzales",
+"Arlene L.",
+[]
+],
+[
+"Bucao",
+"Dionisio S.",
+[]
+],
+[
+null,
+null,
+[]
+],
+[
+"Bumanglag",
+"Aprilyn D.",
+[]
+],
+[
+null,
+null,
+[]
+],
+[
+"Tapac",
+"Kenneth P.",
+[]
+],
+[
+null,
+null,
+[]
+]
+],
+"abstract": "This study focused on the assessment of capacity of farm soils to sequester carbon under different rice-based cropping patterns. The results of this study may be valuable for the formulation of soil and crop management for climate change mitigation in the agriculture sector in Ilocos Norte, Philippines. This study was conducted in major cultivated areas in the City of Batac, characterized by intensified and diversified cropping patterns centered around rice cultivation. A quantitative research design was employed to determine the different cropping patterns and their influence on soil organic carbon (SOC). The dominant cropping patterns observed in Batac City was rice, followed by any of the following crops; corn, shallot, eggplant, rice, tomato, pepper, garlic and tobacco. These cropping patterns are assumed to have an influence in soil pH, organic matter (OM), % carbon, phosphorus (P), potassium (K), bulk density, soil texture, moisture content, and soil carbon stock (SOC). Results showed that soil organic matter content in various cropping patterns was proportional to the soil carbon stock in the soil. The analysis of variance between cropping patterns exhibited high variability in OM and SOC with an F-value &gt;1. Rice-tobacco exhibited the highest carbon stock (1.80%), while rice-garlic (0.63%) and rice-corn (0.60%) had the lowest. Understanding the influence of crop biomass and management through this study can be beneficial in the design of informed decision-making strategies and advocacy on cropping pattern management, which can be disseminated to farmers to enhance the carbon sequestration potential of agricultural lands.",
+"relation": null
+},
+"W115": {
+"ratio": 1.0,
+"DOI": "10.1007/978-981-97-6639-0_16",
+"title": "Novel Urban Ecosystem for Enhanced Ecosystem Services in Cities: The Case of AIT\u2019s Freshwater Mangroves",
+"container": "World Sustainability Series",
+"publisher": "Springer Nature Singapore",
+"issn_p": "2199-7373",
+"issn_e": "2199-7381",
+"isbn": [
+"9789819766383",
+"9789819766390"
+],
+"volume": null,
+"issue": null,
+"page": "267-288",
+"type": "book-chapter",
+"online": [
+2024,
+9,
+15
+],
+"print": [
+2024
+],
+"issued": [
+2024
+],
+"url": "https://doi.org/10.1007/978-981-97-6639-0_16",
+"cr_cites": 0,
+"authors": [
+[
+"Gonzales",
+"Arlene L.",
+[]
+],
+[
+"Tsusaka",
+"Takuji W.",
+[]
+]
+],
+"abstract": "",
+"relation": {
+"is-part-of": [
+{
+"id-type": "doi",
+"id": "https://doi.org/10.1007/978-981-97-6639-0",
+"asserted-by": "object"
+}
+]
+}
+},
+"W116": {
+"ratio": 1.0,
+"DOI": "10.56060/bdv.2023.2.2.2094",
+"title": "Freshwater Mangrove: A Novel Urban Ecosystem for an Enhanced Ecosystem Services in Cities",
+"container": "BIODIVERS - BIOTROP Science Magazine",
+"publisher": "Seameo Biotrop",
+"issn_p": null,
+"issn_e": "2810-0271",
+"isbn": null,
+"volume": "2",
+"issue": "2",
+"page": "30-37",
+"type": "journal-article",
+"online": [
+2023,
+10,
+6
+],
+"print": [
+null
+],
+"issued": [
+2023,
+10,
+6
+],
+"url": "https://doi.org/10.56060/bdv.2023.2.2.2094",
+"cr_cites": 0,
+"authors": [
+[
+"Gonzales",
+"Arlene L.",
+[]
+],
+[
+"Tsusaka",
+"Takuji W.",
+[]
+],
+[
+"Shipin",
+"Oleg",
+[]
+]
+],
+"abstract": "This R and D on ecological engineering using freshwater mangrove addresses a problem of urban wastewater and, at the same time, water pollution and its health concerns, climate change mitigation, as well as typically low aesthetic appearance of cities. The ecotechnology turns the problem of wastewater flowing into lake from adjacent restaurants into solution for many urban challenges including use of nutrient rich water as a fertilizer for mangrove trees in a Novel Urban Ecosystem (NUE).",
+"relation": null
+},
+"W117": {
+"ratio": 1.0,
+"DOI": "10.52939/ijg.v19i6.2699",
+"title": "Geostatistical Exploratory Analysis on Child Malnutrition and its Determinants in India",
+"container": "International Journal of Geoinformatics",
+"publisher": "Geoinformatics International",
+"issn_p": "1686-6576",
+"issn_e": "2673-0014",
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article",
+"online": [
+2023,
+6,
+30
+],
+"print": [
+null
+],
+"issued": [
+2023,
+6,
+30
+],
+"url": "https://doi.org/10.52939/ijg.v19i6.2699",
+"cr_cites": 3,
+"authors": [],
+"abstract": "",
+"relation": null
+},
+"W118": {
+"ratio": 1.0,
+"DOI": "10.1057/s41287-022-00573-7",
+"title": "Evaluating the Contribution of Complex International Research-for-Development Programmes to the Sustainable Development Goals",
+"container": "The European Journal of Development Research",
+"publisher": "Springer Science and Business Media LLC",
+"issn_p": "0957-8811",
+"issn_e": "1743-9728",
+"isbn": null,
+"volume": "35",
+"issue": "2",
+"page": "380-401",
+"type": "journal-article",
+"online": [
+2023,
+1,
+6
+],
+"print": [
+2023,
+4
+],
+"issued": [
+2023,
+1,
+6
+],
+"url": "https://doi.org/10.1057/s41287-022-00573-7",
+"cr_cites": 5,
+"authors": [
+[
+"Lu-Gonzales",
+"Arlene",
+[]
+],
+[
+"Tsusaka",
+"Takuji W.",
+[]
+],
+[
+"Szabo",
+"Sylvia",
+[]
+],
+[
+"Kadigi",
+"Reuben M. J.",
+[]
+],
+[
+"Foglietti",
+"Camilla Blasi",
+[]
+],
+[
+"Park",
+"Seree",
+[]
+],
+[
+"Matthews",
+"Zoe",
+[]
+]
+],
+"abstract": "Abstract While evaluation of research-to-policy projects is a fundamental aspect of measuring the impact of new knowledge, limited studies have examined evaluation methods in such projects, as well as how the evaluation can generate learning to facilitate the progress towards the Sustainable Development Goals (SDGs). This study conducted a systematic literature review and found that the most commonly used methods for SDG contribution evaluation were Analytical Hierarchy Process (40.4%), Fuzzy TOPSIS (13.2%) and ELECTRE and SPADE Methodology (3.5% each). Ranking analysis was undertaken to determine priorities among the six \u201cBig Wins\u201d as defined for the UKRI-GCRF Trade Hub Project, as a case, where the ranking was exercised by the project partners across the globe. Results revealed that \u201cnature and social factors\u201d was better considered in international trade agreements as the priority (36.4%) among others. Moreover, among the four \u201cmechanisms\u201d of the project, \u201cknowledge, networks, and connectivity\u201d was ranked as the top priority (56.9%), followed by \u201ccapacity building\u201d (28.5%), \u201cmetrics, tools and models\u201d (7.2%), and \u201cimproving the knowledge base\u201d (4.6%). Mapping and evaluation revealed that the Big Wins of the Trade Hub contributed to ten out of the 17 SDGs. The most fulfilled goals were SDG 12 (Sustainable Consumption and Production), SDG 15 (Life on Land), and SDG 2 (Zero Hunger) in descending order. Furthermore, interaction analysis of the core SDGs revealed both synergy and tradeoff between different outputs. The research articles reviewed for this paper showed no gold standard framework for assessing international development projects against the SDGs. Further research should develop a tool to capture holistic and synergistic contributions of the target outcomes of projects to sustainable development.",
+"relation": null
+},
+"W127": {
+"ratio": 1.0,
+"DOI": "10.1145/3377571.3377640",
+"title": "Overcoming Laboratory Anxiety through Technology-Integrated Laboratory Activities",
+"container": "Proceedings of the 2020 11th International Conference on E-Education, E-Business, E-Management, and E-Learning",
+"publisher": "ACM",
+"issn_p": null,
+"issn_e": null,
+"isbn": null,
+"volume": null,
+"issue": null,
+"page": "98-102",
+"type": "proceedings-article",
+"online": [
+2020,
+5,
+3
+],
+"print": [
+2020,
+1,
+10
+],
+"issued": [
+2020,
+1,
+10
+],
+"url": "https://doi.org/10.1145/3377571.3377640",
+"cr_cites": 5,
+"authors": [
+[
+"Damo",
+"Karina L.",
+[
+"Mariano Marcos State University, City of Batac, Ilocos Norte, Philippines"
+]
+],
+[
+"Garcia",
+"Rhoda T.",
+[
+"Mariano Marcos State University, City of Batac, Ilocos Norte, Philippines"
+]
+],
+[
+"Prudente",
+"Maricar S.",
+[
+"Mariano Marcos State University, City of Batac, Ilocos Norte, Philippines"
+]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W128": {
+"ratio": 1.0,
+"DOI": "10.1016/j.jafr.2026.103367",
+"title": "Comparative exometabolomic insights into indigenous Philippine plant-derived lactic acid bacteria",
+"container": "Journal of Agriculture and Food Research",
+"publisher": "Elsevier BV",
+"issn_p": "2666-1543",
+"issn_e": null,
+"isbn": null,
+"volume": "32",
+"issue": null,
+"page": "103367",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2026,
+12
+],
+"issued": [
+2026,
+12
+],
+"url": "https://doi.org/10.1016/j.jafr.2026.103367",
+"cr_cites": 0,
+"authors": [
+[
+"Diez",
+"Karen Jean T.",
+[]
+],
+[
+"Bucao",
+"Xenia Elika N.",
+[]
+],
+[
+"Rafael",
+"Christian Angelo R.",
+[]
+],
+[
+"Batuyong-Lista",
+"Mae Ann R.",
+[]
+],
+[
+"Valerozo",
+"Johnmel A.",
+[]
+],
+[
+"Ong",
+"Juvan P.",
+[]
+],
+[
+"Bucao",
+"Dionisio S.",
+[]
+],
+[
+"Agrupis",
+"Shirley C.",
+[]
+],
+[
+"Ramil",
+"Rhian Jaymar D.",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W129": {
+"ratio": 1.0,
+"DOI": "10.1039/d5fb00309a",
+"title": "Formulation and performance of edible biopolymer pouches: a novel delivery system for instant soup seasoning",
+"container": "Sustainable Food Technology",
+"publisher": "Royal Society of Chemistry (RSC)",
+"issn_p": null,
+"issn_e": "2753-8095",
+"isbn": null,
+"volume": "4",
+"issue": "1",
+"page": "661-671",
+"type": "journal-article",
+"online": [
+2026
+],
+"print": [
+null
+],
+"issued": [
+2026
+],
+"url": "https://doi.org/10.1039/d5fb00309a",
+"cr_cites": 2,
+"authors": [
+[
+"Dula",
+"Katherine Aprille S.",
+[
+"Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand",
+"Department of Science and Technology, MIMAROPA, DOST Compound, Taguig City, 1631, Metro Manila, Philippines"
+]
+],
+[
+"Rice",
+"Daniel",
+[
+"Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand"
+]
+],
+[
+"Valerozo",
+"Johnmel A.",
+[
+"Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand",
+"Mariano Marcos State University, Ilocos Norte, City of Batac, 2906, Philippines"
+]
+],
+[
+"Anal",
+"Anil Kumar",
+[
+"Department of Food, Agriculture and Bioresource, Asian Institute of Technology, 12120, PathumThani, Thailand"
+]
+]
+],
+"abstract": "Plastic waste and pollution are on the rise, and ready-to-eat (RTE) foods such as instant noodle cups are a significant source of plastic pollution.",
+"relation": {
+"has-review": [
+{
+"id-type": "doi",
+"id": "10.1039/D5FB00309A/v1/review1",
+"asserted-by": "object"
+},
+{
+"id-type": "doi",
+"id": "10.1039/D5FB00309A/v1/review2",
+"asserted-by": "object"
+},
+{
+"id-type": "doi",
+"id": "10.1039/D5FB00309A/v2/review1",
+"asserted-by": "object"
+},
+{
+"id-type": "doi",
+"id": "10.1039/D5FB00309A/v2/decision1",
+"asserted-by": "object"
+},
+{
+"id-type": "doi",
+"id": "10.1039/D5FB00309A/v2/response1",
+"asserted-by": "object"
+},
+{
+"id-type": "doi",
+"id": "10.1039/D5FB00309A/v1/decision1",
+"asserted-by": "object"
+}
+]
+}
+},
+"W130": {
+"ratio": 1.0,
+"DOI": "10.3390/resources14120192",
+"title": "Aquatic Plants for Blue Protein Innovation: Bridging Nutrition, Sustainability, and Food Security",
+"container": "Resources",
+"publisher": "MDPI AG",
+"issn_p": null,
+"issn_e": "2079-9276",
+"isbn": null,
+"volume": "14",
+"issue": "12",
+"page": "192",
+"type": "journal-article",
+"online": [
+2025,
+12,
+18
+],
+"print": [
+null
+],
+"issued": [
+2025,
+12,
+18
+],
+"url": "https://doi.org/10.3390/resources14120192",
+"cr_cites": 1,
+"authors": [
+[
+"Anal",
+"Anil Kumar",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Khadka",
+"Abhishek",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Rice",
+"Daniel Lee",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Shrestha",
+"Nabindra Kumar",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Valerozo",
+"Johnmel Abrogena",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand",
+"College of Agriculture, Food and Sustainable Development, Mariano Marcos State University, Batac Campus, City of Batac 2906, Ilocos Norte, Philippines"
+]
+],
+[
+"Zaw",
+"Khin Nyein Chan",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+],
+[
+"Nagase",
+"Ryunosuke",
+[
+"Department of Food Agriculture and Bioresources, Asian Institute of Technology, Pathum Thani 12120, Thailand"
+]
+]
+],
+"abstract": "The global population is rising sharply and is expected to be 10 billion by 2050. Nutrition security, especially protein, is a major concern, as it is one of the essential ingredients for body growth. However, consumption of meat is unsustainable, as the use of natural resources and greenhouse gas (GHG) emissions are relatively high compared to plant-based protein sources. Aquatic plants like duckweed, Azolla, and water spinach, as well as macroalgae and microalgae, contain good amounts of protein, ranging from 25% to 60% dry weight (DW) and comprising major essential amino acids (EAAs). These plants are rich in vitamins and minerals and possess antimicrobial, anti-inflammatory, antidiabetic, and anti-fatigue properties. In addition, green food processing (GFP) technologies minimize the antinutritional factors, which in turn increase the bioaccessibility and biodigestibility of aquatic plants. Fermentation is one of the oldest known GFP methods. Recent advances include high-pressure processing, pulsed electric field, ultrasound-assisted, and microwave-assisted extraction, which are among the most promising techniques. Hence, government initiatives, as well as research and private sector collaboration for cultivation, processing, and advocating for such nutrient-dense food, are necessary. This will ensure sustainable production and consumption.",
+"relation": null
+},
+"W131": {
+"ratio": 1.0,
+"DOI": "10.1002/jsfa.14168",
+"title": "Transforming plant\u2010based alternatives by harnessing precision fermentation for next\u2010generation ingredients",
+"container": "Journal of the Science of Food and Agriculture",
+"publisher": "Wiley",
+"issn_p": "0022-5142",
+"issn_e": "1097-0010",
+"isbn": null,
+"volume": "105",
+"issue": "12",
+"page": "6296-6305",
+"type": "journal-article",
+"online": [
+2025,
+3,
+4
+],
+"print": [
+2025,
+9
+],
+"issued": [
+2025,
+3,
+4
+],
+"url": "https://doi.org/10.1002/jsfa.14168",
+"cr_cites": 23,
+"authors": [
+[
+"Rice",
+"Daniel",
+[
+"Department of Food, Agriculture and Bioresource Asian Institute of Technology  PathumThani Thailand"
+]
+],
+[
+"Singh",
+"Ranjit",
+[
+"Department of Food, Agriculture and Bioresource Asian Institute of Technology  PathumThani Thailand",
+"Agricultural Structures &amp; Process Engineering (AS&amp;PE) ICAR\u2010Indian Agricultural Research Institute  Hazaribagh India"
+]
+],
+[
+"Priya",
+"Himani",
+[
+"Division of Microbiology ICAR\u2010Indian Agricultural Research Institute  Hazaribagh India"
+]
+],
+[
+"Valerozo",
+"Johnmel",
+[
+"Department of Food, Agriculture and Bioresource Asian Institute of Technology  PathumThani Thailand",
+"Department of Food Science and Technology Mariano Marcos State University  Batac Philippines"
+]
+],
+[
+"Anal",
+"Anil Kumar",
+[
+"Department of Food, Agriculture and Bioresource Asian Institute of Technology  PathumThani Thailand"
+]
+]
+],
+"abstract": "Abstract Global levels of critical food insecurity continue to rise as the projected population is expected to reach approximately 10 billion in 2050. Meeting the growing demands for food protein, improved nutritional quality, and environmental sustainability requires transitioning from animal\u2010sourced products. Plant\u2010based products have emerged as the most prominent and major alternative solution toward improving the current food production system; however, plant\u2010based products come with their flaws. Generating flavorful, nutritious, and high\u2010protein products derived entirely from plant sources typically lacks consumer acceptance. However, the growing field of precision fermentation within food systems offers a substantial field toward enhancing and revolutionizing current plant\u2010based products to derive more nutritious, flavorful, and textural analogs. Precision fermentation entails genetically modifying microorganisms such as yeast, bacteria, microalgae, fungi, and more to generate specific products such as proteins, carbohydrates, lipids, vitamins, and flavonoids. Precision fermentation is critical for closing the nutritional and flavor gap between plant and traditional animal\u2010based products. This process provides controlled production of key ingredients that may improve the final product's safety, quality, sustainability, and sensory value. Currently, the most well\u2010known example of precision fermented products integrated into plant\u2010based foods is the heme protein integrated into plant\u2010based burgers, but there is even greater potential. This review highlights the current production of food ingredients through microbial sources that enhance the organoleptic and nutritional quality of plant\u2010based alternatives. \u00a9 2025 Society of Chemical Industry.",
+"relation": null
+},
+"W132": {
+"ratio": 1.0,
+"DOI": "10.1016/j.fbio.2025.106941",
+"title": "Integrative approaches in microbial fermentation of underutilized crops for enhanced nutritional and bioactive functionalities",
+"container": "Food Bioscience",
+"publisher": "Elsevier BV",
+"issn_p": "2212-4292",
+"issn_e": null,
+"isbn": null,
+"volume": "69",
+"issue": null,
+"page": "106941",
+"type": "journal-article",
+"online": [
+null
+],
+"print": [
+2025,
+7
+],
+"issued": [
+2025,
+7
+],
+"url": "https://doi.org/10.1016/j.fbio.2025.106941",
+"cr_cites": 8,
+"authors": [
+[
+"Valerozo",
+"Johnmel A.",
+[]
+],
+[
+"Rice",
+"Daniel",
+[]
+],
+[
+"Bucao",
+"Dionisio S.",
+[]
+],
+[
+"Ramil",
+"Rhian Jaymar D.",
+[]
+],
+[
+"Agrupis",
+"Shirley C.",
+[]
+],
+[
+"Anal",
+"Anil Kumar",
+[]
+]
+],
+"abstract": "",
+"relation": null
+},
+"W135": {
+"ratio": 1.0,
+"DOI": "10.1007/978-3-031-26365-1_2",
+"title": "Nipa Sap (Nypa fruitican) as Supplementary Feedstock for Bioethanol Production in the Philippines: The Pamplona Experience",
+"container": "Springer Proceedings in Earth and Environmental Sciences",
+"publisher": "Springer International Publishing",
+"issn_p": "2524-342X",
+"issn_e": "2524-3438",
+"isbn": [
+"9783031263644",
+"9783031263651"
+],
+"volume": null,
+"issue": null,
+"page": "19-28",
+"type": "book-chapter",
+"online": [
+2023,
+4,
+20
+],
+"print": [
+2023
+],
+"issued": [
+2023
+],
+"url": "https://doi.org/10.1007/978-3-031-26365-1_2",
+"cr_cites": 6,
+"authors": [
+[
+"Mateo",
+"N. E. R.",
+[]
+],
+[
+"Ulep",
+"R. A.",
+[]
+],
+[
+"Rosario",
+"J. I.",
+[]
+],
+[
+"Lucas",
+"M. P.",
+[]
+],
+[
+"Agrupis",
+"S. C.",
+[]
+],
+[
+"Sagadraca",
+"J. M.",
+[]
+],
+[
+"Baga",
+"C. C.",
+[]
+]
+],
+"abstract": "",
+"relation": {
+"is-part-of": [
+{
+"id-type": "doi",
+"id": "https://doi.org/10.1007/978-3-031-26365-1",
+"asserted-by": "object"
+}
+]
+}
+},
+"X00": {
+"ratio": 1.0,
+"DOI": "10.55706/jae1819",
+"title": "Floral Diversity in a Coffee-based Agroforestry System in Abra, Philippines",
+"container": "Journal of Agroforestry and Environment",
+"publisher": "Bangladesh Agricultural University",
+"issn_p": "1995-6983",
+"issn_e": null,
+"isbn": null,
+"volume": "18",
+"issue": "2",
+"page": "33-48",
+"type": "journal-article",
+"online": [
+2025,
+8,
+25
+],
+"print": [
+2025,
+8,
+26
+],
+"issued": [
+2025,
+8,
+25
+],
+"url": "https://doi.org/10.55706/jae1819",
+"cr_cites": 0,
+"authors": [
+[
+null,
+null,
+[]
+],
+[
+"Cacactin",
+"Charlie Maine G.",
+[]
+],
+[
+"Duque",
+"Juvie Ann R.",
+[]
+],
+[
+"Galvan",
+"Pentton C.",
+[]
+],
+[
+"Mabanag",
+"Raquel C.",
+[]
+],
+[
+"Pineda",
+"Racquel B.",
+[]
+],
+[
+"Cortado",
+"Jay Mark G.",
+[]
+],
+[
+null,
+null,
+[]
+]
+],
+"abstract": "Agroforestry systems play a vital role in conserving biodiversity while sustaining livelihoods in upland agricultural landscapes, yet their contribution to floral diversity remains underexplored in many parts of the Philippines. This study, conducted in Licuan-Baay, Abra, examined a coffee-based agroforestry system, focusing on plant species composition, importance values, richness, diversity, and evenness. Plant species were categorized by diameter and assessed for conservation status. Stratified sampling utilized 20m x 20m plots with nested 10m x 10m subplots. Larger plots analyzed trees with diameters \u226510cm, while saplings (1-9 cm DBH) were studied in smaller subplots. A total of 93 trees representing 21 native species were recorded, with small trees (10-30 cm DBH) being the most prevalent. Among trees, Shorea contorta showed the highest relative density, dominance, and importance value, while Coffea canephora led in these metrics among saplings. The Shannon Diversity Index reflected moderate diversity (2.35) for tree plots and low diversity (2.04) for sapling plots, alongside high evenness values of 1.58 for trees and 1.84 for saplings. The presence of several threatened species, including critically endangered Agathis philippinensis, endangered Anisoptera thurifera, vulnerable species like Shorea negrosensis and Nephelium lappaceum, and the near-threatened Canarium luzonicum, emphasizes the urgency of conservation in the area. Findings highlight that coffee cultivation supports biodiversity and coexists with native species, underscoring the importance of preserving the site and its threatened flora.",
+"relation": null
+}
+}

@@ -1,0 +1,1450 @@
+{
+"cites": {
+"W002": [],
+"W003": [],
+"W004": [],
+"W005": [],
+"W006": [],
+"W007": [],
+"W008": [],
+"W009": [],
+"W010": [],
+"W011": [],
+"W013": [],
+"W014": [],
+"W015": [],
+"W017": [],
+"W018": [],
+"W019": [],
+"W020": [],
+"W021": [],
+"W022": [],
+"W023": [],
+"W024": [],
+"W026": [],
+"W027": [],
+"W028": [],
+"W029": [],
+"W030": [],
+"W032": [
+{
+"doi": "10.1016/j.jfca.2024.106530",
+"creation": "2024-10"
+}
+],
+"W033": [],
+"W034": [],
+"W036": [],
+"W037": [
+{
+"doi": "10.15446/caldasia.v44n2.90873",
+"creation": "2022-06-24"
+}
+],
+"W040": [],
+"W041": [],
+"W043": [],
+"W044": [],
+"W045": [],
+"W046": [],
+"W047": [],
+"W048": [],
+"W049": [],
+"W050": [
+{
+"doi": "10.1007/s00299-025-03504-y",
+"creation": "2025-05-10"
+},
+{
+"doi": "10.3390/agriculture15181944",
+"creation": "2025-09-14"
+},
+{
+"doi": "10.1111/jipb.70085",
+"creation": "2025-11-16"
+},
+{
+"doi": "10.21203/rs.3.rs-6229149/v1",
+"creation": "2025-03-26"
+}
+],
+"W051": [],
+"W052": [
+{
+"doi": "10.1128/aem.00415-25",
+"creation": "2025-05-21"
+}
+],
+"W053": [
+{
+"doi": "10.3390/agronomy15061409",
+"creation": "2025-06-08"
+},
+{
+"doi": "10.1007/s00299-025-03504-y",
+"creation": "2025-05-10"
+},
+{
+"doi": "10.1093/aob/mcaf072",
+"creation": "2025-04-17"
+},
+{
+"doi": "10.1590/1413-7054202549024224",
+"creation": "2025"
+},
+{
+"doi": "10.1007/s10725-025-01290-x",
+"creation": "2025-02-14"
+},
+{
+"doi": "10.1016/j.foodchem.2025.143469",
+"creation": "2025-06"
+},
+{
+"doi": "10.21203/rs.3.rs-6229149/v1",
+"creation": "2025-03-26"
+},
+{
+"doi": "10.1360/tb-2023-1124",
+"creation": "2024"
+},
+{
+"doi": "10.1186/s12284-024-00735-7",
+"creation": "2024-08-30"
+},
+{
+"doi": "10.3390/biology13080617",
+"creation": "2024-08-15"
+},
+{
+"doi": "10.21203/rs.3.rs-4356079/v1",
+"creation": "2024-05-21"
+},
+{
+"doi": "10.1016/j.pbi.2024.102659",
+"creation": "2024-12"
+}
+],
+"W058": [],
+"W059": [
+{
+"doi": "10.1093/aob/mcaf072",
+"creation": "2025-04-17"
+},
+{
+"doi": "10.3390/plants14223492",
+"creation": "2025-11-16"
+},
+{
+"doi": "10.1016/j.lwt.2025.118891",
+"creation": "2026-01"
+},
+{
+"doi": "10.3389/fpls.2025.1716845",
+"creation": "2026-01-07"
+},
+{
+"doi": "10.3390/plants14020244",
+"creation": "2025-01-16"
+},
+{
+"doi": "10.1016/j.foodchem.2023.138256",
+"creation": "2024-05"
+},
+{
+"doi": "10.3390/agronomy12051205",
+"creation": "2022-05-17"
+},
+{
+"doi": "10.3389/fpls.2022.1054917",
+"creation": "2022-12-08"
+},
+{
+"doi": "10.3390/foods13101516",
+"creation": "2024-05-13"
+},
+{
+"doi": "10.3389/fpls.2022.1026472",
+"creation": "2022-10-11"
+},
+{
+"doi": "10.18343/jipi.29.3.397",
+"creation": "2024-03-15"
+},
+{
+"doi": "10.1111/tpj.16317",
+"creation": "2023-06-12"
+},
+{
+"doi": "10.3390/ijms241411631",
+"creation": "2023-07-19"
+},
+{
+"doi": "10.1016/j.pbi.2024.102659",
+"creation": "2024-12"
+}
+],
+"W065": [],
+"W068": [],
+"W070": [],
+"W072": [],
+"W073": [
+{
+"doi": "10.21203/rs.3.rs-6333077/v1",
+"creation": "2025-04-24"
+},
+{
+"doi": "10.1016/j.indic.2025.100919",
+"creation": "2025-12"
+},
+{
+"doi": "10.2139/ssrn.6215469",
+"creation": "2026"
+}
+],
+"W074": [
+{
+"doi": "10.1007/s44288-025-00159-w",
+"creation": "2025-05-16"
+},
+{
+"doi": "10.21203/rs.3.rs-6333077/v1",
+"creation": "2025-04-24"
+},
+{
+"doi": "10.1007/s13762-022-04495-z",
+"creation": "2022-09-20"
+}
+],
+"W077": [],
+"W078": [],
+"W079": [],
+"W080": [],
+"W082": [
+{
+"doi": "10.1002/csc2.70057",
+"creation": "2025-04-24"
+}
+],
+"W085": [],
+"W086": [],
+"W087": [],
+"W089": [],
+"W090": [
+{
+"doi": "10.1016/j.powtec.2025.121412",
+"creation": "2025-12"
+},
+{
+"doi": "10.1007/s42729-025-02584-9",
+"creation": "2025-07-10"
+},
+{
+"doi": "10.1016/j.ultsonch.2025.107538",
+"creation": "2025-10"
+},
+{
+"doi": "10.2135/cropsci2019.01.0031",
+"creation": "2019-09"
+},
+{
+"doi": "10.1186/s12284-021-00457-0",
+"creation": "2021-02-17"
+},
+{
+"doi": "10.1186/s12284-018-0228-z",
+"creation": "2018-05-31"
+},
+{
+"doi": "10.1002/ldr.4823",
+"creation": "2023-08-07"
+},
+{
+"doi": "10.1007/s11103-015-0376-0",
+"creation": "2015-09-08"
+},
+{
+"doi": "10.1007/s00271-024-00951-5",
+"creation": "2024-07-17"
+},
+{
+"doi": "10.3390/su11236757",
+"creation": "2019-11-28"
+},
+{
+"doi": "10.1016/j.fcr.2022.108558",
+"creation": "2022-08"
+},
+{
+"doi": "10.1134/s1064229320060034",
+"creation": "2020-06"
+},
+{
+"doi": "10.3389/fpls.2013.00218",
+"creation": "2013"
+},
+{
+"doi": "10.1016/j.agwat.2021.106948",
+"creation": "2021-08"
+},
+{
+"doi": "10.1002/ldr.4330",
+"creation": "2022-05-23"
+},
+{
+"doi": "10.2134/agronj2016.11.0645",
+"creation": "2017-09"
+},
+{
+"doi": "10.1016/j.biosystemseng.2019.08.005",
+"creation": "2019-10"
+},
+{
+"doi": "10.1016/s0065-2113(08)00203-4",
+"creation": "2008"
+},
+{
+"doi": "10.4028/www.scientific.net/amr.864-867.2606",
+"creation": "2013-12"
+},
+{
+"doi": "10.1016/j.ejsobi.2024.103600",
+"creation": "2024-03"
+}
+],
+"W094": [],
+"W096": [],
+"W098": [],
+"W099": [],
+"W103": [
+{
+"doi": "10.1007/s10333-025-01030-x",
+"creation": "2025-05-15"
+},
+{
+"doi": "10.1016/j.crope.2025.08.001",
+"creation": "2025-08"
+},
+{
+"doi": "10.1002/agj2.70083",
+"creation": "2025-05"
+},
+{
+"doi": "10.1016/b978-0-443-30208-4.00018-6",
+"creation": "2026"
+},
+{
+"doi": "10.1016/j.heliyon.2025.e42028",
+"creation": "2025-01"
+},
+{
+"doi": "10.1016/j.scitotenv.2024.172875",
+"creation": "2024-07"
+},
+{
+"doi": "10.1016/j.jenvman.2022.117082",
+"creation": "2023-03"
+},
+{
+"doi": "10.3390/su16229878",
+"creation": "2024-11-13"
+}
+],
+"W104": [
+{
+"doi": "10.1016/j.crope.2025.08.001",
+"creation": "2025-08"
+},
+{
+"doi": "10.1002/agj2.70047",
+"creation": "2025-03"
+},
+{
+"doi": "10.1016/j.crope.2022.03.004",
+"creation": "2022-03"
+},
+{
+"doi": "10.1016/j.fcr.2022.108669",
+"creation": "2022-10"
+},
+{
+"doi": "10.3390/agronomy12020416",
+"creation": "2022-02-07"
+},
+{
+"doi": "10.3389/fsufs.2024.1464021",
+"creation": "2024-10-31"
+},
+{
+"doi": "10.3390/agronomy11040777",
+"creation": "2021-04-15"
+},
+{
+"doi": "10.1016/j.fcr.2021.108219",
+"creation": "2021-08"
+},
+{
+"doi": "10.1515/opag-2022-0241",
+"creation": "2024"
+},
+{
+"doi": "10.1007/s00344-021-10561-6",
+"creation": "2022-01-20"
+},
+{
+"doi": "10.3390/agriculture13101985",
+"creation": "2023"
+}
+],
+"W106": [],
+"W109": [
+{
+"doi": "10.52939/ijg.v22i2.4789",
+"creation": "2026-02-28"
+}
+],
+"W110": [],
+"W111": [
+{
+"doi": "10.52939/ijg.v22i2.4789",
+"creation": "2026-02-28"
+}
+],
+"W112": [
+{
+"doi": "10.1016/j.indic.2026.101181",
+"creation": "2026-06"
+},
+{
+"doi": "10.52939/ijg.v22i2.4789",
+"creation": "2026-02-28"
+},
+{
+"doi": "10.52939/ijg.v22i1.4719",
+"creation": "2026-01-31"
+}
+],
+"W113": [],
+"W115": [],
+"W116": [],
+"W117": [],
+"W118": [
+{
+"doi": "10.1057/s41599-025-06064-4",
+"creation": "2025-11-20"
+},
+{
+"doi": "10.1057/s41287-024-00641-0",
+"creation": "2024-05-21"
+},
+{
+"doi": "10.1007/978-3-030-91188-1_86-1",
+"creation": "2023"
+},
+{
+"doi": "10.1007/978-3-031-16017-2_86",
+"creation": "2023"
+}
+],
+"W127": [
+{
+"doi": "10.58249/sjse.v5i02.167",
+"creation": "2025-12-02"
+},
+{
+"doi": "10.31812/ed.1088",
+"creation": "2027-01"
+},
+{
+"doi": "10.1080/1554480x.2021.1975544",
+"creation": "2021-09-08"
+},
+{
+"doi": "10.1145/3625704.3625769",
+"creation": "2023-08-29"
+}
+],
+"W128": [],
+"W129": [],
+"W130": [],
+"W131": [
+{
+"doi": "10.1080/10408398.2025.2499941",
+"creation": "2025-05-10"
+},
+{
+"doi": "10.3390/foods15010117",
+"creation": "2025-12-31"
+},
+{
+"doi": "10.1111/1750-3841.70714",
+"creation": "2025-11"
+},
+{
+"doi": "10.1016/j.fbio.2025.107708",
+"creation": "2025-11"
+},
+{
+"doi": "10.1111/jfpe.70365",
+"creation": "2026-02"
+},
+{
+"doi": "10.3390/nu17243860",
+"creation": "2025-12-10"
+}
+],
+"W132": [
+{
+"doi": "10.1016/j.fbio.2025.108008",
+"creation": "2025-12"
+},
+{
+"doi": "10.3390/resources14120192",
+"creation": "2025-12-18"
+}
+],
+"W135": [
+{
+"doi": "10.1051/e3sconf/202669002004",
+"creation": "2026"
+},
+{
+"doi": "10.1007/978-981-96-3785-0_42",
+"creation": "2025"
+},
+{
+"doi": "10.19206/ce-213556",
+"creation": "2025-12-19"
+},
+{
+"doi": "10.61435/ijred.2025.60614",
+"creation": "2024-11-20"
+},
+{
+"doi": "10.2174/0118740707318178240809105611",
+"creation": "2024-10-24"
+}
+],
+"X00": [],
+"L1": [
+{
+"doi": "10.14405/kjvr.20250040",
+"creation": "2025-12-31"
+}
+],
+"L2": [],
+"L3": []
+},
+"meta": {
+"10.1002/agj2.70047": {
+"title": "Weather shocks and rice (Oryza sativa) yield response to fertilizer: Representative field\u2010level evidence from Bangladesh",
+"venue": "Agronomy Journal",
+"issn": [
+"0002-1962",
+"1435-0645"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1002/agj2.70083": {
+"title": "On\u2010farm assessment and demonstration of best management practices for direct\u2010seeded rice in Timor\u2010Leste",
+"venue": "Agronomy Journal",
+"issn": [
+"0002-1962",
+"1435-0645"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1002/csc2.70057": {
+"title": "Mexican yam bean (Pachyrhizus erosus L. Urban): A neglected leguminous root crop with emerging potential for food security and industrial applications",
+"venue": "Crop Science",
+"issn": [
+"0011-183X",
+"1435-0653"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1002/ldr.4330": {
+"title": "Subsurface organic ameliorant plus polyethylene mulching strengthened soil organic carbon by altering saline soil aggregate structure and regulating the fungal community",
+"venue": "Land Degradation &amp; Development",
+"issn": [
+"1085-3278",
+"1099-145X"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1002/ldr.4823": {
+"title": "Ammoniated straw incorporation coupled with N management synergistically enhanced soil structure and crop productivity in a desert oasis farmland",
+"venue": "Land Degradation &amp; Development",
+"issn": [
+"1085-3278",
+"1099-145X"
+],
+"year": 2023,
+"type": "journal-article"
+},
+"10.1007/978-3-030-91188-1_86-1": {
+"title": "Indigenous Sustainable Finance and Development Goals: REDD+ in Brazil",
+"venue": "Implementing the UN Sustainable Development Goals \u2013 Regional Perspectives",
+"issn": [
+"2731-5576",
+"2731-5584"
+],
+"year": 2023,
+"type": "book-chapter"
+},
+"10.1007/978-3-031-16017-2_86": {
+"title": "Indigenous Sustainable Finance and Development Goals: REDD+ in Brazil",
+"venue": "Implementing the UN Sustainable Development Goals \u2013 Regional Perspectives",
+"issn": [
+"2731-5576",
+"2731-5584"
+],
+"year": 2023,
+"type": "book-chapter"
+},
+"10.1007/978-981-96-3785-0_42": {
+"title": "Engine Performance Testing Using Hydrous Bioethanol Fuel Blend to an SI Engine with Retrofitted Fuel System",
+"venue": "Green Energy and Technology",
+"issn": [
+"1865-3529",
+"1865-3537"
+],
+"year": 2025,
+"type": "book-chapter"
+},
+"10.1007/s00271-024-00951-5": {
+"title": "Influence of drip irrigation and straw mulching on economic feasibility and soil fertility of rice-potato system in subtropical India",
+"venue": "Irrigation Science",
+"issn": [
+"0342-7188",
+"1432-1319"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1007/s00299-025-03504-y": {
+"title": "CRISPR/Cas9-based modulation of V-PPase expression in rice improves grain quality and yield under high nighttime temperature",
+"venue": "Plant Cell Reports",
+"issn": [
+"0721-7714",
+"1432-203X"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1007/s00344-021-10561-6": {
+"title": "Integrated Approaches to Develop Drought-Tolerant Rice: Demand of Era for Global Food Security",
+"venue": "Journal of Plant Growth Regulation",
+"issn": [
+"0721-7595",
+"1435-8107"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1007/s10333-025-01030-x": {
+"title": "Effects of Rhodopseudomonas palustris and Rhodopseudomonas pentothenatexigens on reducing chemical NPK fertilizer used for rice in acid sulfate soil under field conditions",
+"venue": "Paddy and Water Environment",
+"issn": [
+"1611-2490",
+"1611-2504"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1007/s10725-025-01290-x": {
+"title": "A vacuolar proton pump controls the post-germinative growth of rice (Oryza sativa ssp. japonica)",
+"venue": "Plant Growth Regulation",
+"issn": [
+"0167-6903",
+"1573-5087"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1007/s11103-015-0376-0": {
+"title": "CEF1/OsMYB103L is involved in GA-mediated regulation of secondary wall biosynthesis in rice",
+"venue": "Plant Molecular Biology",
+"issn": [
+"0167-4412",
+"1573-5028"
+],
+"year": 2015,
+"type": "journal-article"
+},
+"10.1007/s13762-022-04495-z": {
+"title": "A broad review on the usage of modular three-dimensional finite-difference groundwater flow model for estimating groundwater parameters",
+"venue": "International Journal of Environmental Science and Technology",
+"issn": [
+"1735-1472",
+"1735-2630"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1007/s42729-025-02584-9": {
+"title": "Straw is More Effective Than Biochar in Enhancing the Phosphorus Cycle Potential of Saline Soils",
+"venue": "Journal of Soil Science and Plant Nutrition",
+"issn": [
+"0718-9508",
+"0718-9516"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1007/s44288-025-00159-w": {
+"title": "Appraisal of ground water vulnerability to seawater intrusion using the GALDIT method in Northwestern Douala basin, Cameroon",
+"venue": "Discover Geoscience",
+"issn": [
+"2948-1589"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/b978-0-443-30208-4.00018-6": {
+"title": "Rice-based cropping systems in Southeast Asia",
+"venue": "Crop Physiology",
+"issn": [],
+"year": 2026,
+"type": "book-chapter"
+},
+"10.1016/j.agwat.2021.106948": {
+"title": "Responses of canopy characteristics and water use efficiency to ammoniated straw incorporation for summer maize (Zea mays L.) in the Loess Plateau, China",
+"venue": "Agricultural Water Management",
+"issn": [
+"0378-3774"
+],
+"year": 2021,
+"type": "journal-article"
+},
+"10.1016/j.biosystemseng.2019.08.005": {
+"title": "Structural damage modes for rice stalks undergoing threshing",
+"venue": "Biosystems Engineering",
+"issn": [
+"1537-5110"
+],
+"year": 2019,
+"type": "journal-article"
+},
+"10.1016/j.crope.2022.03.004": {
+"title": "Nutrients enhance genotype and water responses in rainfed lowland rice in southern Lao PDR",
+"venue": "Crop and Environment",
+"issn": [
+"2773-126X"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1016/j.crope.2025.08.001": {
+"title": "Root plasticity and nutrient uptake in rainfed lowland rice under nitrogen and phosphorus fertilizer management",
+"venue": "Crop and Environment",
+"issn": [
+"2773-126X"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.ejsobi.2024.103600": {
+"title": "Vegetable residues retention: An effective and environment friendly way to handle tomato wastes from greenhouse production",
+"venue": "European Journal of Soil Biology",
+"issn": [
+"1164-5563"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1016/j.fbio.2025.107708": {
+"title": "Current advancements in alternative protein sources: Plant-based, cultured meat, and insect proteins for a sustainable future",
+"venue": "Food Bioscience",
+"issn": [
+"2212-4292"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.fbio.2025.108008": {
+"title": "Enhancement of steamed cake quality via Lacticaseibacillus casei fermentation of whole egg liquid",
+"venue": "Food Bioscience",
+"issn": [
+"2212-4292"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.fcr.2021.108219": {
+"title": "Micro-nutrients in East African lowlands: Are they needed to intensify rice production?",
+"venue": "Field Crops Research",
+"issn": [
+"0378-4290"
+],
+"year": 2021,
+"type": "journal-article"
+},
+"10.1016/j.fcr.2022.108558": {
+"title": "Ammoniated straw incorporation increases wheat yield, yield stability, soil organic carbon and soil total nitrogen content",
+"venue": "Field Crops Research",
+"issn": [
+"0378-4290"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1016/j.fcr.2022.108669": {
+"title": "Optimizing the lateral dripline spacing of drip-irrigated aerobic rice to increase water productivity and profitability under the water-limited condition",
+"venue": "Field Crops Research",
+"issn": [
+"0378-4290"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1016/j.foodchem.2023.138256": {
+"title": "Appearance, components, pasting, and thermal characteristics of chalky grains of rice varieties with varying protein content",
+"venue": "Food Chemistry",
+"issn": [
+"0308-8146"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1016/j.foodchem.2025.143469": {
+"title": "Effects of structural properties of glutelin on the formation of grain quality under elevated temperatures and additional nitrogen during the grain filling period",
+"venue": "Food Chemistry",
+"issn": [
+"0308-8146"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.heliyon.2025.e42028": {
+"title": "Enhancing food security while reducing environmental impacts: Life cycle assessment of cultivation-irrigation systems and yield gap closure in paddy fields",
+"venue": "Heliyon",
+"issn": [
+"2405-8440"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.indic.2025.100919": {
+"title": "An integrated scenario-based approach for evaluating water yield responses to land use and climate change",
+"venue": "Environmental and Sustainability Indicators",
+"issn": [
+"2665-9727"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.indic.2026.101181": {
+"title": "A tool for the estimation of the magnitudes and monetary values of ESS losses and returns on investment to combat degradation of agricultural resources",
+"venue": "Environmental and Sustainability Indicators",
+"issn": [
+"2665-9727"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.1016/j.jenvman.2022.117082": {
+"title": "Double transplantation as a climate resilient and sustainable resource management strategy for rice production in eastern Uttar Pradesh, north India",
+"venue": "Journal of Environmental Management",
+"issn": [
+"0301-4797"
+],
+"year": 2023,
+"type": "journal-article"
+},
+"10.1016/j.jfca.2024.106530": {
+"title": "Development of comprehensive prediction models for pumpkin fruit sensory quality using physicochemical analysis, near-infrared spectroscopy, and machine learning",
+"venue": "Journal of Food Composition and Analysis",
+"issn": [
+"0889-1575"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1016/j.lwt.2025.118891": {
+"title": "In vitro dynamic release of glucose and key ions with phytase improves starch digestion kinetics and enzyme efficiency in cereal substrates",
+"venue": "LWT",
+"issn": [
+"0023-6438"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.1016/j.pbi.2024.102659": {
+"title": "Beat the heat: Breeding, genomics, and gene editing for high nighttime temperature tolerance in rice",
+"venue": "Current Opinion in Plant Biology",
+"issn": [
+"1369-5266"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1016/j.powtec.2025.121412": {
+"title": "Research on the method of establishing a discrete element model of mature natural bending flexible rice plants based on DEM",
+"venue": "Powder Technology",
+"issn": [
+"0032-5910"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/j.scitotenv.2024.172875": {
+"title": "The impact on Cd bioavailability and accumulation in rice (Oryza sativa L.) induced by dry direct-seeding cultivation method in field-scale experiments",
+"venue": "Science of The Total Environment",
+"issn": [
+"0048-9697"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1016/j.ultsonch.2025.107538": {
+"title": "Ultrasonic-assisted separation and extraction of submicron and nano-sized straw particles: Reconstruction of physicochemical characteristics and a promising breakthrough in overcoming technical bottlenecks of straw return to the field",
+"venue": "Ultrasonics Sonochemistry",
+"issn": [
+"1350-4177"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1016/s0065-2113(08)00203-4": {
+"title": "Chapter 3 Crop Residue Management for Lowland Rice-Based Cropping Systems in Asia",
+"venue": "Advances in Agronomy",
+"issn": [
+"0065-2113"
+],
+"year": 2008,
+"type": "book-chapter"
+},
+"10.1051/e3sconf/202669002004": {
+"title": "Performance Compatibility Assessment of Selected Motorcycles Using Nipa Bioethanol as Alternative Fuel Blend",
+"venue": "E3S Web of Conferences",
+"issn": [
+"2267-1242"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.1057/s41287-024-00641-0": {
+"title": "One Step Away from 2030: An Assessment of the Progress of Sustainable Development Goals (SDGs) in the European Union",
+"venue": "The European Journal of Development Research",
+"issn": [
+"0957-8811",
+"1743-9728"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1057/s41599-025-06064-4": {
+"title": "SDG progress and well-being across the EU. Are we happier yet?",
+"venue": "Humanities and Social Sciences Communications",
+"issn": [
+"2662-9992"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1080/10408398.2025.2499941": {
+"title": "Recent progress in fabrication, characterization and application of functional protein aggregates derived from plant proteins",
+"venue": "Critical Reviews in Food Science and Nutrition",
+"issn": [
+"1040-8398",
+"1549-7852"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1080/1554480x.2021.1975544": {
+"title": "What does students\u2019 recognition of procedural mistakes in the chemistry laboratory tell us?",
+"venue": "Pedagogies: An International Journal",
+"issn": [
+"1554-480X",
+"1554-4818"
+],
+"year": 2021,
+"type": "journal-article"
+},
+"10.1093/aob/mcaf072": {
+"title": "Allelic value in gene regulation\u2014implications for gene editing",
+"venue": "Annals of Botany",
+"issn": [
+"0305-7364",
+"1095-8290"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1111/1750-3841.70714": {
+"title": "Comparing the Sensory Properties of Commercially Available Plant\u2010based and Animal Mince",
+"venue": "Journal of Food Science",
+"issn": [
+"0022-1147",
+"1750-3841"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1111/jfpe.70365": {
+"title": "Plant\u2010Based Fish Analogues: Advances in Formulation, Processing, Nutrition, and Market Dynamics",
+"venue": "Journal of Food Process Engineering",
+"issn": [
+"0145-8876",
+"1745-4530"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.1111/jipb.70085": {
+"title": "VmAGP1 hijacks a plant kinase\u2013ATPase cascade to drive self\u2010destructive host acidification",
+"venue": "Journal of Integrative Plant Biology",
+"issn": [
+"1672-9072",
+"1744-7909"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1111/tpj.16317": {
+"title": "Targeted mutagenesis of the vacuolar H+ translocating pyrophosphatase gene reduces grain chalkiness in rice",
+"venue": "The Plant Journal",
+"issn": [
+"0960-7412",
+"1365-313X"
+],
+"year": 2023,
+"type": "journal-article"
+},
+"10.1128/aem.00415-25": {
+"title": "Genome analysis reveals a biased distribution of virulence and antibiotic resistance genes in the genus Enterococcus and an abundance of safe species",
+"venue": "Applied and Environmental Microbiology",
+"issn": [
+"0099-2240",
+"1098-5336"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1134/s1064229320060034": {
+"title": "Effects of Different Organic Materials Application on Soil Physicochemical Properties in a Primary Saline-Alkali Soil",
+"venue": "Eurasian Soil Science",
+"issn": [
+"1064-2293",
+"1556-195X"
+],
+"year": 2020,
+"type": "journal-article"
+},
+"10.1145/3625704.3625769": {
+"title": "Assessing Chemistry Virtual Laboratory and Its Impact in the Learning Process",
+"venue": "Proceedings of the 7th International Conference on Education and Multimedia Technology",
+"issn": [],
+"year": 2023,
+"type": "proceedings-article"
+},
+"10.1186/s12284-018-0228-z": {
+"title": "OsSND2, a NAC family transcription factor, is involved in secondary cell wall biosynthesis through regulating MYBs expression in rice",
+"venue": "Rice",
+"issn": [
+"1939-8425",
+"1939-8433"
+],
+"year": 2018,
+"type": "journal-article"
+},
+"10.1186/s12284-021-00457-0": {
+"title": "A Semi-Dominant Mutation in OsCESA9 Improves Salt Tolerance and Favors Field Straw Decay Traits by Altering Cell Wall Properties in Rice",
+"venue": "Rice",
+"issn": [
+"1939-8425",
+"1939-8433"
+],
+"year": 2021,
+"type": "journal-article"
+},
+"10.1186/s12284-024-00735-7": {
+"title": "Rice Promoter Editing: An Efficient Genetic Improvement Strategy",
+"venue": "Rice",
+"issn": [
+"1939-8425",
+"1939-8433"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.1360/tb-2023-1124": {
+"title": "\u57fa\u56e0\u7ec4\u7f16\u8f91\u6280\u672f\u5728\u6c34\u7a3b\u4ea7\u91cf\u548c\u54c1\u8d28\u6539\u826f\u4e2d\u7684\u5e94\u7528\u53ca\u5c55\u671b",
+"venue": "Chinese Science Bulletin",
+"issn": [
+"0023-074X"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.14405/kjvr.20250040": {
+"title": "Histomorphometric analysis of the small intestine in Philippine Darag native chickens compared to slow-growing commercial broilers",
+"venue": "Korean Journal of Veterinary Research",
+"issn": [
+"2466-1384",
+"2466-1392"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.1515/opag-2022-0241": {
+"title": "Yield gap variation in rice cultivation in Indonesia",
+"venue": "Open Agriculture",
+"issn": [
+"2391-9531"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.15446/caldasia.v44n2.90873": {
+"title": "Morfolog\u00eda del fruto y semilla, y tratamientos pregerminativos de &lt;i&gt;Annona reticulata&lt;/i&gt;",
+"venue": "Caldasia",
+"issn": [
+"2357-3759",
+"0366-5232"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.1590/1413-7054202549024224": {
+"title": "Selection strategy for grain quality traits in upland rice breeding programs",
+"venue": "Ci\u00eancia e Agrotecnologia",
+"issn": [
+"1981-1829",
+"1413-7054"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.18343/jipi.29.3.397": {
+"title": "Evaluasi Mutu Fisikokimia Beras Hasil Persilangan antara Empat Padi Varietas Unggul dan Padi Liar (Oryza glaberrima dan O. rufipogon)",
+"venue": "Jurnal Ilmu Pertanian Indonesia",
+"issn": [
+"2443-3462",
+"0853-4217"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.19206/ce-213556": {
+"title": "Performance of a nipa-based fuel on a multi-blend capable engine test motorcycle towards renewable biofuel solutions",
+"venue": "Combustion Engines",
+"issn": [
+"2300-9896",
+"2658-1442"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.21203/rs.3.rs-4356079/v1": {
+"title": "A vacuolar proton pump controls post-germinative growth of rice (Oryza sativa ssp. japonica)",
+"venue": null,
+"issn": [],
+"year": 2024,
+"type": "posted-content"
+},
+"10.21203/rs.3.rs-6229149/v1": {
+"title": "CRISPR/Cas9 based modulation of V-PPase expression in rice improves grain quality and yield under high nighttime temperature",
+"venue": null,
+"issn": [],
+"year": 2025,
+"type": "posted-content"
+},
+"10.21203/rs.3.rs-6333077/v1": {
+"title": "Quantified Impact of Projected Climate Change on Groundwater Recharge and River Discharge Leveraging the Use of Open Access Geospatial Data",
+"venue": null,
+"issn": [],
+"year": 2025,
+"type": "posted-content"
+},
+"10.2134/agronj2016.11.0645": {
+"title": "Incorporation of Pre\u2010Treated Straw Improves Soil Aggregate Stability and Increases Crop Productivity",
+"venue": "Agronomy Journal",
+"issn": [
+"0002-1962",
+"1435-0645"
+],
+"year": 2017,
+"type": "journal-article"
+},
+"10.2135/cropsci2019.01.0031": {
+"title": "Yield Responses of Wheat to Crop Residue Returning in China: A Meta\u2010Analysis",
+"venue": "Crop Science",
+"issn": [
+"0011-183X",
+"1435-0653"
+],
+"year": 2019,
+"type": "journal-article"
+},
+"10.2139/ssrn.6215469": {
+"title": "Advancing Soil Moisture and Streamflow Simulations Across HUC-Organized Large Basins Using Satellite Soil Moisture Constraints",
+"venue": null,
+"issn": [],
+"year": 2026,
+"type": "posted-content"
+},
+"10.2174/0118740707318178240809105611": {
+"title": "Evaluation of the Physico-chemical and Biological Properties of Fermented Nipa (Nypa fruticans) Sap Under Closed and Open Vessel Fermentation System for Bioethanol Production",
+"venue": "The Open Biotechnology Journal",
+"issn": [
+"1874-0707"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.31812/ed.1088": {
+"title": "Methodology for developing soft skills in chemistry education: theoretical and practical foundations",
+"venue": "Educational Dimension",
+"issn": [
+"2708-4612",
+"2708-4604"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.3389/fpls.2013.00218": {
+"title": "Biomass for thermochemical conversion: targets and challenges",
+"venue": "Frontiers in Plant Science",
+"issn": [
+"1664-462X"
+],
+"year": 2013,
+"type": "journal-article"
+},
+"10.3389/fpls.2022.1026472": {
+"title": "Rice Chalky Grain 5 regulates natural variation for grain quality under heat stress",
+"venue": "Frontiers in Plant Science",
+"issn": [
+"1664-462X"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.3389/fpls.2022.1054917": {
+"title": "Nudix hydrolase 14 influences plant development and grain chalkiness in rice",
+"venue": "Frontiers in Plant Science",
+"issn": [
+"1664-462X"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.3389/fpls.2025.1716845": {
+"title": "Divergent genetic architecture of cold stress tolerance in aus and tropical japonica rice",
+"venue": "Frontiers in Plant Science",
+"issn": [
+"1664-462X"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.3389/fsufs.2024.1464021": {
+"title": "Chitosan-based NPK nanostructure for reducing synthetic NPK fertilizers and improving rice productivity and nutritional indices",
+"venue": "Frontiers in Sustainable Food Systems",
+"issn": [
+"2571-581X"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.3390/agriculture13101985": {
+"title": "Specialty Rice (Oryza sativa L.) with High and Stable Grain Yield under Rainfed Lowland Conditions",
+"venue": "Agriculture",
+"issn": [
+"2077-0472"
+],
+"year": 2023,
+"type": "journal-article"
+},
+"10.3390/agriculture15181944": {
+"title": "Advances in Genetics and Breeding of Grain Shape in Rice",
+"venue": "Agriculture",
+"issn": [
+"2077-0472"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/agronomy11040777": {
+"title": "Assessing Opportunities to Increase Yield and Profit in Rainfed Lowland Rice Systems in Indonesia",
+"venue": "Agronomy",
+"issn": [
+"2073-4395"
+],
+"year": 2021,
+"type": "journal-article"
+},
+"10.3390/agronomy12020416": {
+"title": "Azolla Compost as an Approach for Enhancing Growth, Productivity and Nutrient Uptake of Oryza sativa L.",
+"venue": "Agronomy",
+"issn": [
+"2073-4395"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.3390/agronomy12051205": {
+"title": "Genetic Improvement of Heat Stress Tolerance in Cereal Crops",
+"venue": "Agronomy",
+"issn": [
+"2073-4395"
+],
+"year": 2022,
+"type": "journal-article"
+},
+"10.3390/agronomy15061409": {
+"title": "Comparison of Main Agronomic Traits and Identification of Important Genes in Japonica Rice Cultivars Grown in the Jianghuai Region",
+"venue": "Agronomy",
+"issn": [
+"2073-4395"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/biology13080617": {
+"title": "Generation of Two-Line Restorer Line with Low Chalkiness Using Knockout of Chalk5 through CRISPR/Cas9 Editing",
+"venue": "Biology",
+"issn": [
+"2079-7737"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.3390/foods13101516": {
+"title": "Relationship between Chalkiness and the Structural and Physicochemical Properties of Rice Starch at Different Nighttime Temperatures during the Early Grain-Filling Stage",
+"venue": "Foods",
+"issn": [
+"2304-8158"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.3390/foods15010117": {
+"title": "Fermentation Technologies to Produce and Improve Alternative Protein Sources",
+"venue": "Foods",
+"issn": [
+"2304-8158"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/ijms241411631": {
+"title": "High Daytime Temperature Responsive MicroRNA Profiles in Developing Grains of Rice Varieties with Contrasting Chalkiness",
+"venue": "International Journal of Molecular Sciences",
+"issn": [
+"1422-0067"
+],
+"year": 2023,
+"type": "journal-article"
+},
+"10.3390/nu17243860": {
+"title": "Nutrient Equivalence of Plant-Based and Cultured Meat: Gaps, Bioavailability, and Health Perspectives",
+"venue": "Nutrients",
+"issn": [
+"2072-6643"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/plants14020244": {
+"title": "Molecular Mechanisms of Grain Chalkiness Variation in Rice Panicles",
+"venue": "Plants",
+"issn": [
+"2223-7747"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/plants14223492": {
+"title": "Genetic and Molecular Basis for Heat Tolerance in Rice: Strategies for Resilience Under Climate Change",
+"venue": "Plants",
+"issn": [
+"2223-7747"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/resources14120192": {
+"title": "Aquatic Plants for Blue Protein Innovation: Bridging Nutrition, Sustainability, and Food Security",
+"venue": "Resources",
+"issn": [
+"2079-9276"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.3390/su11236757": {
+"title": "Effect of Moistube Fertigation on Infiltration and Distribution of Water-Fertilizer in Mixing Waste Biomass Soil",
+"venue": "Sustainability",
+"issn": [
+"2071-1050"
+],
+"year": 2019,
+"type": "journal-article"
+},
+"10.3390/su16229878": {
+"title": "Sustainable Development Strategies and Good Agricultural Practices for Enhancing Agricultural Productivity: Insights and Applicability in Developing Contexts\u2014The Case of Angola",
+"venue": "Sustainability",
+"issn": [
+"2071-1050"
+],
+"year": 2024,
+"type": "journal-article"
+},
+"10.4028/www.scientific.net/amr.864-867.2606": {
+"title": "Impacts of Maize Straw Additive on Soil Water Evaporation with Sandy Loam in the Region of Jingtai, Gansu Province",
+"venue": "Advanced Materials Research",
+"issn": [
+"1662-8985"
+],
+"year": 2013,
+"type": "journal-article"
+},
+"10.52939/ijg.v22i1.4719": {
+"title": "Assessing the Impact of Topography on Soil Erosion in Agricultural Areas Using UAV and GIS-Based Analysis",
+"venue": "International Journal of Geoinformatics",
+"issn": [
+"1686-6576",
+"2673-0014"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.52939/ijg.v22i2.4789": {
+"title": "Erosion Rate Estimates in Relation to Land-use Change: A Case Study in Samin Watershed, Central Java, Indonesia",
+"venue": "International Journal of Geoinformatics",
+"issn": [
+"1686-6576",
+"2673-0014"
+],
+"year": 2026,
+"type": "journal-article"
+},
+"10.58249/sjse.v5i02.167": {
+"title": "Laboratory Anxiety: Prevalence and Overcoming the Challenges among Indian Secondary School Students",
+"venue": "SEAQIS Journal of Science Education",
+"issn": [
+"2964-7533",
+"2987-8101"
+],
+"year": 2025,
+"type": "journal-article"
+},
+"10.61435/ijred.2025.60614": {
+"title": "Nipa-based bioethanol as a renewable pure engine fuel: A preliminary performance testing and carbon footprint quantification",
+"venue": "International Journal of Renewable Energy Development",
+"issn": [
+"2252-4940"
+],
+"year": 2024,
+"type": "journal-article"
+}
+}
+}
