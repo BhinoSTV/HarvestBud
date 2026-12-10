@@ -65,6 +65,14 @@ def pubs_per_year(pubs, first=None):
     return [{"year": y, "scopus": counts[y][0], "other": counts[y][1]} for y in range(lo, hi + 1)]
 
 
+def fill_years(rows, keys):
+    """Insert zero rows for missing years so the time axis stays continuous."""
+    by_year = {r["year"]: r for r in rows}
+    if not by_year:
+        return []
+    return [by_year.get(y, {"year": y, **{k: 0 for k in keys}}) for y in range(min(by_year), max(by_year) + 1)]
+
+
 def summarize(pubs):
     return {
         "works": len(pubs),
@@ -230,7 +238,7 @@ def citations():
     return render_template(
         "cafsd/citations.html",
         split=data["cites_split"],
-        citing_split=data["citing_split"],
+        citing_split=fill_years(data["citing_split"], ("scopus", "non_scopus")),
         citing=citing,
         by_dept=by_dept,
         year_cols=data["year_cols"],
