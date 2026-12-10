@@ -92,7 +92,7 @@ def main():
 
     shell = re.sub(r'(<main id="main" class="wrap">).*?(</main>)',
                    r'\1<p class="loading" id="loading">Loading the portal…</p>\2', shell, flags=re.S)
-    shell = re.sub(r'<link rel="stylesheet" href="[^"]+">', '<link rel="stylesheet" href="cafsd.css">', shell)
+    shell = re.sub(r'<link rel="stylesheet" href="/cafsd/static/[^"]+">', '<link rel="stylesheet" href="cafsd.css">', shell)
     shell = re.sub(r'<script src="[^"]+" defer></script>',
                    '<script>window.CAFSD_STATIC = true;</script>\n  <script src="cafsd.js"></script>\n  <script src="router.js"></script>', shell)
     shell = re.sub(r'<p><a href="/cafsd/download/.*?</p>', "", shell, flags=re.S)
