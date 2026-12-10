@@ -59,6 +59,11 @@ for r in R:
             import html as _h
             cit.append([it['date'][:10], _h.unescape(it['title'] or ''), _h.unescape(it['venue'] or ''), '; '.join(it['issns']) or None, it['doi'], s, st, num.get(r['Title']), r['Title'], r['Scopus'], r['Department'], '; '.join(r['_fac'])])
 cit.sort()
+try: SELF = json.load(open('selfcite_q3.json'))  # from selfcite.py
+except FileNotFoundError: SELF = {}
+for c in cit: c.append((SELF.get(c[4]) or {}).get('flag', 'Not checked'))
+isself = lambda c: c[12].startswith('Yes')
+isfacself = lambda c: c[12] == 'Yes - CAFSD faculty'
 wb = Workbook(); sm = wb.active; sm.title = 'Q3 2026 Summary'
 sm['A1'] = 'CAFSD Research Accomplishments - Q3 2026 (July 1 - September 30, 2026)'; sm['A1'].font = Font(bold=True, size=14)
 sm['A2'] = 'Source: CAFSD Research Inventory v7 (data as of 2026-12-10). Quarter = earliest public date (online-first where stated).'
@@ -71,7 +76,13 @@ rows = [('PUBLICATIONS PUBLISHED IN Q3 2026', None),
  ('  Faculty involved', len({f for r in pubs for f in r['_fac']})), (None, None),
  ('YEAR-TO-DATE (Jan 1 - Sep 30, 2026)', None), ('Publications', len(ytd)), ('  of which Scopus-indexed', sum(r['Scopus'] == 'Y' for r in ytd)),
  ('  % Scopus', sum(r['Scopus'] == 'Y' for r in ytd) / len(ytd)), ('  plus 2026 papers whose journal gives no month (may fall in any quarter)', len(undated)), (None, None),
- ('CITATIONS RECEIVED IN Q3 2026 (traced)', None), ('Citing papers dated Jul-Sep 2026', len(cit)), ('  of which in Scopus venues', sum(c[5] == 'Yes' for c in cit)),
+ ('CITATIONS RECEIVED IN Q3 2026 (traced; only citing papers published Jul 1 - Sep 30, 2026)', None),
+ ('Gross citations (all citing papers dated Jul-Sep 2026)', len(cit)), ('  of which in Scopus venues', sum(c[5] == 'Yes' for c in cit)),
+ ('Self-citations by CAFSD faculty', sum(isfacself(c) for c in cit)),
+ ('Self-citations by a non-CAFSD co-author of the cited work', sum(isself(c) and not isfacself(c) for c in cit)),
+ ('Net citations (excluding CAFSD faculty self-citations)', sum(not isfacself(c) for c in cit)),
+ ('Net citations (strict: excluding all author self-citations)', sum(not isself(c) for c in cit)),
+ ('  of which in Scopus venues', sum(c[5] == 'Yes' and not isself(c) for c in cit)),
  ('  CAFSD works cited', len({c[8] for c in cit})), ('  2026 citing papers with no exact date (not assignable to a quarter)', noyr)]
 r0 = 4
 for i, (a, b) in enumerate(rows):
@@ -80,28 +91,33 @@ for i, (a, b) in enumerate(rows):
     if isinstance(b, float): c.number_format = '0.0%'
 r = r0 + len(rows) + 1
 sm.cell(row=r, column=1, value='BY DEPARTMENT (Q3 2026)').font = BOLD
-header(sm, r + 1, ['Department', 'Publications', 'Scopus', 'Citations received (traced)'])
+header(sm, r + 1, ['Department', 'Publications', 'Scopus', 'Citations - gross', 'Citations - net (strict)'])
 for j, d in enumerate(DEPTS, start=r + 2):
     sm.cell(row=j, column=1, value=d)
     sm.cell(row=j, column=2, value=sum(any(FACDEPT[f] == d for f in p['_fac']) for p in pubs))
     sm.cell(row=j, column=3, value=sum(any(FACDEPT[f] == d for f in p['_fac']) and p['Scopus'] == 'Y' for p in pubs))
     sm.cell(row=j, column=4, value=sum(c[10] == d for c in cit))
+    sm.cell(row=j, column=5, value=sum(c[10] == d and not isself(c) for c in cit))
 r = j + 2
 sm.cell(row=r, column=1, value='BY FACULTY (Q3 2026)').font = BOLD
-header(sm, r + 1, ['Faculty', 'Department', 'Publications', 'Scopus', 'Citations received (traced)'])
+header(sm, r + 1, ['Faculty', 'Department', 'Publications', 'Scopus', 'Citations - gross', 'Citations - net (strict)'])
 facs = sorted({f for p in pubs for f in p['_fac']} | {f for c in cit for f in c[11].split('; ') if f})
 for j, f in enumerate(facs, start=r + 2):
-    vals = [f, FACDEPT.get(f), sum(f in p['_fac'] for p in pubs), sum(f in p['_fac'] and p['Scopus'] == 'Y' for p in pubs), sum(f in c[11] for c in cit)]
+    vals = [f, FACDEPT.get(f), sum(f in p['_fac'] for p in pubs), sum(f in p['_fac'] and p['Scopus'] == 'Y' for p in pubs), sum(f in c[11] for c in cit),
+            sum(f in c[11] and not isself(c) for c in cit)]
     for k, v in enumerate(vals, 1): sm.cell(row=j, column=k, value=v)
 r = j + 2
 notes = ['NOTES',
  'Undated 2026 papers (journal gives year only) are listed on the "Q3 Publications" sheet below the Q3 list; confirm their month with the authors before adding any to Q3.',
  'Citations: Google Scholar no longer releases per-article citation dates to automated requests, so Q3 citations are counted from citing papers traced in Semantic Scholar and OpenCitations by their publication date. True totals are higher (Google Scholar total for all CAFSD works: see v7 workbook).',
- 'Scopus status of citing papers checked against the October 2026 Scopus source list.']
+ 'Scopus status of citing papers checked against the October 2026 Scopus source list.',
+ 'Gross = every citing paper. Self-citation = the citing paper shares an author (surname + first initial, from Crossref) with the cited CAFSD work. '
+ 'Q3 2026 had no CAFSD-faculty self-citations; one citation (to Garcia 2019) is a self-citation by co-author K. L. Damo (MMSU, not CAFSD).',
+ 'Re-check 2026-12-10: Crossref (210 MMSU-affiliated 2026 records + name search of all 76 faculty) and all 18 Google Scholar profiles showed no publications missing from v7.']
 for i, n in enumerate(notes):
     sm.cell(row=r + i, column=1, value=n)
     if i == 0: sm.cell(row=r + i, column=1).font = BOLD
-sm.column_dimensions['A'].width = 62; sm.column_dimensions['B'].width = 30; sm.column_dimensions['C'].width = 12; sm.column_dimensions['D'].width = 16; sm.column_dimensions['E'].width = 16
+sm.column_dimensions['A'].width = 62; sm.column_dimensions['B'].width = 30; sm.column_dimensions['C'].width = 12; sm.column_dimensions['D'].width = 16; sm.column_dimensions['E'].width = 16; sm.column_dimensions['F'].width = 16
 # publications sheet
 ps = wb.create_sheet('Q3 Publications')
 PC = ['v7 #', 'Publication date', 'Title', 'Journal / venue', 'Volume', 'Issue', 'Pages', 'DOI', 'ISSN / ISBN', 'Article Type', 'Scopus', 'Quartile (SJR)', 'WOS', 'ACI', 'CAFSD faculty', 'Department']
@@ -117,8 +133,8 @@ for k, p in enumerate(undated, start=i + 1): prow(ps, k, p)
 ps.freeze_panes = 'A2'
 # citations sheet
 cs = wb.create_sheet('Q3 Citations Received')
-header(cs, 1, ['Citing date', 'Citing article', 'Citing venue', 'Citing ISSN', 'Citing DOI', 'Citing is Scopus?', 'Scopus source', 'Cited v7 #', 'Cited CAFSD work', 'Cited work Scopus?', 'Department', 'CAFSD faculty'],
-       [11, 50, 30, 16, 26, 10, 28, 7, 50, 9, 26, 34])
+header(cs, 1, ['Citing date', 'Citing article', 'Citing venue', 'Citing ISSN', 'Citing DOI', 'Citing is Scopus?', 'Scopus source', 'Cited v7 #', 'Cited CAFSD work', 'Cited work Scopus?', 'Department', 'CAFSD faculty', 'Self-citation?'],
+       [11, 50, 30, 16, 26, 10, 28, 7, 50, 9, 26, 34, 20])
 for i, c in enumerate(cit, start=2):
     for k, v in enumerate(c, 1): cs.cell(row=i, column=k, value=v)
 cs.freeze_panes = 'A2'
