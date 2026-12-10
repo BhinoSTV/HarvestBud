@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Research Portal{% endblock %} · CAFSD · MMSU</title>
   <meta name="description" content="Publication and citation inventory of the College of Agriculture, Food and Sustainable Development, Mariano Marcos State University.">
+  <link rel="icon" type="image/png" href="{{ url_for('cafsd.static', filename='brand/favicon.png') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="{{ url_for('cafsd.static', filename='cafsd.css') }}">
 </head>
 <body>
@@ -12,10 +16,14 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="{{ url_for('cafsd.overview') }}">
-        <span class="brand-mark" aria-hidden="true">C</span>
-        <span>
-          <strong>CAFSD Research Portal</strong>
-          <small>College of Agriculture, Food and Sustainable Development · MMSU</small>
+        <span class="brand-logos">
+          <img src="{{ url_for('cafsd.static', filename='brand/mmsu-seal.png') }}" alt="Mariano Marcos State University seal" width="48" height="48">
+          <img src="{{ url_for('cafsd.static', filename='brand/cafsd-logo.png') }}" alt="CAFSD logo" width="48" height="48">
+        </span>
+        <span class="brand-text">
+          <small>Mariano Marcos State University</small>
+          <strong>College of Agriculture, Food and Sustainable Development</strong>
+          <em>Research Portal</em>
         </span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>

@@ -96,6 +96,9 @@ def main():
     shell = re.sub(r'<script src="[^"]+" defer></script>',
                    '<script>window.CAFSD_STATIC = true;</script>\n  <script src="cafsd.js"></script>\n  <script src="router.js"></script>', shell)
     shell = re.sub(r'<p><a href="/cafsd/download/.*?</p>', "", shell, flags=re.S)
+    # The hosted copy carries no official logos or favicon; the Flask site does.
+    shell = re.sub(r'\s*<span class="brand-logos">.*?</span>', "", shell, flags=re.S)
+    shell = re.sub(r'\s*<link rel="icon"[^>]*>', "", shell)
     shell = rewrite(shell)
     shell = shell.replace(' aria-current="page"', "")
     shell = shell.replace(
