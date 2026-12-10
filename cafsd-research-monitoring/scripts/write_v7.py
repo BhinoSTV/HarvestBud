@@ -54,8 +54,9 @@ for s in SC:
     for k in ('issn', 'eissn'):
         if s[k]: SBY.setdefault(s[k], []).append(s)
 STT = {}
-for s in SC: STT.setdefault(norm(s['title']), []).append(s)
+for s in SC: STT.setdefault(norm(s['title'].replace('&', 'and')), []).append(s)
 def sc_cite(issns, venue, year):
+    import html; venue = html.unescape(venue or '').replace('&', 'and')
     recs = []
     for i in issns:
         if i: recs += SBY.get(i.replace('-', '').upper().zfill(8), [])
@@ -97,7 +98,7 @@ for r in R:
     for it in items.values():
         if it['year']: by[int(it['year'])] += 1
         isc, stitle, scov, how = sc_cite(it['issns'], it['venue'], it['year'])
-        citing_rows.append([it['title'], it['year'], it['venue'], '; '.join(it['issns']) or None, it['doi'], isc, stitle, scov, how,
+        citing_rows.append([__import__('html').unescape(it['title'] or ''), it['year'], __import__('html').unescape(it['venue'] or ''), '; '.join(it['issns']) or None, it['doi'], isc, stitle, scov, how,
                             r['Title'], r['Department'], r['Scopus'], r['DOI'], num[r['_key']], it['src']])
     traced[r['_key']] = by
 
