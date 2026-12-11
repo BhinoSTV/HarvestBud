@@ -18,3 +18,7 @@ Q3 2026: 4 publications (3 Scopus); 19 gross citations (14 in Scopus venues), 0 
 
 ## Re-check log
 - 2026-12-10: `scripts/recheck_crossref_2026.py` (MMSU affiliation + all-faculty name search, 2026) and a fresh `gs_harvest.py` run found no publications missing from v7 and no change in Scholar profile totals.
+
+## Q3 2026 coordinator report (RD-TEMP-017)
+`reports/RD-TEMP-017_CAFSD_Q3-2026_Research_Coordinator_Report_updated_v3.docx` - the coordinator's v2 report with Section II (publications) and Section III (citations) filled from the inventory.
+Built by `scripts/update_q3_coordinator_report.py` from the v2 .docx, `data/q3_report_meta.json` (Crossref metadata) and `data/selfcite_q3.json`.
